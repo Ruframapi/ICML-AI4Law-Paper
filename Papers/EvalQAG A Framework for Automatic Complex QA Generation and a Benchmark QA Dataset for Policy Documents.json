@@ -1,0 +1,105 @@
+{
+  "paper_id": "EvalQAG A Framework for Automatic Complex QA Generation and a Benchmark QA Dataset for Policy Documents",
+  "title": "EvalQAG: A Framework for Automatic Complex QA Generation and a Benchmark QA Dataset for Policy Documents",
+  "year": 2026,
+  "venue": "AAAI-26",
+  "authors": [
+    "Kirtan Brijeshbhai Soni",
+    "Krish Rupapara",
+    "Arpit Rana",
+    "Ghanshyam Verma",
+    "Paul Buitelaar"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": true,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "REPolicyQA",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Policy-document QA with five question types: Yes/No, Yes/No with Conditions, Factual, Legal Obligation, and Descriptive; answers are open-text, with some binary/conditional forms grounded in policy text.",
+    "size": {
+      "total_instances": 159069,
+      "train": 113514,
+      "dev": 23026,
+      "test": 22529
+    },
+    "source_material": "mixed",
+    "language": [
+      "en"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States"
+    ],
+    "legal_tradition": "common law",
+    "geographic_region": "North America",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Administrative Law",
+    "Other (renewable energy policy/regulatory law)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Automatic QA generation and filtering for policy documents; evaluation of QA models on eligibility, compliance, and conditional inference in renewable energy policy texts."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": true,
+    "dominant_type": "Mixed",
+    "notes": "Includes binary yes/no, yes/no with conditions, factual, legal obligation, and descriptive free-text questions; many require conditional and legal reasoning grounded in policy passages."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "annotators with legal training",
+    "validation_method": "expert review",
+    "iaa_score": "Cohen kappa=0.72"
+  },
+  "models_evaluated": [
+    "LLaMA3-8B",
+    "LLaMA3-P",
+    "LLaMA3.3",
+    "Gemma3:27B",
+    "Mixtral",
+    "Yi:34B",
+    "Qwen3:8B",
+    "GPT-OSS",
+    "Gemini"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": true,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": "hybrid",
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "LLaMA3-8B",
+    "proposed_system_name": "EvalQAG",
+    "best_reported_metric": "LLaMA3-P achieved Global F1/EM = 0.64/0.38 on the test set with context."
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces EvalQAG, a structured framework for automatic generation, evaluation, and filtering of question-answer pairs from complex renewable energy policy documents using LLMs, structured prompts, section-aware chunking, and multi-stage quality control. Using this framework, the authors construct REPolicyQA, a large-scale benchmark of 159,069 QA pairs from 1,056 U.S. policy documents spanning five policy-relevant question types. They also show that fine-tuning LLaMA3-8B on REPolicyQA substantially improves performance over zero-shot baselines, especially on legal obligation, factual, and descriptive questions.",
+  "limitations_and_gaps": "The work is limited to U.S. renewable energy and efficiency policy documents, so jurisdictional coverage is narrow and cross-jurisdiction generalization remains untested. The dataset is automatically generated and relies heavily on LLM-based evaluation and filtering, though partially validated by humans; this may still leave residual noise or bias. The paper also excludes most multimodal content such as images and notes future work on multimodal integration, user-in-the-loop refinement, and reinforcement-based filtering."
+}

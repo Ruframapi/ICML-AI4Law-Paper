@@ -1,0 +1,105 @@
+{
+  "paper_id": "LexChain Modeling Legal Reasoning Chains for Chinese Tort Case Analysis",
+  "title": "LexChain: Modeling Legal Reasoning Chains for Chinese Tort Case Analysis",
+  "year": 2026,
+  "venue": "AAAI-26",
+  "authors": [
+    "Huiyuan Xie",
+    "Chenyang Li",
+    "Huining Zhu",
+    "Chubin Zhang",
+    "Yuxiao Ye",
+    "Zhenghao Liu",
+    "Zhiyuan Liu"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": true,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "LexChain",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": "Given tort case facts and claims, models must produce structured legal reasoning elements and judgment summaries in open-ended form; benchmark evaluates multi-step tort legal reasoning rather than QA pairs.",
+    "size": {
+      "total_instances": 11600,
+      "train": 10600,
+      "dev": null,
+      "test": 1000
+    },
+    "source_material": "court decisions",
+    "language": [
+      "Chinese"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "China"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "East Asia",
+    "specific_legislation": "Civil Code of the People's Republic of China"
+  },
+  "fields_of_law": [
+    "Civil/Tort Law"
+  ],
+  "tasks": {
+    "legal_qa": false,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": true,
+    "legal_summarization": true,
+    "other": "Tort legal reasoning (TLR), including legal element identification, liability determination, liability apportionment, damages calculation, and judgment summarization."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": false,
+    "dominant_type": "Type C – Legal reasoning chain",
+    "notes": "The benchmark requires models to infer structured reasoning-chain elements from case facts and claims, often with generated reasoning traces and free-text outputs."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "annotators with legal training",
+    "validation_method": "expert review and inter-annotator agreement",
+    "iaa_score": "Cohen kappa=0.866 for reasoning-chain validation; Cohen kappa=0.619 for GPT-4o rating validation"
+  },
+  "models_evaluated": [
+    "GPT-4o",
+    "o3-mini",
+    "Claude-Sonnet-4",
+    "DeepSeek-V3",
+    "DeepSeek-R1",
+    "Qwen-3-8B",
+    "InternLM-3-8B",
+    "Llama-3.1-8B"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "Qwen-3-8B, InternLM-3-8B, Llama-3.1-8B",
+    "proposed_system_name": "LexChain",
+    "best_reported_metric": "Overall score=60.84 on LexChain eval with DeepSeek-R1 using LexChain-style legal prompting"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper proposes LexChain, a legally informed three-module reasoning framework for Chinese tort case analysis covering legal element identification, liability analysis, and judgment summarization. It introduces the tort legal reasoning task together with a benchmark built from real-world Chinese court decisions and a reasoning-enhanced training set with explicit LexChain-style reasoning traces. The authors evaluate multiple LLMs and show that LexChain-based prompting, supervised fine-tuning, and DPO substantially improve tort legal reasoning and generalize to related legal AI tasks.",
+  "limitations_and_gaps": "The study is limited to Chinese tort-related civil cases, so jurisdictional and cross-legal-system generalizability remains untested. The authors find that current LLMs still struggle on several crucial reasoning dimensions, especially in labor-service disputes, indicating remaining gaps in authentic legal reasoning depth. Evaluation relies on LLM-as-a-judge scoring, although the paper reports manual validation and high rating accuracy."
+}

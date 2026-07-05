@@ -1,0 +1,101 @@
+{
+  "paper_id": "Falqu Finding Answers to Legal Questions",
+  "title": "FALQU: FINDING ANSWERS TO LEGAL QUESTIONS",
+  "year": null,
+  "venue": null,
+  "authors": [
+    "Behrooz Mansouri",
+    "Ricardo Campos"
+  ],
+  "paper_classification": {
+    "paper_type": "dataset",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "FALQU",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Open-ended legal question-answer retrieval dataset built from Law Stack Exchange; each question has one accepted answer treated as relevant for IR evaluation.",
+    "size": {
+      "total_instances": 9880,
+      "train": 8892,
+      "dev": null,
+      "test": 988
+    },
+    "source_material": "mixed",
+    "language": [
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [],
+    "legal_tradition": "not specified",
+    "geographic_region": "Multilingual",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Contract Law",
+    "Other (copyright law)",
+    "Other (intellectual property law)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Answer retrieval for legal questions using accepted Law Stack Exchange answers as relevant documents."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": false,
+    "yes_no_binary": false,
+    "dominant_type": "Type B – Open-ended",
+    "notes": "Questions are user-generated legal questions from Law Stack Exchange with free-text accepted answers; some questions may involve reasoning, but the benchmark is retrieval-oriented rather than explicit chain-of-reasoning annotation."
+  },
+  "expert_validation": {
+    "validated_by_experts": false,
+    "expert_type": null,
+    "validation_method": null,
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "TF-IDF",
+    "BM25",
+    "TF-IDF (YAKE query expansion)",
+    "BM25 (YAKE query expansion)",
+    "Sentence-BERT all-distilroberta-v1",
+    "Sentence-BERT all-MiniLM-L12-v2",
+    "Fine-tuned all-distilroberta-v1",
+    "Fine-tuned all-MiniLM-L12-v2"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": "BM25",
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "Sentence-BERT all-distilroberta-v1 and all-MiniLM-L12-v2",
+    "proposed_system_name": null,
+    "best_reported_metric": "BM25 (YAKE): MRR@1000=0.414, P@1=0.323 on the test set"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces FALQU, a new legal information retrieval test collection constructed from Law Stack Exchange, containing 9,880 legal questions and 34,145 answers, with train/test splits and TREC-style qrels. It also provides baseline evaluations using traditional IR models and Sentence-BERT variants, showing that BM25 with YAKE-extracted keywords performs best. The dataset aims to improve realism and diversity over prior legal QA resources derived from bar or judicial exams.",
+  "limitations_and_gaps": "The dataset uses only accepted answers as relevant, so other potentially valid answers are treated as non-relevant. Questions are all in English despite covering multiple countries, and the authors note the need for manual annotation of candidate answers in future work. The benchmark focuses on answer retrieval rather than deeper legal reasoning or answer generation."
+}

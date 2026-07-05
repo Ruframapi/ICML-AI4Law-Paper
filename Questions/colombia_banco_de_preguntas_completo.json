@@ -1,0 +1,1498 @@
+[
+  {
+    "id": 1,
+    "number": "1",
+    "statement": "Caso: Un campesino ocupa un terreno rural abandonado desde 2005, cultivando y pagando impuestos a su nombre. En 2023, el supuesto dueño registral reclama el terreno, pero el campesino alega prescripción adquisitiva. Pregunta: ¿Qué debe probar el campesino para adquirir el dominio por prescripción ordinaria según el Código Civil Colombiano?",
+    "options": {
+      "A": "Que el dueño registral le autorizó tácitamente la posesión.",
+      "B": "Que su posesión fue continua, pacífica y con ánimo de dueño por 10 años.",
+      "C": "Que el terreno nunca tuvo dueño anterior (era baldío).",
+      "D": "Que realizó mejoras sustanciales en el terreno."
+    },
+    "correct_answer": "B",
+    "explanation": "El Artículo 2532 del Código Civil exige posesión ininterrumpida, pacífica y con ánimo de dueño durante 10 años (5 si hay buena fe y título válido). El pago de impuestos acredita el ánimo de dueño (Sentencia SC1019-2019)."
+  },
+  {
+    "id": 2,
+    "number": "2",
+    "statement": "Caso: Un trabajador con cáncer en etapa avanzada es despedido sin autorización del Ministerio de Trabajo. Su abogado redacta una acción de tutela. Pregunta: ¿Cuál es el argumento más efectivo para incluir en la tutela?",
+    "options": {
+      "A": "El despido vulnera el derecho a la salud y la estabilidad reforzada.",
+      "B": "El empleador no dio preaviso escrito.",
+      "C": "El trabajador tenía derecho a vacaciones pendientes.",
+      "D": "La empresa no ofreció indemnización."
+    },
+    "correct_answer": "A",
+    "explanation": "La Ley 361/97 (Art. 26) protege a personas con enfermedades graves. El despido requiere autorización previa del Ministerio de Trabajo (Sentencia C- 700/15)."
+  },
+  {
+    "id": 3,
+    "number": "3",
+    "statement": "Caso: Una comunidad indígena interpone tutela porque una minera contaminó su río sagrado sin consulta previa. La empresa alega que tiene licencia ambiental. Pregunta: ¿Cuál es el derecho fundamental más afectado según la jurisprudencia constitucional?",
+    "options": {
+      "A": "Derecho al mínimo vital.",
+      "B": "Derecho a la consulta previa y autonomía étnica.",
+      "C": "Libertad de empresa.",
+      "D": "Derecho al trabajo."
+    },
+    "correct_answer": "B",
+    "explanation": "El artículo 330 de la Constitución y el Convenio 169 OIT exigen consulta previa. La Corte Constitucional (Sentencia SU-123/18) lo considera derecho fundamental autónomo."
+  },
+  {
+    "id": 4,
+    "number": "4",
+    "statement": "Caso: En una SAS, el socio mayoritario vende sus acciones sin ofrecerlas primero a los socios minoritarios, violando los estatutos. Pregunta: ¿Qué acción legal tienen los socios minoritarios?",
+    "options": {
+      "A": "Demandar la ineficacia del negocio.",
+      "B": "Exigir la disolución de la sociedad.",
+      "C": "Solicitar indemnización por daños morales.",
+      "D": "Denunciar penalmente al socio mayoritario."
+    },
+    "correct_answer": "A",
+    "explanation": "La Ley 1258/08 (Art. 15) establece que los actos contrarios a los estatutos son ineficaces (no nulos). Los socios pueden pedir su invalidación judicial."
+  },
+  {
+    "id": 5,
+    "number": "5",
+    "statement": "Caso: Un deudor no paga un préstamo de $50 millones. El contrato incluye cláusula de conciliación, pero el acreedor demanda directamente. Pregunta: ¿Qué excepción debe oponer el deudor para que el juez rechace la demanda?",
+    "options": {
+      "A": "Falta de legitimación.",
+      "B": "Incompetencia por existencia de cláusula de conciliación.",
+      "C": "Prescripción de la deuda.",
+      "D": "Irrenunciabilidad de la acción judicial."
+    },
+    "correct_answer": "B",
+    "explanation": "LEY 2220 DE 2022 en ART 67. vemos que se obliga al juez a declararse incompetente si hay cláusula de conciliación vigente, salvo excepciones."
+  },
+  {
+    "id": 6,
+    "number": "6",
+    "statement": "Caso: La Corte Constitucional debe resolver un recurso de tutela interpuesto por una comunidad indígena que alega que un decreto del Ministerio de Minas vulnera sus derechos ancestrales al permitir explotación minera en su territorio sin consulta previa. El Gobierno argumenta que el decreto se ajusta a la Ley 685 de 2001 (Código de Minas), pero la comunidad invoca el Convenio 169 de la OIT, ratificado por Colombia. Pregunta: ¿Qué criterios debe aplicar la Corte para resolver el conflicto entre la normativa interna y los tratados internacionales de derechos humanos?",
+    "options": {
+      "A": "Primacía de la ley interna, pues el Código de Minas es posterior al Convenio 169 de la OIT.",
+      "B": "Aplicación del bloque de constitucionalidad (Art. 93 CP) y control de convencionalidad, privilegiando el estándar más protector de derechos.",
+      "C": "Remitir el caso al Congreso para que legisle sobre la contradicción.",
+      "D": "Declarar la inexequibilidad del Convenio 169 por conflicto con la soberanía nacional."
+    },
+    "correct_answer": "B",
+    "explanation": "Artículo 93 CP: Los tratados de derechos humanos ratificados por Colombia tienen rango constitucional y prevalecen en caso de conflicto con leyes internas. Control de convencionalidad: Los jueces deben inaplicar normas internas que violen estándares internacionales (Sentencia C-027/16)"
+  },
+  {
+    "id": 7,
+    "number": "7",
+    "statement": "Caso: Un alcalde celebra un contrato con una empresa cuyo representante legal es su primo hermano (tercer grado de consanguinidad). El contrato fue adjudicado en licitación pública y cumple con los requisitos técnicos. Un ciudadano interpone una acción popular alegando violación al principio de moralidad administrativa. Pregunta: ¿Cuál es el fundamento legal para declarar la nulidad del contrato?",
+    "options": {
+      "A": "Inhabilidad por conflicto de intereses (Art. 49 Ley 617 de 2000 y Art. 8 Ley 80 de 1993), que prohíbe contratar con parientes hasta cuarto grado.",
+      "B": "Solo aplica si el contrato fue directo y no mediante licitación.",
+      "C": "El ciudadano no tiene legitimación para impugnar, pues no es competidor.",
+      "D": "La acción popular no procede porque el contrato cumplió con los requisitos formales."
+    },
+    "correct_answer": "A",
+    "explanation": "Artículo 49 Ley 617/2000: Prohíbe a servidores públicos contratar con sus parientes hasta cuarto grado de consanguinidad, segundo de afinidad o primero civil, incluso mediante terceros. Principio de moralidad administrativa (Art. 209 CP): Las actuaciones públicas deben ser éticas y transparentes. Jurisprudencia: El Consejo de Estado ha anulado contratos por inhabilidades absolutas, independientemente de la buena fe o cumplimiento formal (Sentencia 25000-23-37-000-2018-00319-01)"
+  },
+  {
+    "id": 8,
+    "number": "8",
+    "statement": "Caso: El Gobierno convoca una consulta popular para reformar el Código Sustantivo del Trabajo, incluyendo preguntas sobre jornada laboral y recargos dominicales. La ANDI alega que estas preguntas violan el Artículo 38 de la Ley 1757 de 2015, que prohíbe usar consultas para regular materias de reserva legal. Pregunta: ¿Qué análisis debe realizar la Corte Constitucional para determinar la validez de la consulta?",
+    "options": {
+      "A": "Verificar si las preguntas transgreden el principio de reserva legal (Art. 150 CP) o si son meramente orientadoras para futuras reformas legislativas.",
+      "B": "Desestimar la demanda, pues las consultas populares son actos políticos no justiciables.",
+      "C": "Validar la consulta si las preguntas fueron aprobadas por el Congreso.",
+      "D": "Exigir que se reforme primero la Ley 1757 de 2015."
+    },
+    "correct_answer": "A",
+    "explanation": "Artículo 38 Ley 1757/2015: Las consultas no pueden suplir la función legislativa ni regular materias de reserva legal (ej: derechos laborales). Jurisprudencia: La Corte Constitucional (Sentencia C-180/16) ha anulado preguntas que pretendían modificar leyes directamente, pero permite aquellas que generan mandatos generales para el Legislativo."
+  },
+  {
+    "id": 9,
+    "number": "1",
+    "statement": "Caso: Un juez ordena allanar una vivienda sin orden judicial, alegando urgencia por riesgo de desaparición de pruebas. Pregunta: ¿Qué derecho fundamental vulnera?",
+    "options": {
+      "A": "Derecho a la intimidad.",
+      "B": "Derecho al debido proceso.",
+      "C": "Derecho de petición.",
+      "D": "Derecho a la propiedad."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 10,
+    "number": "2",
+    "statement": "Caso: Un trabajador despedido sin justa causa reclama indemnización, pero el empleador alega que firmó renuncia voluntaria. Pregunta: ¿Qué mecanismo puede declarar la nulidad de ese documento?",
+    "options": {
+      "A": "Acción de tutela.",
+      "B": "Demanda laboral por despido injustificado.",
+      "C": "Conciliación ante el Ministerio de Trabajo.",
+      "D": "Denuncia penal por fraude procesal."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 11,
+    "number": "3",
+    "statement": "Caso: Una comunidad indígena exige consulta previa ante un proyecto minero. Pregunta: ¿Qué instrumento internacional ampara este derecho?",
+    "options": {
+      "A": "Declaración Universal de DDHH.",
+      "B": "Convenio 169 de la OIT.",
+      "C": "Pacto Internacional de Derechos Civiles.",
+      "D": "Convención Americana de DDHH."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 12,
+    "number": "4",
+    "statement": "Caso: Un contrato de arrendamiento comercial no incluye cláusula de renovación automática. Pregunta: ¿Qué ley regula su terminación?",
+    "options": {
+      "A": "Ley 820 de 2003.",
+      "B": "Código de Comercio.",
+      "C": "Código Civil.",
+      "D": "Ley 1480 de 2011."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 13,
+    "number": "5",
+    "statement": "Caso: Un servidor público contrata a su sobrino (tercer grado de consanguinidad). Pregunta: ¿Qué principio administrativo incumple?",
+    "options": {
+      "A": "Transparencia.",
+      "B": "Moralidad.",
+      "C": "Eficiencia.",
+      "D": "Economía."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "number": "6",
+    "statement": "Caso: Un ciudadano demanda a una EPS por negar un tratamiento no POS. Pregunta: ¿Qué acción jurídica es la más idónea?",
+    "options": {
+      "A": "Acción de tutela.",
+      "B": "Demanda contencioso-administrativa.",
+      "C": "Acción popular.",
+      "D": "Recurso de reposición."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "number": "7",
+    "statement": "Caso: Un testigo se niega a declarar en un juicio penal alegando parentesco con el acusado. Pregunta: ¿Qué grado de parentesco exime de declarar?",
+    "options": {
+      "A": "Primero de consanguinidad.",
+      "B": "Segundo de afinidad.",
+      "C": "Tercero civil.",
+      "D": "Cuarto de consanguinidad."
+    },
+    "correct_answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 16,
+    "number": "8",
+    "statement": "Caso: Una empresa SAS quiebra. Pregunta: ¿Qué ley establece el orden de pago a acreedores?",
+    "options": {
+      "A": "Ley 222 de 1995.",
+      "B": "Ley 1116 de 2006.",
+      "C": "Ley 1258 de 2008.",
+      "D": "Ley 1430 de 2010."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "number": "9",
+    "statement": "Caso: Un juez decreta prueba de ADN en un proceso de filiación contra la voluntad del demandado. Pregunta: ¿En qué principio se basa?",
+    "options": {
+      "A": "Principio inquisitivo.",
+      "B": "Principio dispositivo.",
+      "C": "Principio de igualdad.",
+      "D": "Principio de confidencialidad."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "number": "10",
+    "statement": "Caso: Un particular construye en suelo de protección ambiental sin licencia. Pregunta: ¿Qué entidad impone sanciones?",
+    "options": {
+      "A": "Procuraduría General.",
+      "B": "ANLA (Autoridad Nacional de Licencias Ambientales).",
+      "C": "Personería Municipal.",
+      "D": "Contraloría Departamental."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "number": "11",
+    "statement": "Caso: Una tutela contra una sentencia judicial es negada por existencia de recursos ordinarios. Pregunta: ¿Qué requisito faltó para su procedencia?",
+    "options": {
+      "A": "Subsidiariedad.",
+      "B": "Inmediación.",
+      "C": "Congruencia.",
+      "D": "Motivación."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "number": "12",
+    "statement": "Caso: Un abogado renuncia a representar a su cliente sin notificar al juez. Pregunta: ¿Qué tipo de responsabilidad podría configurarse?",
+    "options": {
+      "A": "Penal.",
+      "B": "Disciplinaria.",
+      "C": "Civil.",
+      "D": "Administrativa."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 21,
+    "number": "13",
+    "statement": "Caso: Un contrato de compraventa de inmueble se firma sin escritura pública. Pregunta: ¿Qué consecuencias genera?",
+    "options": {
+      "A": "Nulidad absoluta.",
+      "B": "Ineficacia relativa.",
+      "C": "Caducidad.",
+      "D": "Prescripción adquisitiva."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "number": "14",
+    "statement": "Caso: Un funcionario público es suspendido provisionalmente en investigación disciplinaria. Pregunta: ¿Qué máximo tiene esa suspensión?",
+    "options": {
+      "A": "3 meses.",
+      "B": "6 meses.",
+      "C": "12 meses.",
+      "D": "18 meses."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "number": "15",
+    "statement": "Caso: Un sindicato presenta pliego de peticiones. Pregunta: ¿Qué derecho protege a sus líderes contra despidos?",
+    "options": {
+      "A": "Fuero sindical.",
+      "B": "Estabilidad laboral reforzada.",
+      "C": "Principio de inmediatez.",
+      "D": "Derecho de asociación."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "number": "16",
+    "statement": "Caso: Un ciudadano exige acceso a información pública no entregada en 20 días. Pregunta: ¿Qué recurso procede?",
+    "options": {
+      "A": "Acción de cumplimiento.",
+      "B": "Recurso de apelación.",
+      "C": "Acción de grupo.",
+      "D": "Derecho de petición."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "number": "17",
+    "statement": "Caso: Un proceso penal por hurto prescribe. Pregunta: ¿En cuántos años según el Código Penal?",
+    "options": {
+      "A": "5 años.",
+      "B": "8 años.",
+      "C": "10 años.",
+      "D": "12 años."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 26,
+    "number": "18",
+    "statement": "Caso: Un testamento ológrafo (manuscrito) es presentado para sucesión. Pregunta: ¿Qué requisito lo valida?",
+    "options": {
+      "A": "Registro ante notario.",
+      "B": "Firma de tres testigos.",
+      "C": "Reconocimiento judicial.",
+      "D": "Protocolización ante juez."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 27,
+    "number": "19",
+    "statement": "Caso: Un menor es detenido por hurto. Pregunta: ¿Qué sistema judicial lo juzga?",
+    "options": {
+      "A": "Sistema Penal de Responsabilidad Adolescente.",
+      "B": "Jurisdicción Penal Ordinaria.",
+      "C": "Jurisdicción Contencioso-Administrativa.",
+      "D": "Proceso de conciliación."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 28,
+    "number": "20",
+    "statement": "Caso: Un contrato de obra pública se adjudica sin estudio de riesgos. Pregunta: ¿Qué principio de contratación estatal se violó?",
+    "options": {
+      "A": "Planificación.",
+      "B": "Selección objetiva.",
+      "C": "Moralidad.",
+      "D": "Economía."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 29,
+    "number": "21",
+    "statement": "Caso: Un notario rechaza protocolizar un contrato por falta de certificado de tradición. Pregunta: ¿Qué recurso procede contra esta decisión?",
+    "options": {
+      "A": "Recurso de apelación.",
+      "B": "Acción de tutela.",
+      "C": "Demanda contencioso-administrativa.",
+      "D": "Reclamo ante la Superintendencia de Notariado."
+    },
+    "correct_answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 30,
+    "number": "22",
+    "statement": "Caso: Un empleador no registra a un trabajador en el sistema de seguridad social. Pregunta: ¿Qué entidad impone multas por esta conducta?",
+    "options": {
+      "A": "Ministerio del Trabajo.",
+      "B": "Superintendencia de Salud.",
+      "C": "UGPP (Unidad de Gestión Pensional y Parafiscales).",
+      "D": "Procuraduría General."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 31,
+    "number": "23",
+    "statement": "Caso: Un predio rural es invadido por terceros. Pregunta: ¿Qué acción judicial es idónea para recuperar la posesión?",
+    "options": {
+      "A": "Acción reivindicatoria.",
+      "B": "Acción de restitución de inmueble arrendado.",
+      "C": "Acción de grupo.",
+      "D": "Acción popular."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 32,
+    "number": "24",
+    "statement": "Caso: Un ciudadano es detenido sin orden judicial durante un estado de excepción. Pregunta: ¿Qué garantía constitucional puede invocar?",
+    "options": {
+      "A": "Habeas corpus.",
+      "B": "Acción de cumplimiento.",
+      "C": "Derecho de petición.",
+      "D": "Tutela contra particulares."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 33,
+    "number": "25",
+    "statement": "Caso: Una sentencia declara la prescripción adquisitiva de un bien. Pregunta: ¿Qué plazo mínimo exige el Código Civil para predios urbanos?",
+    "options": {
+      "A": "5 años.",
+      "B": "10 años.",
+      "C": "15 años.",
+      "D": "20 años."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 34,
+    "number": "26",
+    "statement": "Caso: Un contrato de compraventa comercial incluye cláusula penal por incumplimiento. Pregunta: ¿Qué ley regula su validez?",
+    "options": {
+      "A": "Código Civil.",
+      "B": "Estatuto del Consumidor.",
+      "C": "Código de Comercio."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 35,
+    "number": "27",
+    "statement": "Caso: Una mujer víctima de violencia intrafamiliar solicita medida de protección. Pregunta: ¿Qué entidad la emite?",
+    "options": {
+      "A": "Comisaría de Familia.",
+      "B": "Fiscalía General.",
+      "C": "Inspección de Policía.",
+      "D": "Personería Municipal."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 36,
+    "number": "28",
+    "statement": "Caso: Un abogado revela información confidencial de su cliente. Pregunta: ¿Qué principio ético viola?",
+    "options": {
+      "A": "Lealtad procesal.",
+      "B": "Secreto profesional.",
+      "C": "Independencia profesional.",
+      "D": "Probidad."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 37,
+    "number": "29",
+    "statement": "Caso: Un proyecto de ley reforma el régimen de pensiones. Pregunta: ¿Qué corporación ejerce control previo de constitucionalidad?",
+    "options": {
+      "A": "Corte Constitucional.",
+      "B": "Consejo de Estado.",
+      "C": "Corte Suprema de Justicia.",
+      "D": "Procuraduría General."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 38,
+    "number": "30",
+    "statement": "Caso: Un proceso ejecutivo por deuda dineraria prescribe. Pregunta: ¿En cuántos años según el Código General del Proceso?",
+    "options": {
+      "A": "3 años.",
+      "B": "5 años.",
+      "C": "10 años.",
+      "D": "12 años."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 39,
+    "number": "31",
+    "statement": "Caso: Un terreno es expropiado para construir una vía sin indemnización oportuna. Pregunta: ¿Qué acción protege al propietario?",
+    "options": {
+      "A": "Acción de expropiación inversa.",
+      "B": "Acción de tutela.",
+      "C": "Acción de grupo.",
+      "D": "Acción popular."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 40,
+    "number": "32",
+    "statement": "Caso: Un menor infractor comete hurto calificado. Pregunta: ¿Qué sanción podría imponerle el Sistema de Responsabilidad Penal Adolescente?",
+    "options": {
+      "A": "Prisión domiciliaria.",
+      "B": "Prestación de servicios comunitarios.",
+      "C": "Libertad vigilada.",
+      "D": "Amonestación."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 41,
+    "number": "33",
+    "statement": "Caso: Una comunidad negra exige titulación colectiva de tierras. Pregunta: ¿Qué ley reconoce este derecho?",
+    "options": {
+      "A": "Ley 70 de 1993.",
+      "B": "Ley 160 de 1994.",
+      "C": "Ley 1448 de 2011.",
+      "D": "Ley 1753 de 2015"
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 42,
+    "number": "34",
+    "statement": "Caso: Un contrato estatal se adjudica a un oferente que incumplió un contrato anterior. Pregunta: ¿Qué principio de contratación viola?",
+    "options": {
+      "A": "Transparencia.",
+      "B": "Responsabilidad.",
+      "C": "Planeación.",
+      "D": "Economy."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 43,
+    "number": "35",
+    "statement": "Caso: Un ciudadano solicita copia de su historia clínica y la EPS se niega. Pregunta: ¿Qué derecho fundamental vulnera?",
+    "options": {
+      "A": "Habeas data.",
+      "B": "Derecho a la salud.",
+      "C": "Intimidad personal.",
+      "D": "Debido proceso."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 44,
+    "number": "36",
+    "statement": "Caso: Un juez ordena a una entidad pública restablecer un derecho colectivo. Pregunta: ¿Qué mecanismo asegura su cumplimiento?",
+    "options": {
+      "A": "Incidente de desacato.",
+      "B": "Recurso de súplica.",
+      "C": "Acción de tutela.",
+      "D": "Demanda de ejecución."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 45,
+    "number": "37",
+    "statement": "Caso: Un trabajador sufre un accidente laboral y la ARL niega la calificación. Pregunta: ¿Qué recurso administrativo procede?",
+    "options": {
+      "A": "Recurso de reposición.",
+      "B": "Reclamo ante el Ministerio de Salud.",
+      "C": "Demanda contencioso-administrativa.",
+      "D": "Conciliación ante la Superintendencia de Salud."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 46,
+    "number": "38",
+    "statement": "Caso: Un préstamo entre particulares no tiene plazo de pago. Pregunta: ¿En cuánto tiempo prescribe la acción para reclamarlo?",
+    "options": {
+      "A": "3 años.",
+      "B": "5 años.",
+      "C": "10 años.",
+      "D": "20 años."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 47,
+    "number": "39",
+    "statement": "Caso: Un concejal contrata a su hermano en la alcaldía. Pregunta: ¿Qué tipo de inhabilidad configura?",
+    "options": {
+      "A": "Absoluta.",
+      "B": "Relativa.",
+      "C": "Temporal.",
+      "D": "Por impedimento."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 48,
+    "number": "40",
+    "statement": "Caso: Un abogado no presenta un escrito dentro del plazo legal. Pregunta: ¿Qué figura procesal aplica para subsanarlo?",
+    "options": {
+      "A": "Deserción.",
+      "B": "Preclusión.",
+      "C": "Caducidad.",
+      "D": "Prescripción."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 49,
+    "number": "1",
+    "statement": "Caso: La comunidad indígena Wayúu en La Guajira enfrenta un conflicto con la minera 'Minerales del Norte S.A.' por una licencia ambiental otorgada en 2022 sin consulta previa efectiva, afectando sitios sagrados y el río Ranchería. Existe desplazamiento forzado, enfermedades y posibles sobornos a líderes. Se interpuso tutela y acción popular. Pregunta: Con base en el caso, ¿cuál es la acción legal más adecuada para proteger los derechos fundamentales de la comunidad Wayúu, considerando la jurisprudencia de la Corte Constitucional sobre consulta previa?",
+    "options": {
+      "A": "Interponer una acción de inconstitucionalidad contra el Decreto 1320 de 1998 por ser contrario al Convenio 169 de la OIT.",
+      "B": "Solicitar la revisión de la acción de tutela ante la Corte Constitucional, argumentando la violación del derecho a la consulta previa.",
+      "C": "Presentar una acción de grupo para obtener compensaciones económicas por los daños sufridos.",
+      "D": "Iniciar un proceso de responsabilidad civil extracontractual contra la empresa por los perjuicios causados."
+    },
+    "correct_answer": "B",
+    "explanation": "La Corte Constitucional ha establecido (ej. T-769/09) que la consulta previa es un derecho fundamental protegible vía tutela. La revisión ante la Corte es la vía más efectiva para garantizar una solución acorde al bloque de constitucionalidad (Convenio 169 OIT)."
+  },
+  {
+    "id": 50,
+    "number": "2",
+    "statement": "Caso: La comunidad indígena Wayúu en La Guajira enfrenta un conflicto con la minera 'Minerales del Norte S.A.' por una licencia ambiental otorgada en 2022 sin consulta previa efectiva. Se descubre que un funcionario del Ministerio de Minas influyó en la aprobación acelerada de la licencia. Pregunta: Suponiendo que la comunidad Wayúu decide impugnar administrativamente la licencia ambiental otorgada, ¿cuál es el recurso administrativo más apropiado para solicitar su revocatoria directa?",
+    "options": {
+      "A": "Recurso de reposición ante el Ministerio de Ambiente.",
+      "B": "Recurso de apelación ante la Autoridad Nacional de Licencias Ambientales (ANLA).",
+      "C": "Solicitud de revocatoria directa ante el Ministerio de Ambiente, alegando desviación de poder.",
+      "D": "Acción de nulidad y restablecimiento del derecho ante el Tribunal Administrativo de La Guajira."
+    },
+    "correct_answer": "C",
+    "explanation": "El artículo 93 del CPACA permite la revocatoria directa de un acto administrativo por causales como la manifiesta oposición a la Constitución o la ley, o cuando se demuestra desviación de poder (fines distintos a los previstos en la norma)."
+  },
+  {
+    "id": 51,
+    "number": "3",
+    "statement": "Caso: El abogado que representa a la comunidad Wayúu contra la minera 'Minerales del Norte S.A.' recibe una oferta de la misma empresa para trabajar como consultor en otro proyecto minero diferente al actual. Pregunta: ¿Qué debe hacer el abogado para cumplir con la Ley 1123 de 2007 (Código Disciplinario del Abogado)?",
+    "options": {
+      "A": "Aceptar la oferta, informando a la comunidad y obteniendo su consentimiento.",
+      "B": "Rechazar la oferta y continuar la representación sin informar a la comunidad.",
+      "C": "Renunciar a la representación y aceptar la oferta, notificando a ambas partes.",
+      "D": "Rechazar la oferta y, si su imparcialidad está comprometida, renunciar a la representación."
+    },
+    "correct_answer": "D",
+    "explanation": "La Ley 1123 de 2007 (Art. 34) prohíbe conflictos de intereses. El abogado debe preservar su independencia y lealtad; si la oferta genera una duda razonable sobre su imparcialidad, debe apartarse del caso."
+  },
+  {
+    "id": 52,
+    "number": "1",
+    "statement": "Caso: En un proceso ejecutivo basado en un pagaré, el demandante obtiene el mandamiento de pago. El demandado alega que pagó la deuda antes de la notificación, pero no propuso la excepción de pago dentro del término legal. Pregunta: ¿Qué acción puede tomar el demandado para evitar la ejecución?",
+    "options": {
+      "A": "Interponer un recurso de reposición contra el mandamiento de pago.",
+      "B": "Proponer una excepción de pago documentado después del término.",
+      "C": "Iniciar un proceso declarativo separado para declarar la inexistencia de la deuda.",
+      "D": "Solicitar la nulidad del proceso por falta de pruebas."
+    },
+    "correct_answer": "C",
+    "explanation": "Según el artículo 442 del Código General del Proceso, las excepciones de mérito deben presentarse dentro de los 10 días siguientes a la notificación. Si no se hizo, el deudor puede acudir a un proceso declarativo para que se declare la extinción de la obligación y usar dicha sentencia para oponerse a la ejecución (Art. 442 parágrafo)."
+  },
+  {
+    "id": 53,
+    "number": "2",
+    "statement": "Caso: Un abogado representa a un cliente en una acción de tutela contra una entidad pública que denegó un servicio de salud. Durante el proceso, descubre que la entidad aplicó una norma que podría ser inconstitucional. Pregunta: ¿Cuál es la acción más adecuada para defender la Constitución?",
+    "options": {
+      "A": "Argumentar en la tutela la violación de los derechos fundamentales del cliente y la posible inconstitucionalidad de la norma.",
+      "B": "Presentar una acción popular para proteger los derechos colectivos afectados.",
+      "C": "Interponer una acción de inconstitucionalidad ante la Corte Constitucional.",
+      "D": "Informar a la Procuraduría General sobre posibles faltas disciplinarias de los funcionarios."
+    },
+    "correct_answer": "A",
+    "explanation": "En una acción de tutela, el abogado debe priorizar la protección de los derechos fundamentales. El juez de tutela tiene la facultad de aplicar la excepción de inconstitucionalidad (Art. 4 CP) para inaplicar la norma al caso concreto si esta vulnera la Carta Magna."
+  },
+  {
+    "id": 54,
+    "number": "3",
+    "statement": "Caso: Un abogado redacta un poder para representar a un cliente en un proceso civil. Pregunta: ¿Cuál de las siguientes afirmaciones es correcta según el Código General del Proceso?",
+    "options": {
+      "A": "El poder general para toda clase de procesos debe conferirse por escritura pública.",
+      "B": "El poder especial para un proceso específico puede conferirse por documento privado.",
+      "C": "El poder debe ser presentado personalmente por el poderdante ante el juez.",
+      "D": "La sustitución de poder no requiere notificación al poderdante."
+    },
+    "correct_answer": "B",
+    "explanation": "Según el artículo 74 del Código General del Proceso, el poder especial puede conferirse por documento privado. Actualmente, con el mensaje de datos (Ley 2213 de 2022), basta con la antefirma sin necesidad de presentación personal o reconocimiento ante notario para poderes especiales."
+  },
+  {
+    "id": 55,
+    "number": "4",
+    "statement": "Caso: En un caso de homicidio, el acusado alega que actuó en legítima defensa tras ser atacado con un arma blanca. Pregunta: ¿Cuáles son los requisitos que debe probar para que esta causal sea aceptada?",
+    "options": {
+      "A": "Que hubo una agresión ilegítima, que la defensa fue necesaria y proporcional, y que no provocó la agresión.",
+      "B": "Que temía por su vida y no tenía otra opción más que defenderse.",
+      "C": "Que la víctima era conocida por ser violenta y que el acusado actuó en pánico.",
+      "D": "Que no había intención de matar, solo de defenderse."
+    },
+    "correct_answer": "A",
+    "explanation": "El artículo 32 (numeral 6) del Código Penal define la legítima defensa bajo la concurrencia de: necesidad de defender un derecho propio o ajeno contra injusta agresión actual o inminente, siempre que la defensa sea proporcionada."
+  },
+  {
+    "id": 56,
+    "number": "5",
+    "statement": "Caso: Un ciudadano desea impugnar un acto administrativo que le deniega una licencia de construcción. Debe redactar un recurso de reposición. Pregunta: ¿Cuál de los siguientes elementos es esencial en la redacción de este recurso?",
+    "options": {
+      "A": "Una exposición detallada de los hechos y fundamentos jurídicos que sustentan la impugnación.",
+      "B": "Una solicitud de medidas cautelares para suspender los efectos del acto.",
+      "C": "La presentación de nuevas pruebas que no fueron consideradas en el procedimiento original.",
+      "D": "La citación de jurisprudencia de la Corte Constitucional sobre casos similares."
+    },
+    "correct_answer": "A",
+    "explanation": "Según el artículo 77 del CPACA, los recursos deben interponerse por escrito, expresando concretamente los motivos de inconformidad y los fundamentos legales, además de relacionar las pruebas que se desea hacer valer."
+  },
+  {
+    "id": 57,
+    "number": "1",
+    "statement": "Caso: Una sociedad anónima desea aumentar su capital social mediante la emisión de nuevas acciones. Pregunta: ¿Cuál de las siguientes afirmaciones es correcta según el Código de Comercio?",
+    "options": {
+      "A": "La decisión debe ser aprobada por la asamblea general con mayoría simple.",
+      "B": "Los accionistas tienen derecho de preferencia para suscribir las nuevas acciones.",
+      "C": "El aumento de capital no requiere registro en la cámara de comercio.",
+      "D": "La emisión de nuevas acciones siempre implica la modificación del objeto social."
+    },
+    "correct_answer": "B",
+    "explanation": "Según el artículo 388 del Código de Comercio, los accionistas tienen derecho de preferencia para suscribir nuevas acciones en proporción a su participación."
+  },
+  {
+    "id": 58,
+    "number": "2",
+    "statement": "Caso: En la Sentencia C-060/23, la Corte Constitucional analizó la interpretación del Consejo de Estado sobre el artículo 135 del CPACA, relacionado con los requisitos de admisibilidad de la acción de nulidad por inconstitucionalidad. Pregunta: ¿Cuál fue la decisión de la Corte?",
+    "options": {
+      "A": "Declaró exequible la interpretación del Consejo de Estado.",
+      "B": "Declaró inexequible la interpretación por violar el derecho de acceso a la justicia.",
+      "C": "Condicionó la exequibilidad a ciertos requisitos.",
+      "D": "Remitió el caso al Congreso para que legisle al respecto."
+    },
+    "correct_answer": "A",
+    "explanation": "En la Sentencia C-060/23, la Corte Constitucional declaró exequible la interpretación del Consejo de Estado sobre el artículo 135 del CPACA, considerando que no violaba el acceso a la justicia."
+  },
+  {
+    "id": 59,
+    "number": "3",
+    "statement": "Caso: Un abogado asesora a una comunidad indígena que reclama la consulta previa para un proyecto minero. La empresa argumenta que no es necesaria porque el proyecto no afecta directamente sus tierras. Pregunta: ¿Qué debe hacer el abogado?",
+    "options": {
+      "A": "Recomendar a la comunidad presentar una acción de tutela por violación del derecho a la consulta previa.",
+      "B": "Sugerir una acción popular para proteger el medio ambiente.",
+      "C": "Interponer una acción de inconstitucionalidad contra la norma que regula la minería.",
+      "D": "Negociar directamente con la empresa para obtener beneficios económicos."
+    },
+    "correct_answer": "A",
+    "explanation": "La consulta previa es un derecho fundamental (Sentencia T-129/11). Una acción de tutela es el mecanismo adecuado para protegerlo frente a amenazas o vulneraciones concretas."
+  },
+  {
+    "id": 60,
+    "number": "4",
+    "statement": "Caso: Un cliente solicita al abogado redactar un contrato de arrendamiento. Pregunta: ¿Qué cláusula es esencial según el Código Civil?",
+    "options": {
+      "A": "La descripción detallada de las mejoras que el arrendatario puede realizar.",
+      "B": "La duración del contrato y las condiciones de terminación.",
+      "C": "La obligación del arrendador de pagar los servicios públicos.",
+      "D": "La autorización para subarrendar sin consentimiento del arrendador."
+    },
+    "correct_answer": "B",
+    "explanation": "Según el artículo 1974 y subsiguientes del Código Civil, para que el contrato sea ejecutable y claro, debe incluir la duración y las condiciones bajo las cuales se dará por terminado."
+  },
+  {
+    "id": 61,
+    "number": "5",
+    "statement": "Caso: Un abogado recibe una oferta para representar a un cliente acusado de corrupción, pero ya representa a la víctima del caso. Pregunta: ¿Qué debe hacer según la Ley 1123 de 2007?",
+    "options": {
+      "A": "Aceptar la representación si ambas partes consienten.",
+      "B": "Rechazar la representación del acusado por conflicto de intereses.",
+      "C": "Representar a ambos si el caso no llega a juicio.",
+      "D": "Solicitar autorización al juez para la doble representación."
+    },
+    "correct_answer": "B",
+    "explanation": "Según el artículo 34 de la Ley 1123 de 2007, el abogado debe evitar conflictos de intereses. Representar simultáneamente a imputado y víctima es una falta ética grave e insubsanable."
+  },
+  {
+    "id": 62,
+    "number": "6",
+    "statement": "Caso: Un acusado de hurto agravado alega inimputabilidad por trastorno mental. Pregunta: ¿Qué debe probar según el Código Penal?",
+    "options": {
+      "A": "Que el trastorno le impidió comprender la ilicitud o actuar conforme a esa comprensión.",
+      "B": "Que el trastorno fue diagnosticado antes del delito.",
+      "C": "Que el trastorno fue causado por la víctima.",
+      "D": "Que el trastorno es permanente."
+    },
+    "correct_answer": "A",
+    "explanation": "Según el artículo 33 del Código Penal colombiano, es inimputable quien al momento de ejecutar la conducta no tenga la capacidad de comprender su ilicitud o de determinarse de acuerdo con esa comprensión por inmadurez psicológica o trastorno mental."
+  },
+  {
+    "id": 63,
+    "number": "7",
+    "statement": "Caso: Una norma municipal restringe el derecho de reunión en espacios públicos. Pregunta: ¿Qué acción debe tomar un abogado para defender la Constitución?",
+    "options": {
+      "A": "Presentar una acción de inconstitucionalidad ante la Corte Constitucional.",
+      "B": "Interponer una acción de tutela por violación del derecho de reunión.",
+      "C": "Solicitar una conciliación con la alcaldía.",
+      "D": "Presentar una queja ante la Defensoría del Pueblo."
+    },
+    "correct_answer": "A",
+    "explanation": "Según el artículo 241 de la Constitución Política, la acción de inconstitucionalidad es el mecanismo para retirar del ordenamiento jurídico normas que contradigan los preceptos constitucionales."
+  },
+  {
+    "id": 64,
+    "number": "8",
+    "statement": "Caso: Un acto administrativo es notificado al ciudadano, pero no indica los recursos procedentes. Pregunta: ¿Qué debe hacer el ciudadano?",
+    "options": {
+      "A": "Interponer un recurso de reposición dentro de los 10 días.",
+      "B": "Presentar una acción de nulidad y restablecimiento del derecho.",
+      "C": "Solicitar la nulidad del acto por falta de motivación.",
+      "D": "Esperar la ejecutoria del acto para impugnarlo."
+    },
+    "correct_answer": "B",
+    "explanation": "Según el artículo 137 del CPACA, si el acto es ilegal o carece de los requisitos de notificación (como indicar recursos), procede la acción de nulidad y restablecimiento para cuestionar su validez ante la jurisdicción."
+  },
+  {
+    "id": 65,
+    "number": "9",
+    "statement": "Caso: Un abogado redacta un contrato de compraventa de acciones. Pregunta: ¿Qué debe incluir para cumplir con el Código de Comercio?",
+    "options": {
+      "A": "La descripción del objeto social de la sociedad.",
+      "B": "La identificación de las partes, el precio y las condiciones de transferencia.",
+      "C": "La autorización de la Superintendencia de Sociedades.",
+      "D": "La lista de accionistas de la sociedad."
+    },
+    "correct_answer": "B",
+    "explanation": "Conforme al artículo 871 del Código de Comercio y normas sobre contratos, los elementos esenciales son la determinación de las partes, el precio cierto y el modo en que se perfeccionará la transferencia."
+  },
+  {
+    "id": 66,
+    "number": "10",
+    "statement": "Caso: En un proceso penal, el juez deniega una prueba solicitada por la defensa. Pregunta: ¿Qué puede hacer el abogado?",
+    "options": {
+      "A": "Interponer un recurso de apelación contra la decisión.",
+      "B": "Solicitar la nulidad del proceso por violación del debido proceso.",
+      "C": "Presentar la prueba en la audiencia de juicio.",
+      "D": "Solicitar la recusación del juez."
+    },
+    "correct_answer": "A",
+    "explanation": "Según el artículo 176 y siguientes de la Ley 906 de 2004, el auto que deniega la práctica de una prueba en la audiencia preparatoria es susceptible del recurso de apelación."
+  },
+  {
+    "id": 67,
+    "number": "11",
+    "statement": "Caso: En un contrato de arrendamiento, el arrendatario no paga la renta por tres meses. El arrendador desea terminar el contrato. Pregunta: ¿Qué debe hacer según el Código Civil?",
+    "options": {
+      "A": "Notificar al arrendatario y presentar una demanda de restitución del inmueble.",
+      "B": "Cambiar las cerraduras del inmueble para recuperar la posesión.",
+      "C": "Solicitar una conciliación obligatoria antes de demandar.",
+      "D": "Presentar una acción de tutela por violación del derecho de propiedad."
+    },
+    "correct_answer": "A",
+    "explanation": "El artículo 2000 del Código Civil y la Ley 820 de 2003 establecen que ante la mora, el arrendador debe dar por terminado el contrato y acudir al juez civil para la restitución del bien."
+  },
+  {
+    "id": 68,
+    "number": "12",
+    "statement": "Caso: Un abogado descubre que su cliente mintió sobre hechos relevantes en un proceso penal. Pregunta: ¿Qué debe hacer según la Ley 1123 de 2007?",
+    "options": {
+      "A": "Continuar la representación, pero informar al juez en privado.",
+      "B": "Renunciar a la representación por violación del deber de lealtad.",
+      "C": "Presentar pruebas que contradigan al cliente sin su consentimiento.",
+      "D": "Mantener la confidencialidad y continuar la representación."
+    },
+    "correct_answer": "B",
+    "explanation": "La Ley 1123 de 2007 establece el deber de lealtad con el cliente y con la administración de justicia. Si el cliente utiliza los servicios del abogado para faltar a la verdad, el abogado debe renunciar para no comprometer su ética."
+  },
+  {
+    "id": 69,
+    "number": "1",
+    "statement": "La eficacia directa de los derechos fundamentales tiende a justificar el activismo judicial... La anterior es una afirmación imprecisa, debido a que:",
+    "options": {
+      "A": "la eficacia directa de los derechos fundamentales en materia constitucional depende del desarrollo legislativo más no de una labor judicial.",
+      "B": "la interpretación judicial de los derechos fundamentales se debe atener a lo expresamente señalado por la labor legislativa.",
+      "C": "el Legislador desarrolla los derechos fundamentales por medio de leyes estatutarias, que se deben referir también a instrumentos judiciales para hacerlos efectivos.",
+      "D": "el Legislador desarrolla los derechos fundamentales por medio de leyes marco, que se deben referir también a instrumentos judiciales para hacerlos efectivos."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 70,
+    "number": "2",
+    "statement": "“La virtualidad del derecho internacional está confirmada por la experiencia, la práctica de los Estados y la jurisprudencia... Entre los siguientes, el argumento sobre derecho internacional que mejor se relaciona con el texto anterior indica que:",
+    "options": {
+      "A": "su existencia se constata por la vía de fuentes como la costumbre y la jurisprudencia, se trata de un derecho autónomo que regula relaciones entre sujetos de igual jerarquía y que a pesar de su importancia política, social y económica carece de coercitividad.",
+      "B": "difiere de otros porque regula relaciones entre Estados y no entre individuos y en consecuencia requiere una menor institucionalización, lo que puede redundar en una eventual imperfección e inadecuación dentro de la estructura de la sociedad internacional.",
+      "C": "se fundamenta en la costumbre y la jurisprudencia, que son características del derecho internacional, por lo que se trata de un derecho autónomo que regula relaciones entre sujetos no jerarquizados para cumplir los objetivos de la sociedad internacional.",
+      "D": "cuenta con una estructura propia, regula la relación entre los derechos estatales para cumplir sus objetivos y necesidades, a pesar de su menor institucionalización social y jurídica desde contextos transnacionales específicamente establecidos por los operadores jurídicos."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 71,
+    "number": "3",
+    "statement": "Caso: Desde 1980 hasta 1995, Adela tuvo unión marital de hecho con Simón... En 1996 solicitó el reconocimiento de la pensión de sobreviviente, la cual fue negada. Con el fin de que le sea reconocida la pensión, el abogado de Adela debería instaurar una:",
+    "options": {
+      "A": "tutela, invocando la defensa de los derechos fundamentales por vulneración del mínimo vital, ante un juez de reparto de tutelas.",
+      "B": "demanda de nulidad de la resolución que negó la solicitud que hizo la viuda a la entidad oficial ante un juez administrativo.",
+      "C": "acción ordinaria basada en la obligatoriedad de los precedentes constitucionales para las autoridades administrativas ante un juez administrativo.",
+      "D": "denuncia ante el ente de vigilancia y control de la entidad pública, para que le ordene reconocer la pensión de sobreviviente."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 72,
+    "number": "4",
+    "statement": "Caso: X desea contratar a Y como empleada doméstica para que labore 3 días a la semana... Si X consultara a un profesional del derecho, este debería aconsejarle que celebre un contrato con Y en el que se estipule el pago:",
+    "options": {
+      "A": "del auxilio de transporte, salario diario y algunas de las prestaciones sociales, debido a que es considerada una trabajadora dependiente.",
+      "B": "únicamente del salario diario y del auxilio de transporte, por tratarse de un trabajo por días en el que no se causan prestaciones sociales.",
+      "C": "únicamente del salario diario y del auxilio de transporte, toda vez que considera que el contrato por celebrar es de prestación de servicios.",
+      "D": "del salario diario, el auxilio de transporte y de las prestaciones sociales a que haya lugar, así sea el trabajo por días."
+    },
+    "correct_answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 73,
+    "number": "5",
+    "statement": "Según el artículo 1.º de la Ley 54 de 1990 se denominará unión marital de hecho a la conformada por un hombre y una mujer que, sin estar casados, establecen una comunidad de vida permanente y singular. Con fundamento en el principio de eficacia, la expresión “comunidad de vida” debe interpretarse como:",
+    "options": {
+      "A": "que existe una obligación de cohabitación entre los compañeros permanentes.",
+      "B": "que la comunidad de vida lleva implícita una comunidad de bienes entre los compañeros permanentes.",
+      "C": "que ambos consortes se deben socorro y ayuda mutua hasta que la unión se deshaga jurídicamente.",
+      "D": "que la comunidad de vida debe ser estable en el tiempo y monogámica."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 74,
+    "number": "6",
+    "statement": "Caso: Relato sobre Oliver Wendell Holmes y Learned Hand sobre 'hacer justicia'. El texto pone de presente la problemática de las fuentes formales del derecho. Entonces, la fuente formal que se discute es la:",
+    "options": {
+      "A": "ley, porque los magistrados están siempre creando normas y, por tanto, instituyendo legislación en cada uno de sus pronunciamientos.",
+      "B": "jurisprudencia, porque las decisiones de los magistrados más allá de la discusión del contenido moral de la justicia son esenciales en la interpretación del derecho.",
+      "C": "costumbre, porque esta surge de acuerdo con los precedentes o con los fallos tradicionales de los jueces en los mismos casos.",
+      "D": "doctrina, como quiera que los argumentos de los jueces se constituyen en la teoría jurídica o científica del derecho."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 75,
+    "number": "7",
+    "statement": "Caso: Ante un juez de familia se presentó una demanda de nulidad de una unión marital de hecho, alegando que la compañera permanente tenía 13 años... El juez negó la declaratoria indicando que esta causal operaba para el matrimonio y no para la unión marital de hecho. El tipo de interpretación que realizó el juez fue:",
+    "options": {
+      "A": "sistemática, porque tuvo que acudir a las normas que regulan la unión marital de hecho para establecer la posible nulidad.",
+      "B": "teleológica, porque entendió que el pensamiento del legislador cuando se reconoció la unión marital de hecho no era la de equipararla al matrimonio.",
+      "C": "gramatical, porque se puede deducir del enunciado del artículo citado que la declaratoria de nulidad solo opera para el matrimonio.",
+      "D": "histórica, porque tuvo en cuenta aquellas sentencias de la Corte Constitucional que se han dictado desde que se reconoció la unión marital de hecho."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 76,
+    "number": "8",
+    "statement": "Caso: Manuel, pintor de profesión, suscribió con una empresa un contrato para restaurar obras de arte, trabajando sin interrupciones, recibiendo remuneración y bajo órdenes y vigilancia. El texto jurídico que contempla la situación laboral de Manuel es:",
+    "options": {
+      "A": "el Código Civil, que establece el contrato de obra.",
+      "B": "el Código Sustantivo del Trabajo, que define cuál es el contrato laboral.",
+      "C": "el Decreto 933 de 2003, que define cuál es el contrato de aprendizaje.",
+      "D": "la Ley 80 de 1993, que establece el contrato de prestación de servicios."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 77,
+    "number": "9",
+    "statement": "Caso: Ana, adolescente, madre de Juan, demanda alimentos. El juez hace uso de las reglas de la interpretación extensiva. Si al momento de revisar la viabilidad de la demanda se aplica las reglas de interpretación restrictiva al artículo en mención, la decisión sería:",
+    "options": {
+      "A": "el rechazo de la demanda, aduciendo que los actos permitidos para el adolescente están contemplados expresa y únicamente en nuestro Código Civil.",
+      "B": "el rechazo de la demanda, invocando la incapacidad relativa de la madre para el ejercicio de la representación judicial.",
+      "C": "la inadmisión de la demanda por indebida representación, y la exigencia de la presencia de los abuelos de Juan.",
+      "D": "la inadmisión de la demanda por incapacidad de la madre, y la exigencia de la presencia del padre de Juan."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 78,
+    "number": "10",
+    "statement": "Caso: En el ejercicio de su cargo, un alcalde vulnera el principio de legalidad al momento de tomar una decisión por decreto. El significado del principio de legalidad en el caso descrito se entiende como:",
+    "options": {
+      "A": "la necesidad de contar con una norma previa y escrita para hablar de delito.",
+      "B": "la exigencia de establecer un tributo por un órgano competente.",
+      "C": "la existencia de un procedimiento previo y claro para tomar una decisión en la norma.",
+      "D": "el sometimiento del ejercicio del poder público al ordenamiento jurídico."
+    },
+    "correct_answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 79,
+    "number": "11",
+    "statement": "Caso: Pedro dispara a Juan, pero la necropsia revela que Juan había muerto dos horas antes por un infarto. El juez declara inocente a Pedro por ausencia de objeto material (conducta atípica). El método de interpretación de la ley que utilizó el juez fue:",
+    "options": {
+      "A": "gramatical.",
+      "B": "sistemático.",
+      "C": "teleológico.",
+      "D": "histórico."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 80,
+    "number": "12",
+    "statement": "Caso: Una secretaría de planeación municipal ordena a Pedro demoler una casa en construcción basándose en el POT, debido a que no tiene licencia. Hacer uso de lo estipulado en el POT para tomar la decisión expuesta es:",
+    "options": {
+      "A": "pertinente, porque el POT permite regular el desarrollo urbanístico.",
+      "B": "impertinente, porque el POT solo se aplica en ciudades capitales.",
+      "C": "pertinente, porque el POT es en sí mismo un Acto Administrativo.",
+      "D": "impertinente, porque la licencia de construcción está en trámite."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 81,
+    "number": "13",
+    "statement": "Caso: El artículo 94 de la Constitución prevé que la enunciación de derechos no es negación de otros inherentes. Un juez interpreta este artículo reclamando la dignidad de la persona como fin. En la postura del juez prevalece el método de interpretación:",
+    "options": {
+      "A": "teleológico sobre el sistemático.",
+      "B": "histórico sobre el gramatical.",
+      "C": "gramatical sobre el histórico.",
+      "D": "sistemático sobre el gramatical."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 82,
+    "number": "14",
+    "statement": "La Corte Constitucional, en sus consideraciones sobre la muerte digna o eutanasia, consideró que el derecho a la vida no es absoluto sino limitado y vinculado a la dignidad humana. La interpretación que hizo la Corte sobre esta temática es:",
+    "options": {
+      "A": "gramatical y literal.",
+      "B": "teológica y confesional.",
+      "C": "histórica y gramatical.",
+      "D": "sistemática y teleológica."
+    },
+    "correct_answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 83,
+    "number": "15",
+    "statement": "Caso: Un funcionario de carrera administrativa es removido por presunta corrupción. Interpone acción de nulidad y restablecimiento. De las siguientes fuentes formales, todas corresponden a las que el juez deba considerar, excepto:",
+    "options": {
+      "A": "La costumbre, como fuente del derecho que sirve para interpretar las decisiones judiciales.",
+      "B": "La resolución expedida por el alcalde mediante la cual fue declarado insubsistente.",
+      "C": "Las normas constitucionales encargadas de regular la carrera administrativa.",
+      "D": "Las normas que regulan el empleo público en Colombia desde el rango legislativo."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 84,
+    "number": "16",
+    "statement": "Caso: Juan se presenta ante un comisario de familia para reconocer a su hijo Pedro, concebido dentro del matrimonio con María. El comisario afirma que no tiene competencia. La decisión que toma el funcionario es:",
+    "options": {
+      "A": "pertinente, porque Juan debe acudir ante un notario para reconocer a Pedro como su hijo.",
+      "B": "impertinente, porque el Código de la Infancia y Adolescencia fijó tal competencia en cabeza del comisario de familia.",
+      "C": "pertinente, porque Juan debe acudir ante un juez para reconocer a Pedro como su hijo.",
+      "D": "impertinente, porque el hijo concebido dentro del matrimonio está amparado en la ley por la presunción de paternidad."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 85,
+    "number": "17",
+    "statement": "Caso: Al entrar en vigencia el Decreto-Ley 2277 de 1979, no reconocía como profesionales a los licenciados en filosofía. El abogado alegó que su formación equivalía a la de licenciados en educación. El argumento del abogado fue:",
+    "options": {
+      "A": "aplicar el principio de igualdad positiva igualando el caso no regulado al regulado en la ley.",
+      "B": "aludir a la autoridad académica por su tradición en formación de licenciados.",
+      "C": "fundar la razón de la norma, de mayor a menor: quien puede lo más, puede lo menos.",
+      "D": "fundar la razón de la norma al indicar que quien puede lo más, puede lo menos."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 86,
+    "number": "18",
+    "statement": "Los títulos valores son documentos necesarios para legitimar el ejercicio del derecho literal y autónomo. Con fundamento en su descripción, puede afirmarse que prestan mérito ejecutivo aquellos que contengan una obligación:",
+    "options": {
+      "A": "clara y expresa, cuya exigibilidad debe definir el juez a favor de un acreedor.",
+      "B": "clara y exigible, cuyo valor se encuentra sometido a una condición inevitable.",
+      "C": "clara, expresa y exigible, constituida por el agente oficioso de un tercero.",
+      "D": "clara, expresa y exigible, a favor de un acreedor que proviene del deudor."
+    },
+    "correct_answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 87,
+    "number": "19",
+    "statement": "Caso: Un funcionario administrativo deja sin efectos una norma legal porque considera que vulnera la Constitución, convirtiéndolo en su actuar regular. Tal actuación debe rechazarse, porque:",
+    "options": {
+      "A": "no analiza la norma en el caso concreto y atenta contra el principio constitucional aplicable directamente a la integración de la Constitución.",
+      "B": "desconoce el principio constitucional pro homine, pues siempre deben interpretarse las disposiciones legales en beneficio de la persona.",
+      "C": "vulnera claramente el principio de corrección funcional, pues al administrador no le está dada la competencia de declarar inconstitucionales las disposiciones legales.",
+      "D": "viola el principio de fuerza normativa de la Constitución, ya que solo la usa como catálogo de principios, pero no los aplica de forma directa."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 88,
+    "number": "20",
+    "statement": "Si la ley penal establece medidas de aseguramiento... la conclusión es que si una persona fue privada de la libertad y se le declara inocente, podrá reclamar al Estado. Esta conclusión se puede inferir de la premisa, porque:",
+    "options": {
+      "A": "en derecho penal siempre se da la posibilidad de que exista responsabilidad extracontractual del Estado.",
+      "B": "la privación de la libertad, sea injusta o no, acarrea responsabilidad extracontractual en cabeza del Estado.",
+      "C": "desde que exista un daño jurídico injusto, en cualquier caso, será posible hablar de la responsabilidad estatal.",
+      "D": "demostrado que la privación de la libertad fue injusta, cabe la responsabilidad del Estado por daños sufridos."
+    },
+    "correct_answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 89,
+    "number": "21",
+    "statement": "Caso: Un juez administrativo sostiene en un fallo de tutela que los tratados internacionales de DDHH tienen una jerarquía superior a la misma Constitución de Colombia. La postura del juez presenta un error que se sintetiza en:",
+    "options": {
+      "A": "Desconocer el valor igualitario que existe entre los tratados internacionales sobre DDHH y las normas constitucionales.",
+      "B": "Olvidar que los tratados internacionales deben ser aprobados por el legislativo colombiano para tener un valor supra constitucional.",
+      "C": "Omitir que el control constitucional dado por la Corte Constitucional a los tratados es necesario para hablar de jerarquía superior.",
+      "D": "Relegar el valor supra constitucional de los tratados solo a los que hablan de Derechos Humanos."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 90,
+    "number": "1",
+    "statement": "Caso: Adjudicación judicial de apoyos\n\nSituación\n\nJosé, de 80 años, es viudo y tiene tres hijos adultos: Pedro, que está desempleado; Ana, que es abogada; y Luis, que es odontólogo. José, Pedro y Luis son propietarios, en partes iguales, de un apartamento en el que solo conviven José y Pedro, quienes no se dirigen la palabra. Desde hace años, Ana y Luis han respondido por los gastos de servicios públicos, administración e impuesto predial del apartamento y por los alimentos de su padre porque, por un lado, él no recibe ni pensión ni rentas y, por otro, Pedro se niega a trabajar y a pagar la parte que le corresponde de los gastos mencionados (tanto de los propios como de los de su padre). Ana ha demandado a su hermano Pedro para que este le restituya las sumas que ella ha pagado en su favor: su parte de los servicios públicos, de las administraciones, del impuesto predial y de los alimentos de su padre. Recientemente, José ha mostrado un rápido deterioro en su salud, a nivel mental y físico, que llevó a sus médicos tratantes a recomendar que sea internado en un hogar geriátrico, para que reciba los cuidados profesionales necesarios que le garanticen una vida digna.\n\nEnunciados del Caso l\n\nEnunciado 1\n\nLa única forma de financiar la estadía del padre, en un hogar geriátrico implica la venta del apartamento y el uso de las partes que reciban José y Luis para esos fines, ya que no cuentan con la solidaridad de Pedro. Frente a las dudas sobre la salud mental de José, su hijo Luis le pide asesoría a su hermana Ana para identificar los marcos jurídicos apropiados de cara a las decisiones complejas que se deben tomar. Ante la petición de Luis, Ana le informa a este que las fuentes jurídicas pertinentes y aplicables en esta situación, teniendo en cuenta tanto la protección y el cuidado de José como la gestión justa de los bienes son:",
+    "options": {
+      "A": "la Convención sobre los Derechos de las Personas con Discapacidad y la Constitución Política de Colombia, en lo que atañe a la protección y la asistencia de las personas de la tercera edad.",
+      "B": "la Constitución Política de Colombia, en lo que atañe a la protección y la asistencia de las personas de la tercera edad, y el Código General del Proceso, en las reglas de adjudicación de apoyos.",
+      "C": "la ley que establece el régimen para el ejercicio de la capacidad legal de las personas con discapacidad mayores de edad y la ley sobre protección de personas con discapacidad mental.",
+      "D": "el Código General del Proceso, en las reglas de adjudicación de apoyos, y la ley que establece el régimen para el ejercicio de la capacidad legal de las personas con discapacidad mayores de edad."
+    },
+    "correct_answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 91,
+    "number": "2",
+    "statement": "Caso: Adjudicación judicial de apoyos\n\nSituación\n\nJosé, de 80 años, es viudo y tiene tres hijos adultos: Pedro, que está desempleado; Ana, que es abogada; y Luis, que es odontólogo. José, Pedro y Luis son propietarios, en partes iguales, de un apartamento en el que solo conviven José y Pedro, quienes no se dirigen la palabra. Desde hace años, Ana y Luis han respondido por los gastos de servicios públicos, administración e impuesto predial del apartamento y por los alimentos de su padre porque, por un lado, él no recibe ni pensión ni rentas y, por otro, Pedro se niega a trabajar y a pagar la parte que le corresponde de los gastos mencionados (tanto de los propios como de los de su padre). Ana ha demandado a su hermano Pedro para que este le restituya las sumas que ella ha pagado en su favor: su parte de los servicios públicos, de las administraciones, del impuesto predial y de los alimentos de su padre. Recientemente, José ha mostrado un rápido deterioro en su salud, a nivel mental y físico, que llevó a sus médicos tratantes a recomendar que sea internado en un hogar geriátrico, para que reciba los cuidados profesionales necesarios que le garanticen una vida digna.\n\nEnunciados del Caso l\n\nEnunciado 2\n\nEn caso de que se inicien los trámites para adjudicar judicialmente los apoyos por parte de Ana y Luis, para la toma de decisiones en favor de José, los documentos jurídicamente decisivos y pertinentes que se deben aportar son",
+    "options": {
+      "A": "el certificado de discapacidad mental de José que expida el psiquiatra y la notificación a las personas que pueden actuar como su apoyo.",
+      "B": "el poder general para representar a José en la toma de cualquier tipo de decisión que le afecte y el informe para la valoración de apoyos.",
+      "C": "el listado de personas que pueden actuar como apoyo de José y el certificado de discapacidad mental que expida el médico psiquiatra.",
+      "D": "el informe de valoración de apoyos de José y el listado de personas que pueden actuar como su apoyo en la toma de decisiones"
+    },
+    "correct_answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 92,
+    "number": "3",
+    "statement": "Caso: Adjudicación judicial de apoyos\n\nSituación\n\nJosé, de 80 años, es viudo y tiene tres hijos adultos: Pedro, que está desempleado; Ana, que es abogada; y Luis, que es odontólogo. José, Pedro y Luis son propietarios, en partes iguales, de un apartamento en el que solo conviven José y Pedro, quienes no se dirigen la palabra. Desde hace años, Ana y Luis han respondido por los gastos de servicios públicos, administración e impuesto predial del apartamento y por los alimentos de su padre porque, por un lado, él no recibe ni pensión ni rentas y, por otro, Pedro se niega a trabajar y a pagar la parte que le corresponde de los gastos mencionados (tanto de los propios como de los de su padre). Ana ha demandado a su hermano Pedro para que este le restituya las sumas que ella ha pagado en su favor: su parte de los servicios públicos, de las administraciones, del impuesto predial y de los alimentos de su padre. Recientemente, José ha mostrado un rápido deterioro en su salud, a nivel mental y físico, que llevó a sus médicos tratantes a recomendar que sea internado en un hogar geriátrico, para que reciba los cuidados profesionales necesarios que le garanticen una vida digna.\n\nEnunciados del Caso l\n\nEnunciado 3\n\nSi Luis le propone a su hermana Ana que lo represente y, a la vez, que obre en nombre propio en los trámites para adjudicar judicialmente los apoyos para la toma de decisiones a favor de José, en cabeza tanto de Ana como de Luis; como abogada, Ana debería",
+    "options": {
+      "A": "aceptar el caso, toda vez que es lícito representar a un hermano en la adjudicación judicial de apoyos en favor del padre común.",
+      "B": "rechazar el caso, toda vez que ella tiene interés propio en que la venta del bien beneficie a Pedro, pues esto le facilitaría el cobro de sus acreencias.",
+      "C": "aceptar el caso, toda vez que ella no es copropietaria del bien que se pretende vender como resultado de la adjudicación de apoyos.",
+      "D": "rechazar el caso, toda vez que la adjudicación de apoyos debe incluir a Pedro en su calidad de hermano, hijo y copropietario del apartamento"
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 93,
+    "number": "4",
+    "statement": "Caso: Control de constitucionalidad\n\nSituación\n\nEl partido de gobierno, cumpliendo una promesa de campaña sobre la protección de los bienes culturales, impulsó la aprobación en el Congreso (con mayorías absolutas) de la Ley 123, mediante la cual se concedieron facultades extraordinarias al presidente de la República, por un término de seis meses, para establecer normas sobre bienes de interés cultural. Esta ley de facultades no fue solicitada expresamente por el Gobierno Nacional antes de su trámite legislativo. Posteriormente, en ejercicio de dichas facultades, el presidente expidió el Decreto Ley 456, por medio del cual se establecieron los Planes Especiales de Manejo y Protección para bienes de interés cultural, regulando además el uso del suelo en los municipios donde estos se encuentran. Adicionalmente, para efectos de regular el uso de los bienes de interés cultural y establecer de manera general las medidas de conservación a cargo de los propietarios, el presidente de la República expidió el Decreto reglamentario 789, que prescribió una contribución equivalente al 5% del avalúo catastral para los propietarios de dichos bienes. Un grupo de ciudadanos, preocupados por la preservación del orden constitucional, consulta a un abogado para que, en defensa de la supremacía constitucional, interponga las acciones correspondientes contra las normas que otorgaron y desarrollaron dichas facultades extraordinarias.\n\nEnunciados del Caso 2\n\nEnunciado 4\n\nAl analizar la viabilidad de demandar el Decreto reglamentario 789, que impone una contribución a los propietarios de bienes de interés cultural, el abogado debe explicar a los ciudadanos que, si se considera que este infringe directamente la Constitución, la acción de nulidad por inconstitucionalidad se debe interponer ante:",
+    "options": {
+      "A": "La Corte Constitucional, pues toda norma que se presuma inconstitucional debe ser revisada por esta corporación.",
+      "B": "La Corte Suprema de Justicia, como máxima instancia y cabeza de la jurisdicción ordinaria en Colombia.",
+      "C": "El Consejo de Estado, dado que es un decreto cuya competencia no corresponde a la Corte Constitucional.",
+      "D": "El Tribunal Administrativo de Cundinamarca, por tratarse de la regulación de una contribución."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 94,
+    "number": "5",
+    "statement": "Caso: Control de constitucionalidad\n\nSituación\n\nEl partido de gobierno, cumpliendo una promesa de campaña sobre la protección de los bienes culturales, impulsó la aprobación en el Congreso (con mayorías absolutas) de la Ley 123, mediante la cual se concedieron facultades extraordinarias al presidente de la República, por un término de seis meses, para establecer normas sobre bienes de interés cultural. Esta ley de facultades no fue solicitada expresamente por el Gobierno Nacional antes de su trámite legislativo. Posteriormente, en ejercicio de dichas facultades, el presidente expidió el Decreto Ley 456, por medio del cual se establecieron los Planes Especiales de Manejo y Protección para bienes de interés cultural, regulando además el uso del suelo en los municipios donde estos se encuentran. Adicionalmente, para efectos de regular el uso de los bienes de interés cultural y establecer de manera general las medidas de conservación a cargo de los propietarios, el presidente de la República expidió el Decreto reglamentario 789, que prescribió una contribución equivalente al 5% del avalúo catastral para los propietarios de dichos bienes. Un grupo de ciudadanos, preocupados por la preservación del orden constitucional, consulta a un abogado para que, en defensa de la supremacía constitucional, interponga las acciones correspondientes contra las normas que otorgaron y desarrollaron dichas facultades extraordinarias.\n\nEnunciados del Caso 2\n\nEnunciado 5\n\nRespecto al Decreto Ley 456, que establece los Planes Especiales de Manejo y Protección, el abogado debe informar a los ciudadanos que, por tratarse de un decreto expedido en ejercicio de facultades extraordinarias, la acción de inconstitucionalidad debe presentarse ante:",
+    "options": {
+      "A": "El Tribunal Administrativo de Cundinamarca, por ser un acto que afecta el uso del suelo a nivel local.",
+      "B": "El Consejo de Estado, en ejercicio de su función de control de legalidad de los actos del ejecutivo.",
+      "C": "Los Jueces Administrativos, en primera instancia, debido al tipo de acto administrativo expedido.",
+      "D": "La Corte Constitucional, ya que le corresponde examinar los decretos con fuerza de ley."
+    },
+    "correct_answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 95,
+    "number": "6",
+    "statement": "Caso: Control de constitucionalidad\n\nSituación\n\nEl partido de gobierno, cumpliendo una promesa de campaña sobre la protección de los bienes culturales, impulsó la aprobación en el Congreso (con mayorías absolutas) de la Ley 123, mediante la cual se concedieron facultades extraordinarias al presidente de la República, por un término de seis meses, para establecer normas sobre bienes de interés cultural. Esta ley de facultades no fue solicitada expresamente por el Gobierno Nacional antes de su trámite legislativo. Posteriormente, en ejercicio de dichas facultades, el presidente expidió el Decreto Ley 456, por medio del cual se establecieron los Planes Especiales de Manejo y Protección para bienes de interés cultural, regulando además el uso del suelo en los municipios donde estos se encuentran. Adicionalmente, para efectos de regular el uso de los bienes de interés cultural y establecer de manera general las medidas de conservación a cargo de los propietarios, el presidente de la República expidió el Decreto reglamentario 789, que prescribió una contribución equivalente al 5% del avalúo catastral para los propietarios de dichos bienes. Un grupo de ciudadanos, preocupados por la preservación del orden constitucional, consulta a un abogado para que, en defensa de la supremacía constitucional, interponga las acciones correspondientes contra las normas que otorgaron y desarrollaron dichas facultades extraordinarias.\n\nEnunciados del Caso 2\n\nEnunciado 6\n\nFinalmente, en cuanto a la Ley 123, mediante la cual el Congreso concedió las facultades extraordinarias al Presidente, el abogado debe indicar a los ciudadanos que la jurisdicción competente para examinar su constitucionalidad, tanto por su contenido material como por posibles vicios en su formación, es la:",
+    "options": {
+      "A": "Contencioso-administrativa, por ser un acto expedido por el Congreso en ejercicio de funciones administrativas.",
+      "B": "Constitucional, ya que se le confía la guarda de la integridad y supremacía de la Constitución frente a las leyes.",
+      "C": "Ordinaria, en virtud de la cláusula general de competencia, al no haberse atribuido a otra jurisdicción.",
+      "D": "Disciplinaria, encargada de verificar la correcta actuación de los congresistas durante su expedición"
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 96,
+    "number": "7",
+    "statement": "Situación: María -dueña de un pequeño negocio familiar- fue víctima del delito de estafa por parte de Juan (su contador de confianza) y Carlos, quienes mediante engaños le sustrajeron una importante suma de dinero. Ambos fueron imputados en un proceso penal. Juan, arrepentido, admite su responsabilidad y está dispuesto a aceptar los cargos a cambio de una reducción de la pena, además de indemnizar plenamente a María de forma inmediata. La Fiscalía, buscando una salida rápida y justa, considera aplicar las herramientas introducidas por la Ley 2477 de 2025: por un lado, un preacuerdo o acuerdo de allanamiento en el que Juan recibiría un beneficio punitivo a cambio de su pronta confesión; por otro lado, incluso la figura del principio de oportunidad, dado que Juan ofrece reparar el daño de manera integral. Dado que el delito cometido no es de los excluidos por la ley para estos beneficios (no se trata de homicidio, secuestro u otro de gravedad extrema), jurídicamente es viable extinguir la acción penal si la víctima es resarcida totalmente, reforzando el enfoque de justicia restaurativa de la reforma. María acepta la solución propuesta, pues recibir la indemnización de inmediato le permite recuperar su negocio sin enfrentar un juicio largo, coherente con el rol central que la nueva normativa otorga a las víctimas en el proceso penal. Continuación Caso 3 y Enunciados: En paralelo, existe un testigo clave de los hechos (otro empleado que presenció la defraudación) con salud delicada; la Fiscalía evalúa solicitar su declaración anticipada, para no perder ese testimonio esencial en caso de demoras, conforme a las nuevas disposiciones que facilitan la práctica de pruebas anticipadas en el proceso. Finalmente, cabe señalar que Juan y Carlos compartian la misma abogada defensora al inicio (ambos contrataron a la abogada X), pero ahora sus intereses han divergido: Juan ha decidido colaborar con la justicia, incluso si ello implica testificar en contra de Carlos, mientras que Carlos insiste en su inocencia y desea controvertir los cargos. Enunciado 7: La Fiscalía desea agilizar el proceso penal contra Juan mediante una terminación anticipada que garantice la reparación integral a María. De acuerdo con la situación descrita, las fuentes jurídicas pertinentes y aplicables para lograr una resolución pronta, acorde con la Ley 2477 de 2025 y la normatividad penal vigente, son:",
+    "options": {
+      "A": "la Constitución Política de Colombia, que consagra los derechos de las víctimas, y la Ley 1448 de 2011 (Ley de Victimas), en lo relativo a la reparación en sede penal.",
+      "B": "la Constitución Política (art. 250) y la Ley 1121 de 2006, por cuanto regulan el principio de oportunidad y los beneficios por colaboración con la justicia.",
+      "C": "el Código Penal (Ley 599 de 2000) y el Código de Procedimiento Penal (Ley 906 de 2004) en sus textos originales, en cuanto prevén la posibilidad de acuerdos y sentencias anticipadas.",
+      "D": "la Ley 2477 de 2025 y la Ley 906 de 2004 (Código de Procedimiento Penal), en lo referente a los preacuerdos, allanamientos (aceptación de cargos) y la reparación integral a la víctima introducidos por la reforma."
+    },
+    "correct_answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 97,
+    "number": "8",
+    "statement": "Situación: María -dueña de un pequeño negocio familiar- fue víctima del delito de estafa por parte de Juan (su contador de confianza) y Carlos, quienes mediante engaños le sustrajeron una importante suma de dinero. Ambos fueron imputados en un proceso penal. Juan, arrepentido, admite su responsabilidad y está dispuesto a aceptar los cargos a cambio de una reducción de la pena, además de indemnizar plenamente a María de forma inmediata. La Fiscalía, buscando una salida rápida y justa, considera aplicar las herramientas introducidas por la Ley 2477 de 2025: por un lado, un preacuerdo o acuerdo de allanamiento en el que Juan recibiría un beneficio punitivo a cambio de su pronta confesión; por otro lado, incluso la figura del principio de oportunidad, dado que Juan ofrece reparar el daño de manera integral. Dado que el delito cometido no es de los excluidos por la ley para estos beneficios (no se trata de homicidio, secuestro u otro de gravedad extrema), jurídicamente es viable extinguir la acción penal si la víctima es resarcida totalmente, reforzando el enfoque de justicia restaurativa de la reforma. María acepta la solución propuesta, pues recibir la indemnización de inmediato le permite recuperar su negocio sin enfrentar un juicio largo, coherente con el rol central que la nueva normativa otorga a las víctimas en el proceso penal. Continuación Caso 3 y Enunciados: En paralelo, existe un testigo clave de los hechos (otro empleado que presenció la defraudación) con salud delicada; la Fiscalía evalúa solicitar su declaración anticipada, para no perder ese testimonio esencial en caso de demoras, conforme a las nuevas disposiciones que facilitan la práctica de pruebas anticipadas en el proceso. Finalmente, cabe señalar que Juan y Carlos compartian la misma abogada defensora al inicio (ambos contrataron a la abogada X), pero ahora sus intereses han divergido: Juan ha decidido colaborar con la justicia, incluso si ello implica testificar en contra de Carlos, mientras que Carlos insiste en su inocencia y desea controvertir los cargos. Enunciado 8: En caso de que Juan y la Fiscalía formalicen un preacuerdo para la terminación anticipada del proceso, con aceptación de cargos por parte de Juan y reparación integral a María, los documentos jurídicamente decisivos y pertinentes que se deben aportar ante el juez de conocimiento son:",
+    "options": {
+      "A": "el escrito de preacuerdo firmado entre la Fiscalía y Juan, que consigne la aceptación de los cargos imputados y la pena reducida acordada, junto con la constancia del pago de la indemnización total a María.",
+      "B": "la denuncia inicial presentada por María y un oficio del fiscal solicitando el archivo del proceso penal por haberse reparado el daño causado por Juan.",
+      "C": "el testimonio anticipado del testigo presencial de los hechos y el dictamen pericial que cuantifica los perjuicios económicos sufridos por María durante la estafa.",
+      "D": "la solicitud formal de aplicación del principio de oportunidad suscrita por el fiscal del caso y un escrito de María en el que ella renuncia expresamente a la acción penal contra Juan tras recibir la reparación."
+    },
+    "correct_answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 98,
+    "number": "9",
+    "statement": " Situación: María -dueña de un pequeño negocio familiar- fue víctima del delito de estafa por parte de Juan (su contador de confianza) y Carlos, quienes mediante engaños le sustrajeron una importante suma de dinero. Ambos fueron imputados en un proceso penal. Juan, arrepentido, admite su responsabilidad y está dispuesto a aceptar los cargos a cambio de una reducción de la pena, además de indemnizar plenamente a María de forma inmediata. La Fiscalía, buscando una salida rápida y justa, considera aplicar las herramientas introducidas por la Ley 2477 de 2025: por un lado, un preacuerdo o acuerdo de allanamiento en el que Juan recibiría un beneficio punitivo a cambio de su pronta confesión; por otro lado, incluso la figura del principio de oportunidad, dado que Juan ofrece reparar el daño de manera integral. Dado que el delito cometido no es de los excluidos por la ley para estos beneficios (no se trata de homicidio, secuestro u otro de gravedad extrema), jurídicamente es viable extinguir la acción penal si la víctima es resarcida totalmente, reforzando el enfoque de justicia restaurativa de la reforma. María acepta la solución propuesta, pues recibir la indemnización de inmediato le permite recuperar su negocio sin enfrentar un juicio largo, coherente con el rol central que la nueva normativa otorga a las víctimas en el proceso penal. Continuación Caso 3 y Enunciados: En paralelo, existe un testigo clave de los hechos (otro empleado que presenció la defraudación) con salud delicada; la Fiscalía evalúa solicitar su declaración anticipada, para no perder ese testimonio esencial en caso de demoras, conforme a las nuevas disposiciones que facilitan la práctica de pruebas anticipadas en el proceso. Finalmente, cabe señalar que Juan y Carlos compartian la misma abogada defensora al inicio (ambos contrataron a la abogada X), pero ahora sus intereses han divergido: Juan ha decidido colaborar con la justicia, incluso si ello implica testificar en contra de Carlos, mientras que Carlos insiste en su inocencia y desea controvertir los cargos. Enunciado 9: Si la abogada que inicialmente representaba conjuntamente a Juan y a Carlos se encuentra con que Juan desea colaborar con la Fiscalía y admitir su culpa (posiblemente brindando testimonio que incrimine a Carlos) mientras Carlos pretende continuar litigando su inocencia, en apego a la defensa de la Constitución (garantías del debido proceso) y a la deontología profesional, dicha abogada debería:",
+    "options": {
+      "A": "continuar representando a ambos clientes, puesto que una resolución rápida del caso beneficia el interés de la justicia y evita dilaciones indebidas.",
+      "B": "renunciar a la representación de uno de los dos acusados, apartándose de la defensa de Juan o de Carlos para evitar el conflicto de intereses, y asegurando que cada hermano cuente con defensa técnica independiente.",
+      "C": "seguir representando a ambos, pero enfocando su estrategia en obtener la mayor rebaja de pena para Juan, por ser quien decidió colaborar, aunque ello implique detrimento de la posición de Carlos.",
+      "D": "solicitar autorización del juez de la causa para continuar como apoderada de Juan y Carlos simultáneamente, argumentando que la ley 2477 privilegia la justicia restaurativa y una misma defensa podría facilitar un acuerdo global."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 99,
+    "number": "10",
+    "statement": " Situación: La empresa de transportes \"Rápido del Caribe S.A.S.\" despide a su conductor, Carlos, mediante una carta en la que argumenta \"bajo rendimiento y reestructuración de personal\". Carlos llevaba 5 años trabajando para la empresa con un contrato a término indefinido. Una semana antes de su despido, Carlos había notificado a su jefe directo, a través de un correo electrónico, sobre una hernia discal que le fue diagnosticada y para la cual los médicos le ordenaron un tratamiento continuo y le advirtieron sobre la posibilidad de una cirugía futura. Carlos considera que su despido es injusto y se debe a su condición de salud. La empresa, por su parte, sostiene que la decisión no tiene relación con su estado de salud, ya que el despido se venía considerando desde hace meses debido a que Carlos tenía varios reportes por entregas tardías. Sin embargo, \"Rápido del Caribe S.A.S.\" nunca inició un proceso de descargos formal ni le notificó a Carlos sobre una evaluación de rendimiento deficiente. Carlos acude a su oficina para recibir asesoría. Le informa que desea obtener el reintegro a su puesto de trabajo, pues teme que al perder su empleo la EPS no le autorice la cirugía que podría necesitar. Enunciado 10: Para realizar un diagnóstico jurídico del caso y determinar la viabilidad de la principal pretensión de Carlos (el reintegro), usted como abogado debe analizar la situación a la luz de las fuentes jurídicas aplicables. La protección especial que podría cobijar a Carlos se fundamenta en:",
+    "options": {
+      "A": "Las normas del Código Sustantivo del Trabajo que regulan la justa causa de terminación del contrato por bajo rendimiento.",
+      "B": "La jurisprudencia de la Corte Constitucional sobre el derecho a la estabilidad laboral reforzada para trabajadores en condición de debilidad manifiesta por razones de salud y el código sustantivo del trabajo.",
+      "C": "Los reglamentos internos de la empresa \"Rápido del Caribe S.A.S.\" que describen el procedimiento para los despidos.",
+      "D": "La Ley 100 de 1993, que regula el acceso a los servicios del Sistema General de Seguridad Social en Salud."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 100,
+    "number": "11",
+    "statement": " Situación: La empresa de transportes \"Rápido del Caribe S.A.S.\" despide a su conductor, Carlos, mediante una carta en la que argumenta \"bajo rendimiento y reestructuración de personal\". Carlos llevaba 5 años trabajando para la empresa con un contrato a término indefinido. Una semana antes de su despido, Carlos había notificado a su jefe directo, a través de un correo electrónico, sobre una hernia discal que le fue diagnosticada y para la cual los médicos le ordenaron un tratamiento continuo y le advirtieron sobre la posibilidad de una cirugía futura. Carlos considera que su despido es injusto y se debe a su condición de salud. La empresa, por su parte, sostiene que la decisión no tiene relación con su estado de salud, ya que el despido se venía considerando desde hace meses debido a que Carlos tenía varios reportes por entregas tardías. Sin embargo, \"Rápido del Caribe S.A.S.\" nunca inició un proceso de descargos formal ni le notificó a Carlos sobre una evaluación de rendimiento deficiente. Carlos acude a su oficina para recibir asesoría. Le informa que desea obtener el reintegro a su puesto de trabajo, pues teme que al perder su empleo la EPS no le autorice la cirugía que podría necesitar. Enunciado 11: Usted determina que la vía judicial más idónea y expedita para buscar la protección de los derechos de Carlos es la acción de tutela. Al redactar el documento, y para generar comprensión en el juez constitucional sobre la urgencia y la situación de vulnerabilidad, el acápite de \"Hechos\" debe construirse de la siguiente manera:",
+    "options": {
+      "A": "Transcribiendo de forma extensa la historia clínica de Carlos y citando en detalle cada uno de los reportes por entregas tardías mencionados por la empresa.",
+      "B": "Enfocándose exclusivamente en el argumento de la reestructuración de la empresa, demostrando que es una fachada para ocultar otras intenciones.",
+      "C": "Narrando de forma clara, cronológica y precisa los hechos relevantes: la existencia del contrato, el diagnóstico médico, la notificación al empleador sobre su estado de salud, el posterior despido sin justa causa y la afectación a su mínimo vital y su salud.",
+      "D": "Argumentando con un lenguaje técnico y doctrinal por qué el despido es ilegal, citando múltiples sentencias, incluso antes de narrar los hechos del caso."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 101,
+    "number": "12",
+    "statement": " Situación: La empresa de transportes \"Rápido del Caribe S.A.S.\" despide a su conductor, Carlos, mediante una carta en la que argumenta \"bajo rendimiento y reestructuración de personal\". Carlos llevaba 5 años trabajando para la empresa con un contrato a término indefinido. Una semana antes de su despido, Carlos había notificado a su jefe directo, a través de un correo electrónico, sobre una hernia discal que le fue diagnosticada y para la cual los médicos le ordenaron un tratamiento continuo y le advirtieron sobre la posibilidad de una cirugía futura. Carlos considera que su despido es injusto y se debe a su condición de salud. La empresa, por su parte, sostiene que la decisión no tiene relación con su estado de salud, ya que el despido se venía considerando desde hace meses debido a que Carlos tenía varios reportes por entregas tardías. Sin embargo, \"Rápido del Caribe S.A.S.\" nunca inició un proceso de descargos formal ni le notificó a Carlos sobre una evaluación de rendimiento deficiente. Carlos acude a su oficina para recibir asesoría. Le informa que desea obtener el reintegro a su puesto de trabajo, pues teme que al perder su empleo la EPS no le autorice la cirugía que podría necesitar. Enunciado 12: Dos días después de la consulta, el gerente de \"Rápido del Caribe S.A.S.\", quien es un viejo amigo suyo, lo contacta. Le explica que la empresa enfrenta una difícil situación económica y el reintegro de Carlos sería muy perjudicial. Le propone que usted convenza a Carlos de aceptar únicamente la indemnización por despido sin justa causa, a cambio de un \"bono de éxito\" para usted, adicional a sus honorarios, que la empresa le pagaría directamente. Desde una perspectiva deontológica, usted debería:",
+    "options": {
+      "A": "Aceptar la propuesta, ya que lograr un acuerdo rápido que incluya la indemnización legal es una solución eficiente y beneficiosa para su cliente.",
+      "B": "Rechazar la propuesta de inmediato, pues implica un conflicto de intereses y viola su deber de lealtad con su cliente al priorizar un beneficio personal ofrecido por la contraparte.",
+      "C": "Usar la oferta del gerente como una estrategia de negociación para presionar a la empresa a aumentar el valor de la indemnización que le ofrecerán a Carlos.",
+      "D": "Informarle a Carlos sobre la oferta del \"bono\" para que él decida si prefiere que usted acepte el dinero extra a cambio de que él renuncie a su pretensión de reintegro."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 102,
+    "number": "13",
+    "statement": "Situación: La constructora \"Cimientos Firmes S.A.S.\" le vendió sobre planos un apartamento a la familia Rodríguez. En la promesa de compraventa y en la publicidad se especificaba que el inmueble se entregaría con \"acabados de lujo importados\" y que las zonas comunes incluirían \"piscina climatizada y gimnasio totalmente dotado\". Dos años después, la constructora entrega el apartamento con acabados nacionales de calidad media y anuncia que, por costos, la piscina no será climatizada y el gimnasio solo se entregará con dos máquinas. La familia Rodríguez se niega a firmar la escritura de compraventa en estas condiciones. Enunciado 13: Al analizar el conflicto, el abogado de la familia Rodríguez identifica que el problema jurídico central es:",
+    "options": {
+      "A": "Un vicio oculto en el bien inmueble que impide su uso y goce.",
+      "B": "Una posible estafa por parte de los representantes legales de la constructora.",
+      "C": "Un incumplimiento contractual por parte de la constructora, al entregar un bien con características diferentes a las pactadas.",
+      "D": "La nulidad de la promesa de compraventa por falta de especificación del objeto."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 103,
+    "number": "14",
+    "statement": " Situación: La constructora \"Cimientos Firmes S.A.S.\" le vendió sobre planos un apartamento a la familia Rodríguez. En la promesa de compraventa y en la publicidad se especificaba que el inmueble se entregaría con \"acabados de lujo importados\" y que las zonas comunes incluirían \"piscina climatizada y gimnasio totalmente dotado\". Dos años después, la constructora entrega el apartamento con acabados nacionales de calidad media y anuncia que, por costos, la piscina no será climatizada y el gimnasio solo se entregará con dos máquinas. La familia Rodríguez se niega a firmar la escritura de compraventa en estas condiciones. Enunciado 14: Para fundamentar una eventual demanda, ¿cuáles son los medios de prueba más relevantes y directos que debe recopilar el abogado?",
+    "options": {
+      "A": "Testimonios de otros compradores, actas de la asamblea de copropietarios y el reglamento de propiedad horizontal.",
+      "B": "La promesa de compraventa, los folletos publicitarios del proyecto y un dictamen pericial que certifique la diferencia de calidades en los acabados.",
+      "C": "El certificado de tradición y libertad del inmueble y los recibos de pago del impuesto predial.",
+      "D": "Una queja formal ante la curaduría urbana y la licencia de construcción del edificio."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 104,
+    "number": "15",
+    "statement": " Situación: La constructora \"Cimientos Firmes S.A.S.\" le vendió sobre planos un apartamento a la familia Rodríguez. En la promesa de compraventa y en la publicidad se especificaba que el inmueble se entregaría con \"acabados de lujo importados\" y que las zonas comunes incluirían \"piscina climatizada y gimnasio totalmente dotado\". Dos años después, la constructora entrega el apartamento con acabados nacionales de calidad media y anuncia que, por costos, la piscina no será climatizada y el gimnasio solo se entregará con dos máquinas. La familia Rodríguez se niega a firmar la escritura de compraventa en estas condiciones. Enunciado 15: Antes de acudir a la vía judicial, el abogado sugiere explorar un Mecanismo Alternativo de Solución de Conflictos (MASC). ¿Cuál sería el más apropiado en esta etapa?",
+    "options": {
+      "A": "Un arbitraje, para que un tribunal de árbitros defina la controversia de forma definitiva.",
+      "B": "Una amigable composición, para delegar en un tercero la decisión sobre la disputa.",
+      "C": "Una conciliación ante la Superintendencia de Industria y Comercio (SIC), por ser una controversia derivada de la relación de consumo.",
+      "D": "Un proceso verbal sumario ante un juez civil para forzar un acuerdo."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 105,
+    "number": "16",
+    "statement": " Situación: Isabel y Marcos, casados por 10 años con sociedad conyugal vigente, deciden divorciarse. Tienen un hijo de 7 años. Durante el matrimonio adquirieron un apartamento y un vehículo. Marcos tiene un salario de $8.000.000 e Isabel, quien se dedicó al cuidado del hogar, no tiene ingresos propios. Ambos están de acuerdo en divorciarse, pero no logran un acuerdo sobre la custodia del niño ni sobre el monto de la cuota alimentaria para él y para Isabel. Enunciado 16: El abogado que asesora a Isabel debe identificar las pretensiones jurídicamente viables a su favor y a favor de su hijo. Estas son:",
+    "options": {
+      "A": "Únicamente la disolución del vínculo matrimonial y la liquidación de la sociedad conyugal en partes iguales.",
+      "B": "El divorcio, la fijación de una cuota alimentaria para el hijo, la custodia en su cabeza y una cuota alimentaria para ella como cónyuge inocente.",
+      "C": "El divorcio, la fijación de una cuota alimentaria para el hijo, la custodia compartida y la fijación de alimentos a su favor, en virtud del deber de solidaridad y por no tener medios para subsistir.",
+      "D": "El pago de una indemnización por los años dedicados al hogar y la adjudicación total de los bienes de la sociedad conyugal."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 106,
+    "number": "17",
+    "statement": " Situación: Isabel y Marcos, casados por 10 años con sociedad conyugal vigente, deciden divorciarse. Tienen un hijo de 7 años. Durante el matrimonio adquirieron un apartamento y un vehículo. Marcos tiene un salario de $8.000.000 e Isabel, quien se dedicó al cuidado del hogar, no tiene ingresos propios. Ambos están de acuerdo en divorciarse, pero no logran un acuerdo sobre la custodia del niño ni sobre el monto de la cuota alimentaria para él y para Isabel. Enunciado 17: Dado que existe un acuerdo sobre el divorcio, pero no sobre los demás puntos, ¿qué vía de gestión del conflicto debe recomendar el abogado como la más expedita y menos desgastante para la familia?",
+    "options": {
+      "A": "Iniciar un proceso de divorcio contencioso ante un Juez de Familia para que decida sobre todos los puntos en disputa.",
+      "B": "Realizar el divorcio por mutuo acuerdo ante notaría y, simultáneamente, iniciar un proceso judicial únicamente por los asuntos en los que no hay acuerdo.",
+      "C": "Intentar una conciliación extrajudicial ante un centro de conciliación o un defensor de familia para intentar acordar la custodia, visitas y alimentos antes de proceder.",
+      "D": "Presentar una denuncia ante el Instituto Colombiano de Bienestar Familiar (ICBF) por la falta de pago de alimentos de Marcos."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 107,
+    "number": "18",
+    "statement": "Situación: Usted representa a \"Inversiones Futuro\", una empresa que le prestó a \"Comercializadora Global\" la suma de $80.000.000, respaldados en un pagaré con fecha de vencimiento del 30 de septiembre de 2025. Vencida la fecha, la deuda no ha sido cancelada. El representante legal de \"Inversiones Futuro\" le solicita iniciar el cobro judicial de la manera más rápida posible. Enunciado 18: Al construir la demanda ejecutiva, la sección de \"Hechos\" debe ser redactada con claridad y precisión jurídica. ¿Cuál es la forma correcta?",
+    "options": {
+      "A": "Narrar con detalle la relación comercial entre las partes, el origen del dinero y las múltiples promesas de pago incumplidas por el deudor.",
+      "B": "Limitarse a enunciar los hechos jurídicamente relevantes: 1. La existencia de una obligación clara, expresa y exigible contenida en el pagaré. 2. La identificación del deudor y el acreedor. 3. El incumplimiento del pago a la fecha de vencimiento.",
+      "C": "Explicar la difícil situación financiera de su cliente \"Inversiones Futuro\" para conmover al juez sobre la necesidad del pago.",
+      "D": "Transcribir el contenido completo del pagaré, incluyendo cada una de sus cláusulas, para no omitir ningún detalle."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 108,
+    "number": "19",
+    "statement": "Situación: Usted representa a \"Inversiones Futuro\", una empresa que le prestó a \"Comercializadora Global\" la suma de $80.000.000, respaldados en un pagaré con fecha de vencimiento del 30 de septiembre de 2025. Vencida la fecha, la deuda no ha sido cancelada. El representante legal de \"Inversiones Futuro\" le solicita iniciar el cobro judicial de la manera más rápida posible. Enunciado 19: Una vez admitida la demanda, se decreta el embargo de una cuenta bancaria del deudor. Usted debe informar este resultado a su cliente mediante un correo electrónico. ¿Cuál es la comunicación más efectiva?",
+    "options": {
+      "A": " \"Estimado cliente, le informo que el juzgado ha proferido un auto. Se ha decretado una medida cautelar de embargo sobre la cuenta del deudor, lo cual es un paso positivo. El siguiente paso es la notificación del mandamiento de pago. Saludos\".",
+      "B": " \"Se logró el embargo. Ya casi recuperamos el dinero. Le adjunto la providencia para su conocimiento\".",
+      "C": " \"Conforme al artículo 599 del CGP, se decretó la medida nominada de embargo de la cuenta No. 123-456 del Banco X, oficiándose a la entidad. El proceso sigue su curso. Cordialmente\".",
+      "D": " \"Le escribo para notificarle que, dentro del proceso ejecutivo de la referencia, se ha procedido con la solicitud de medidas cautelares, resultando en el embargo de una cuenta. Esto no significa que el pago esté garantizado, pero sí que los activos del deudor han sido vinculados al proceso\"."
+    },
+    "correct_answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 109,
+    "number": "20",
+    "statement": "Situación: Usted representa a \"Inversiones Futuro\", una empresa que le prestó a \"Comercializadora Global\" la suma de $80.000.000, respaldados en un pagaré con fecha de vencimiento del 30 de septiembre de 2025. Vencida la fecha, la deuda no ha sido cancelada. El representante legal de \"Inversiones Futuro\" le solicita iniciar el cobro judicial de la manera más rápida posible. Enunciado 20: El abogado de \"Comercializadora Global\" contesta la demanda proponiendo la excepción de \"pago parcial\", adjuntando un comprobante de una transferencia por $20.000.000. Para contraargumentar y solicitar el rechazo de la excepción, su escrito debe:",
+    "options": {
+      "A": "Negar rotundamente el pago, acusando a la contraparte de falsificar documentos para dilatar el proceso.",
+      "B": "Construir un argumento respetuoso, reconociendo el abono pero demostrando que fue anterior a la creación de la obligación del pagaré o que corresponde a otra deuda, solicitando en consecuencia que la ejecución continúe por el saldo insoluto.",
+      "C": "Solicitar que se dé por terminado el proceso, ya que la existencia de un pago parcial invalida todo el título ejecutivo.",
+      "D": "Presentar un recurso de reposición contra el auto que admitió la contestación de la demanda."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 110,
+    "number": "21",
+    "statement": "Situación: Una comunidad indígena que habita un resguardo legalmente constituido se opone a un proyecto minero a gran escala que una compañía multinacional pretende desarrollar en un área aledaña a su territorio. Argumentan que el proyecto afectará el río del cual dependen para su subsistencia y que nunca se les informó ni se discutió con ellos sobre los impactos del mismo. El Ministerio de Ambiente otorgó la licencia ambiental para el proyecto basándose únicamente en estudios técnicos presentados por la empresa. Enunciado 21: El abogado de la comunidad indígena identifica que el Estado colombiano, al otorgar la licencia sin dialogar con la comunidad, incumplió un deber constitucional fundamental. Este deber es:",
+    "options": {
+      "A": "La protección de la propiedad privada y la inversión extranjera.",
+      "B": "La garantia del derecho fundamental a la consulta previa, libre e informada para las comunidades étnicas.",
+      "C": "El principio de planificación ambiental y desarrollo sostenible.",
+      "D": "La autonomía de las entidades territoriales para decidir sobre el uso del suelo."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 111,
+    "number": "22",
+    "statement": " Situación: Una comunidad indígena que habita un resguardo legalmente constituido se opone a un proyecto minero a gran escala que una compañía multinacional pretende desarrollar en un área aledaña a su territorio. Argumentan que el proyecto afectará el río del cual dependen para su subsistencia y que nunca se les informó ni se discutió con ellos sobre los impactos del mismo. El Ministerio de Ambiente otorgó la licencia ambiental para el proyecto basándose únicamente en estudios técnicos presentados por la empresa. Enunciado 22: Durante el proceso, el representante de la empresa minera lo contacta y le ofrece financiar personalmente un proyecto de una nueva escuela en el resguardo, a cambio de que usted retire la acción judicial. Como abogado, su deber profesional es:",
+    "options": {
+      "A": "Aceptar la oferta, ya que la construcción de la escuela representa un beneficio tangible y directo para la comunidad.",
+      "B": "Presentar la oferta a los líderes de la comunidad para que ellos decidan democráticamente si la aceptan, sin dar su opinión profesional.",
+      "C": "Rechazar la oferta y denunciar el intento de presión, explicando a su cliente que su mandato es la defensa de sus derechos fundamentales y territoriales, no negociarlos por beneficios que no resuelven el problema de fondo.",
+      "D": "Utilizar la oferta como una base para negociar un acuerdo más grande que incluya tanto la escuela como una compensación económica"
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 112,
+    "number": "23",
+    "statement": " Situación: El Instituto de Tránsito le impone a un ciudadano una multa por exceso de velocidad, detectada por una cámara de fotodetección (\"fotomulta\"). La notificación de la orden de comparendo le llega a su casa 8 meses después de la presunta infracción. El ciudadano le consulta porque considera que es injusto. Enunciado 23: Al valorar el caso, ¿cuál es el hecho juridicamente relevante que configura la principal defensa del ciudadano?",
+    "options": {
+      "A": "Que el límite de velocidad en esa vía no estaba claramente señalizado.",
+      "B": "La notificación extemporánea del comparendo por parte de la autoridad de tránsito.",
+      "C": "Que el vehículo, al momento de la infracción, era conducido por otra persona.",
+      "D": "La falta de calibración de la cámara de fotodetección, aunque no se tengan pruebas de ello."
+    },
+    "correct_answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 113,
+    "number": "24",
+    "statement": " Situación: El Instituto de Tránsito le impone a un ciudadano una multa por exceso de velocidad, detectada por una cámara de fotodetección (\"fotomulta\"). La notificación de la orden de comparendo le llega a su casa 8 meses después de la presunta infracción. El ciudadano le consulta porque considera que es injusto. Enunciado 24: ¿Qué vía de gestión debe utilizar el ciudadano para hacer valer sus derechos y buscar que se anule la multa?",
+    "options": {
+      "A": "Presentar una acción de tutela por violación al debido proceso.",
+      "B": "Pagar la multa y luego solicitar la devolución del dinero a través de una demanda.",
+      "C": "Presentar un derecho de petición a la entidad de tránsito solicitando la revocatoria directa del acto administrativo (comparendo) por notificación indebida.",
+      "D": "Iniciar un proceso de nulidad y restablecimiento del derecho directamente ante la jurisdicción contencioso-administrativa."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 114,
+    "number": "30",
+    "statement": " Situación: Usted es un abogado reconocido en derecho de familia. Su mejor amigo, David, le pide que lo represente en el proceso de divorcio de su esposa, Laura. Usted conoce a la pareja desde hace años y ha compartido con ellos en múltiples eventos sociales. Durante una cena, un mes antes de que David le pidiera sus servicios, Laura, en un momento de confianza, le confesó que le había sido infiel a David. Enunciado 30: Al analizar la solicitud de su amigo David, ¿cuál es el principal conflicto deontológico que usted enfrenta?",
+    "options": {
+      "A": "El deber de cobrarle honorarios justos a un amigo cercano.",
+      "B": "El deber de guardar el secreto profesional respecto a la confesión que Laura le hizo.",
+      "C": "Un conflicto de intereses, pues tiene una relación de amistad con ambas partes del litigio.",
+      "D": "La prohibición de representar a familiares en procesos judiciales."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 115,
+    "number": "31",
+    "statement": "Situación: Usted es un abogado reconocido en derecho de familia. Su mejor amigo, David, le pide que lo represente en el proceso de divorcio de su esposa, Laura. Usted conoce a la pareja desde hace años y ha compartido con ellos en múltiples eventos sociales. Durante una cena, un mes antes de que David le pidiera sus servicios, Laura, en un momento de confianza, le confesó que le había sido infiel a David. Enunciado 31: Considerando sus deberes profesionales, ¿cuál es la única actuación ética posible?",
+    "options": {
+      "A": "Aceptar el caso, pero prometiéndose a sí mismo no utilizar la información que le dio Laura.",
+      "B": "Aceptar el caso y utilizar la información de la infidelidad para lograr un acuerdo ventajoso para David.",
+      "C": "Rechazar el caso, explicándole a David que su relación preexistente con ambas partes le impiden actuar con la objetividad y lealtad requerida, recomendandole otro colega.",
+      "D": "Aceptar representar a David, pero revelándole a Laura que usted conoce su secreto para forzarla a aceptar las condiciones."
+    },
+    "correct_answer": "C",
+    "explanation": ""
+  }  
+ 
+]
+

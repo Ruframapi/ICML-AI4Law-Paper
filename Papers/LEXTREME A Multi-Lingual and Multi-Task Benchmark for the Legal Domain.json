@@ -1,0 +1,141 @@
+{
+  "paper_id": "LEXTREME A Multi-Lingual and Multi-Task Benchmark for the Legal Domain",
+  "title": "LEXTREME: A Multi-Lingual and Multi-Task Benchmark for the Legal Domain",
+  "year": 2023,
+  "venue": null,
+  "authors": [
+    "Joel Niklaus",
+    "Veton Matoshi",
+    "Pooja Rani",
+    "Andrea Galassi",
+    "Matthias Stürmer",
+    "Ilias Chalkidis"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": false,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": true,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "LEXTREME",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": null,
+    "size": {
+      "total_instances": 2177148,
+      "train": 1882492,
+      "dev": 162145,
+      "test": 132511
+    },
+    "source_material": "mixed",
+    "language": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "et",
+      "fi",
+      "fr",
+      "ga",
+      "hu",
+      "it",
+      "lt",
+      "lv",
+      "mt",
+      "nl",
+      "pl",
+      "pt",
+      "ro",
+      "sk",
+      "sv"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "Brazil",
+      "Germany",
+      "Greece",
+      "Switzerland",
+      "Belgium",
+      "France",
+      "Hungary",
+      "Italy",
+      "Netherlands",
+      "Poland",
+      "United Kingdom",
+      "Romania"
+    ],
+    "legal_tradition": "mixed",
+    "geographic_region": "Multilingual",
+    "specific_legislation": "EU legislation and legal acts from EUR-Lex/EUROVOC; Greek legislation; Swiss Federal Supreme Court decisions; Brazilian court decisions; terms of service contracts; COVID-19 emergency measures"
+  },
+  "fields_of_law": [
+    "Contract Law",
+    "Administrative Law",
+    "Procedural Law",
+    "Other (specify)"
+  ],
+  "tasks": {
+    "legal_qa": false,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": true,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Single-label text classification, multi-label text classification, topic classification, argument mining, and named entity recognition across 11 legal datasets."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": true,
+    "dominant_type": "Not specified",
+    "notes": "This is not a QA benchmark. Tasks are primarily classification and NER; some judgment prediction tasks are binary or ternary classification."
+  },
+  "expert_validation": {
+    "validated_by_experts": "not mentioned",
+    "expert_type": null,
+    "validation_method": null,
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "MiniLM",
+    "DistilBERT",
+    "mDeBERTa-v3",
+    "XLM-R Base",
+    "XLM-R Large",
+    "ChatGPT (gpt-3.5-turbo)"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "MiniLM, DistilBERT, mDeBERTa-v3, XLM-R Base, XLM-R Large",
+    "proposed_system_name": null,
+    "best_reported_metric": "LEXTREME score=48.5 for XLM-R Large"
+  },
+  "latin_america": {
+    "covers_latam": true,
+    "latam_countries": [
+      "Brazil"
+    ],
+    "latam_languages": [
+      "Portuguese"
+    ],
+    "latam_notes": "Includes Brazilian Court Decisions (BCD) and LeNERBr (LNB), both in Portuguese from Brazil."
+  },
+  "key_contributions": "The paper introduces LEXTREME, the first multilingual and multitask benchmark for legal NLP, constructed from 11 public datasets spanning 24 languages and 18 tasks across classification and NER. It proposes aggregate evaluation metrics that balance performance across both datasets and languages, and provides benchmark results for several multilingual encoders plus ChatGPT. The authors also release the benchmark on Hugging Face, code on GitHub, a public leaderboard, and experiment logs for transparency.",
+  "limitations_and_gaps": "The authors note that LEXTREME cannot cover the full diversity of legal NLP and should be treated as a living benchmark open to future extensions. Coverage is limited to European languages in this version, and it excludes many legal tasks such as generation, summarization, simplification, and translation. They also acknowledge that benchmark aggregation can obscure differences in task complexity, and that some judgment prediction datasets rely on court-authored decisions rather than the original party submissions, which may reduce realism."
+}

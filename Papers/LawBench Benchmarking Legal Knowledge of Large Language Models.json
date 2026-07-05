@@ -1,0 +1,127 @@
+{
+  "paper_id": "LawBench Benchmarking Legal Knowledge of Large Language Models",
+  "title": "LawBench: Benchmarking Legal Knowledge of Large Language Models",
+  "year": 2024,
+  "venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+  "authors": [
+    "Zhiwei Fei",
+    "Xiaoyu Shen",
+    "Dawei Zhu",
+    "Fengzhe Zhou",
+    "Zhuo Han",
+    "Alan Huang",
+    "Songyang Zhang",
+    "Kai Chen",
+    "Zhixin Yin",
+    "Zongwen Shen",
+    "Jidong Ge",
+    "Vincent Ng"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": false,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "LawBench",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Mixed benchmark of 20 Chinese legal tasks including single-answer MCQ, free-text generation, extraction, classification, and regression; includes knowledge QA, case analysis MCQ, scene-based article prediction, consultation QA, and statute recitation.",
+    "size": {
+      "total_instances": 10000,
+      "train": null,
+      "dev": null,
+      "test": 10000
+    },
+    "source_material": "mixed",
+    "language": [
+      "Chinese"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "China"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "East Asia",
+    "specific_legislation": "Chinese laws and regulations including core laws and statutory provisions; CAIL2018 criminal law articles; updated laws and regulations including constitutional amendments"
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Constitutional Law",
+    "Civil/Tort Law",
+    "Procedural Law",
+    "Other (family/marital law)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": true,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": true,
+    "other": "Article recitation, document proofreading, dispute focus identification, marital dispute classification, issue topic identification, event detection, trigger word extraction, prison term prediction, criminal damages calculation, and legal consultation generation."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": false,
+    "dominant_type": "Mixed",
+    "notes": "Benchmark spans generation, single-label classification, multi-label classification, extraction, and regression. Knowledge QA and case analysis use 4-option single-answer multiple choice; consultation, summarization, article recitation, and proofreading are open-ended."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "law students",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "LLaMA-2-Chat 7B",
+    "LLaMA-2-Chat 13B",
+    "LLaMA-2-Chat 70B",
+    "StableBeluga2 70B",
+    "ChatGPT",
+    "GPT-4",
+    "ChatGLM2 6B",
+    "Ziya-LLaMA 13B",
+    "Baichuan2-Chat 7B",
+    "Baichuan2-Chat 13B",
+    "InternLM2-Chat 7B",
+    "InternLM2-Chat 20B",
+    "Qwen-1.5-Chat 7B",
+    "Qwen-1.5-Chat 14B",
+    "Qwen-1.5-Chat 72B",
+    "LexiLaw 6B",
+    "Wisdom-Interrogatory 7B",
+    "Fuzi-Mingcha 6B",
+    "Lawyer-LLaMA 13B",
+    "ChatLaw 13B",
+    "ChatLaw 33B"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "Overall macro-average 57.38 in one-shot for Qwen-1.5-72B-Chat; 56.26 in zero-shot for Qwen-1.5-72B-Chat"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces LawBench, the first benchmark for evaluating large language models on Chinese legal tasks under the civil law system, comprising 20 tasks organized into three cognitive levels inspired by Bloom's taxonomy: memorization, understanding, and application. It evaluates 21 popular LLMs in zero-shot and one-shot settings and provides a comparative task-level analysis of their strengths and weaknesses. The benchmark, model outputs, and evaluation code are released through the OpenCompass platform to support future research in Chinese Legal AI.",
+  "limitations_and_gaps": "The authors note possible test data contamination because most benchmark instances are sampled from publicly available datasets that may have appeared in model pretraining or fine-tuning corpora. They also acknowledge limitations in answer extraction and automatic evaluation for generative legal tasks, especially reliance on hand-engineered extraction rules and Rouge-L, which may not align well with human legal judgments. The benchmark focuses on China and does not cover broader multilingual or cross-jurisdiction civil law settings."
+}

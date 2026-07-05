@@ -1,0 +1,102 @@
+{
+  "paper_id": "Large Legal Fictions Profiling Legal Hallucinations in LArge Language Models",
+  "title": "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+  "year": 2024,
+  "venue": "Journal of Legal Analysis",
+  "authors": [
+    "Matthew Dahl",
+    "Varun Magesh",
+    "Mirac Suzgun",
+    "Daniel E. Ho"
+  ],
+  "paper_classification": {
+    "paper_type": "evaluation_study",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "legal_hallucinations",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Case-based legal QA benchmark with 14 tasks spanning low-, moderate-, and high-complexity queries over U.S. federal cases; includes reference-based and reference-free open-domain question answering, with yes/no, binary classification, and open-ended free-text responses.",
+    "size": {
+      "total_instances": 15000,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "case law",
+    "language": [
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States"
+    ],
+    "legal_tradition": "common law",
+    "geographic_region": "North America",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Procedural Law",
+    "Constitutional Law",
+    "Administrative Law",
+    "Civil/Tort Law",
+    "Other (federal case law generally)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Evaluation of legal hallucination rates, contra-factual bias, and model self-certainty/calibration on open-domain case-law questions."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": false,
+    "yes_no_binary": true,
+    "dominant_type": "Mixed",
+    "notes": "Includes yes/no existence questions, binary tasks such as affirm/reverse and doctrinal agreement/disagreement, and open-ended free-text tasks such as factual background, procedural posture, quotations, cited authority, legal question, and holding."
+  },
+  "expert_validation": {
+    "validated_by_experts": false,
+    "expert_type": null,
+    "validation_method": null,
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "OpenAI ChatGPT 4 (gpt-4-1106-preview)",
+    "OpenAI ChatGPT 3.5 (gpt-3.5-turbo-0613)",
+    "Google PaLM 2 (text-bison-001)",
+    "Meta Llama 2 (Llama-2-13b-chat-hf)"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "Lowest mean hallucination rate among evaluated models: ChatGPT 4 at 58% on pooled reference-based tasks"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper provides the first systematic empirical study of legal hallucinations in public-facing LLMs on U.S. federal case law. It introduces a legal hallucination benchmark/dataset of case-based QA tasks across courts, jurisdictions, time, and case prominence, and evaluates four major LLMs, finding hallucination rates from 58% to 88% on reference-based tasks. It also develops a typology of legal hallucinations and studies additional failure modes, including contra-factual bias and poor self-awareness of uncertainty.",
+  "limitations_and_gaps": "The study is limited to American federal case law and does not cover state law or non-U.S. jurisdictions, which constrains generalizability. Several high-complexity tasks are evaluated with a reference-free contradiction method that only provides lower bounds on hallucination rates rather than exact estimates. The benchmark focuses on open-domain legal QA over case law and does not deeply test longer reasoning chains or broader legal materials such as statutes, regulations, contracts, or multilingual legal systems."
+}

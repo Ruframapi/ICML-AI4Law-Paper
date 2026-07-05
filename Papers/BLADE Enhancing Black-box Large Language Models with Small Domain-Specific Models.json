@@ -1,0 +1,127 @@
+{
+  "paper_id": "BLADE Enhancing Black-box Large Language Models with Small Domain-Specific Models",
+  "title": "BLADE: Enhancing Black-box Large Language Models with Small Domain-Specific Models",
+  "year": 2024,
+  "venue": "Conference’17 (ACM template; exact venue not specified)",
+  "authors": [
+    "Haitao Li",
+    "Qingyao Ai",
+    "Jia Chen",
+    "Qian Dong",
+    "Zhijing Wu",
+    "Yiqun Liu",
+    "Chong Chen",
+    "Qi Tian"
+  ],
+  "paper_classification": {
+    "paper_type": "system",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": false,
+      "introduces_benchmark": false,
+      "proposes_system": true,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "JEC-QA; CaseHOLD; MLEC-QA",
+    "dataset_role": "uses_existing",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Evaluates on multiple-choice question answering. JEC-QA is Chinese legal MCQ with uncertain number of correct options, including knowledge-driven and case-analysis questions; CaseHOLD is English legal MCQ for identifying the relevant holding of a cited case; MLEC-QA is Chinese biomedical MCQ with five options and one correct answer.",
+    "size": {
+      "total_instances": null,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "mixed",
+    "language": [
+      "Chinese",
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "China",
+      "United States"
+    ],
+    "legal_tradition": "mixed",
+    "geographic_region": "Multilingual",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Contract Law",
+    "Procedural Law",
+    "Civil/Tort Law",
+    "Other (general legal knowledge)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Domain adaptation of black-box LLMs using a small domain-specific language model; legal and medical zero-shot multiple-choice QA."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": true,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": true,
+    "yes_no_binary": false,
+    "dominant_type": "Mixed",
+    "notes": "JEC-QA includes questions with an uncertain number of correct options, while CaseHOLD and MLEC-QA are single-answer MCQ. The legal benchmarks include case-analysis questions requiring substantial reasoning."
+  },
+  "expert_validation": {
+    "validated_by_experts": "not mentioned",
+    "expert_type": null,
+    "validation_method": null,
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "BLOOMZ_1b7",
+    "BLOOMZ_560m",
+    "BLOOMZ_1b1",
+    "ChatGLM-6B",
+    "ChatGLM2-6B",
+    "Baichuan-7B",
+    "Baichuan-13B-Chat",
+    "Baichuan2-7B-Chat",
+    "Baichuan2-13B-Chat",
+    "Qwen-7B-Chat",
+    "ChatGPT",
+    "LaywerLLaMA",
+    "LexiLaw",
+    "ChatLaw-13B",
+    "ChatLaw-33B",
+    "Zhongjing_base",
+    "Zhongjing_sft",
+    "Taiyi",
+    "BGE-base",
+    "M3E-base",
+    "GTE-base",
+    "piccolo-base"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": true,
+    "rag_knowledge_base_type": [
+      "vector store"
+    ],
+    "rag_retriever": "dense retrieval",
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "BLOOMZ_1b7",
+    "proposed_system_name": "BLADE",
+    "best_reported_metric": "Accuracy=64.78% on CaseHOLD test set with ChatGPT+BLADE"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper proposes BLADE, a framework that enhances black-box general LLMs with a small domain-specific LM rather than full domain continued pretraining or standard retrieval augmentation. BLADE combines domain-specific pretraining, Knowledge Instruction Tuning to make the small LM generate question-specific knowledge, and Bayesian Prompted Optimization to align the small LM’s outputs with the black-box LLM. Experiments on legal and medical QA benchmarks show consistent zero-shot gains over general LLMs, domain-specific LLMs, and retrieval-augmented baselines.",
+  "limitations_and_gaps": "The work focuses on evaluation in Chinese and English legal QA and Chinese medical QA, so jurisdictional coverage is limited and not globally representative. The paper notes challenges in domain adaptation for black-box models, sensitivity of retrieval augmentation to retriever/corpus quality, and that continuously trained domain-specific LLMs can lose prompt-following or reasoning ability. Evaluation is limited to multiple-choice QA benchmarks, leaving broader legal tasks and deeper open-ended reasoning less explored."
+}

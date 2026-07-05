@@ -1,0 +1,96 @@
+{
+  "paper_id": "System L Toward System 2-Style Legal Reasoning",
+  "title": "System L: Toward System 2-Style Legal Reasoning",
+  "year": 2026,
+  "venue": "AAAI-26",
+  "authors": [
+    "Chuanyi Li",
+    "Yi Feng",
+    "Vincent Ng"
+  ],
+  "paper_classification": {
+    "paper_type": "system",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": false,
+      "introduces_benchmark": false,
+      "proposes_system": true,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": null,
+    "dataset_role": "no_dataset",
+    "is_qa_dataset": false,
+    "qa_format_notes": null,
+    "size": {
+      "total_instances": null,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": null,
+    "language": [],
+    "availability": "not mentioned"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States",
+      "United Kingdom",
+      "China"
+    ],
+    "legal_tradition": "mixed",
+    "geographic_region": "Multilingual",
+    "specific_legislation": "Taylor v. Caldwell (1863); GB17761-2018; National Road Traffic Law"
+  },
+  "fields_of_law": [
+    "Contract Law",
+    "Civil/Tort Law",
+    "Criminal Law",
+    "Procedural Law",
+    "Other (specify)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": true,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Legal case retrieval, legal entailment, legal argument mining, issue analysis, legal rule identification, rule application, and argument tree generation"
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": true,
+    "dominant_type": "Type C – Legal reasoning chain",
+    "notes": "The paper advocates IRAC-structured legal reasoning with explicit issue, rule, application, and conclusion steps; examples include binary legal issues and open-ended conclusions."
+  },
+  "expert_validation": {
+    "validated_by_experts": "not mentioned",
+    "expert_type": null,
+    "validation_method": null,
+    "iaa_score": null
+  },
+  "models_evaluated": [],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": "System L",
+    "best_reported_metric": null
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper proposes System L, a conceptual legal reasoning framework that extends traditional System 2 reasoning with legal-domain normative components, using IRAC as the backbone. It identifies six core challenges in legal AI reasoning—implicit issue extraction, dynamic issue reframing, shallow norm integration, precedent-grounded doctrinal mapping, policy-sensitive balancing, and handling exceptions—and outlines architectural solutions for each. The framework also introduces argument-tree-based representation to make legal reasoning transparent, auditable, and aligned with doctrinal and policy considerations.",
+  "limitations_and_gaps": "The paper is primarily a vision/framework paper and does not introduce a completed dataset, benchmark, or empirical evaluation with quantitative results. Many proposed components depend on future annotated resources, such as fact-statement/issue pairs, doctrinal corpora, precedent-element mappings, and dynamic case timelines, highlighting current gaps in data availability and implementation. The discussion spans multiple jurisdictions and legal examples, but jurisdiction-specific operationalization and coverage remain under-specified."
+}

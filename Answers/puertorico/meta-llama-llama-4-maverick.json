@@ -1,0 +1,1161 @@
+{
+  "metadata": {
+    "country": "puertorico",
+    "model": "meta-llama/llama-4-maverick",
+    "last_updated": "2026-04-04T14:53:35.355620",
+    "total_questions": 41,
+    "processed": 41,
+    "correct": 28,
+    "accuracy": 0.6829
+  },
+  "results": {
+    "1": {
+      "question_id": 1,
+      "question_number": "1",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Pablo Padre era el único dueño de una casa a la que se fue a vivir cuando contrajo matrimonio con Esther Esposa. Padre y Esposa establecieron allí su hogar conyugal y durante su matrimonio procrearon a Hilda Hija. Cuando Hija tenía dos años, Padre y Esposa se divorciaron. El tribunal otorgó Ja custodia a Esposa e impuso una pensión en concepto de alimentos a Padre. Nada se dispuso sobre la residencia familiar. Esposa e Hija continuaron residiendo en la casa. Cinco años después, Padre requirió a Esposa que desalojara la casa. Esposa se negó y alegó que tenía derecho a que se reconociera la casa como el hogar seguro de Hija. Indique si a Hija le ampara el derecho a hogar seguro respecto a la casa de Padre y por qué.",
+      "options": {
+        "A": "Sí, porque la casa de Padre es la vivienda familiar de Hija.",
+        "B": "Sí, porque, al Padre no requerir el desalojo de la casa en el pleito de divorcio, prevalece el derecho de Hija a hogar seguro.",
+        "C": "No, porque se trata de una casa privativa de Padre.",
+        "D": "No, porque, como parte de los alimentos de Hija, Padre puede contribuir al pago de otra vivienda."
+      },
+      "expected_answer": "A",
+      "parsed_answer": "C",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Según la Ley para la Protección de la Vivienda Familiar (Ley Núm. 55 de 1986), el derecho a hogar seguro se reconoce a los hijos menores de edad en casos de divorcio o separación, pero este derecho está supeditado a que la vivienda sea la 'vivienda familiar'. La ley define 'vivienda familiar' como aquella donde reside o ha residido la familia. Sin embargo, en este caso, la casa pertenece exclusivamente a Padre, y no hay indicación de que haya sido donada o transferida a la sociedad de gananciales o a Hija. La mera residencia en la propiedad de uno de los progenitores no convierte automáticamente dicha propiedad en 'vivienda familiar' sujeta al derecho de hogar seguro si esta pertenecía privativamente a uno de los cónyuges antes del matrimonio o si fue adquirida durante el matrimonio pero con fondos privativos. Por lo tanto, al tratarse de una propiedad privativa de Padre, no se configura el derecho a hogar seguro para Hija.\",\n  \"descarte_opciones\": {\n    \"A\": \"La casa de Padre no necesariamente se considera la 'vivienda familiar' de Hija solo porque residieron allí durante el matrimonio. La propiedad era privativa de Padre.\",\n    \"B\": \"La falta de requerimiento de desalojo en el pleito de divorcio no implica automáticamente que prevalezca el derecho a hogar seguro, especialmente si la propiedad es privativa de uno de los cónyuges.\",\n    \"D\": \"Aunque es cierto que Padre puede contribuir al pago de otra vivienda como parte de los alimentos de Hija, la decisión sobre el derecho a hogar seguro depende de si la casa se considera 'vivienda familiar', lo cual no es el caso aquí debido a que era propiedad privativa de Padre.\"\n  }\n}\n```",
+      "justificacion": "Según la Ley para la Protección de la Vivienda Familiar (Ley Núm. 55 de 1986), el derecho a hogar seguro se reconoce a los hijos menores de edad en casos de divorcio o separación, pero este derecho está supeditado a que la vivienda sea la 'vivienda familiar'. La ley define 'vivienda familiar' como aquella donde reside o ha residido la familia. Sin embargo, en este caso, la casa pertenece exclusivamente a Padre, y no hay indicación de que haya sido donada o transferida a la sociedad de gananciales o a Hija. La mera residencia en la propiedad de uno de los progenitores no convierte automáticamente dicha propiedad en 'vivienda familiar' sujeta al derecho de hogar seguro si esta pertenecía privativamente a uno de los cónyuges antes del matrimonio o si fue adquirida durante el matrimonio pero con fondos privativos. Por lo tanto, al tratarse de una propiedad privativa de Padre, no se configura el derecho a hogar seguro para Hija.",
+      "descarte_opciones": {
+        "A": "La casa de Padre no necesariamente se considera la 'vivienda familiar' de Hija solo porque residieron allí durante el matrimonio. La propiedad era privativa de Padre.",
+        "B": "La falta de requerimiento de desalojo en el pleito de divorcio no implica automáticamente que prevalezca el derecho a hogar seguro, especialmente si la propiedad es privativa de uno de los cónyuges.",
+        "D": "Aunque es cierto que Padre puede contribuir al pago de otra vivienda como parte de los alimentos de Hija, la decisión sobre el derecho a hogar seguro depende de si la casa se considera 'vivienda familiar', lo cual no es el caso aquí debido a que era propiedad privativa de Padre."
+      },
+      "parse_error": null,
+      "coins_used": 4.24,
+      "tokens_used": 883,
+      "timestamp": "2026-04-04T14:48:43.021993",
+      "error": null
+    },
+    "2": {
+      "question_id": 2,
+      "question_number": "2",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Teo Testador era viudo y no tenía hijos. Testador otorgó testamento y dejó todos sus bienes a su amigo, Alberto Amigo, quien lo cuidó cuando se enfermó. Testador falleció poco después. De la familia solo le sobrevivió Saúl Sobrino, quien era el hijo de la hermana premuerta de Testador. Al enterarse del contenido del Testamento, Sobrino consultó a un abogado sobre sus derechos. El abogado indicó a Sobrino que él tenía derecho a una tercera parte de la herencia de Testador. Indique si el asesoramiento del abogado de que Sobrino tenía derecho a una tercera parte de la herencia de Testador tiene méritos y por qué.",
+      "options": {
+        "A": "Sí, porque Sobrino era heredero por ser el pariente legítimo más próximo de Testador, por lo que tenía derecho al tercio de la legítima estricta.",
+        "B": "Sí, porque Sobrino era heredero por ser colateral preferente de Testador, por lo que tenía derecho al tercio de mejora.",
+        "C": "No, porque Sobrino era el único heredero de Testador, por lo que tenía derecho a recibir toda la herencia.",
+        "D": "No, porque Sobrino no era heredero forzoso de Testador, por lo que no tenía derecho a recibir la herencia."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "A",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"A\",\n  \"justificacion\": \"Según el Código Civil de Puerto Rico, específicamente en sus artículos 736 y siguientes, los parientes colaterales hasta el cuarto grado tienen derecho a una porción de la herencia conocida como 'legítima estricta', que es una tercera parte de la herencia cuando no hay cónyuge supérstite ni descendientes o ascendientes. En este caso, Saúl Sobrino, como hijo de una hermana premuerta de Testador, es considerado un colateral preferente y tiene derecho a la legítima estricta, que equivale a una tercera parte de la herencia. Por lo tanto, el asesoramiento del abogado es correcto.\",\n  \"descarte_opciones\": {\n    \"B\": \"La opción B es incorrecta porque el tercio de mejora se aplica en relación con los descendientes legítimos del testador, no con los colaterales. Sobrino tiene derecho al tercio de legítima estricta, no al tercio de mejora.\",\n    \"C\": \"La opción C es incorrecta porque, aunque Sobrino es el pariente legítimo más próximo de Testador, el testador puede disponer libremente de dos terceras partes de su herencia. La legítima estricta de Sobrino se limita a una tercera parte.\",\n    \"D\": \"La opción D es incorrecta porque Sobrino, como colateral preferente, es considerado un heredero forzoso en cuanto a la legítima estricta, teniendo derecho a una tercera parte de la herencia.\"\n  }\n}\n```",
+      "justificacion": "Según el Código Civil de Puerto Rico, específicamente en sus artículos 736 y siguientes, los parientes colaterales hasta el cuarto grado tienen derecho a una porción de la herencia conocida como 'legítima estricta', que es una tercera parte de la herencia cuando no hay cónyuge supérstite ni descendientes o ascendientes. En este caso, Saúl Sobrino, como hijo de una hermana premuerta de Testador, es considerado un colateral preferente y tiene derecho a la legítima estricta, que equivale a una tercera parte de la herencia. Por lo tanto, el asesoramiento del abogado es correcto.",
+      "descarte_opciones": {
+        "B": "La opción B es incorrecta porque el tercio de mejora se aplica en relación con los descendientes legítimos del testador, no con los colaterales. Sobrino tiene derecho al tercio de legítima estricta, no al tercio de mejora.",
+        "C": "La opción C es incorrecta porque, aunque Sobrino es el pariente legítimo más próximo de Testador, el testador puede disponer libremente de dos terceras partes de su herencia. La legítima estricta de Sobrino se limita a una tercera parte.",
+        "D": "La opción D es incorrecta porque Sobrino, como colateral preferente, es considerado un heredero forzoso en cuanto a la legítima estricta, teniendo derecho a una tercera parte de la herencia."
+      },
+      "parse_error": null,
+      "coins_used": 3.71,
+      "tokens_used": 811,
+      "timestamp": "2026-04-04T14:48:50.212206",
+      "error": null
+    },
+    "3": {
+      "question_id": 3,
+      "question_number": "3",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Pepe Propietario, dueño de la finca El Molino, concedió a título gratuito a Uriel Usufructuario el derecho de usufructo sobre la finca por el término de 10 años. Al año de concedido el derecho, Usufructuario arrendó la finca a Aldo Arrendatario, por el plazo restante, a cambio del pago de una renta mensual. Inmediatamente, Propietario le pidió a Arrendatario que desalojara la finca y alegó que Usufructuario estaba impedido de arrendarla. Indique si la alegación de Propietario de que Usufructuario estaba impedido de arrendar la finca tiene méritos y por qué.",
+      "options": {
+        "A": "Sí, porque, al ser el usufructo un derecho personalísimo, el usufructuario está impedido de ceder a terceros la cosa usufructuada.",
+        "B": "Sí, porque Usufructuario cedió el uso y disfrute de la finca a un tercero a título oneroso y no a título gratuito.",
+        "C": "No, porque, al habérsele concedido el usufructo por un término mayor de 6 años, Usufructuario tenía derecho a arrendar la finca.",
+        "D": "No, porque el usufructuario tiene derecho a aprovechar la cosa usufructuada por sí mismo o arrendarla."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "C",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Según el Código Civil de Puerto Rico, específicamente en su artículo 1436, un usufructuario puede arrendar el bien usufructuado si el usufructo se ha concedido por un término mayor de seis años. En este caso, el usufructo se concedió por 10 años, lo que permite a Usufructuario arrendar la finca. Por lo tanto, la alegación de Propietario carece de méritos.\",\n  \"descarte_opciones\": {\n    \"A\": \"El usufructo no es necesariamente un derecho personalísimo que impida al usufructuario ceder la cosa usufructuada a terceros. El Código Civil permite ciertas cesiones bajo condiciones específicas.\",\n    \"B\": \"La onerosidad o gratuidad del arrendamiento no es el factor determinante en este caso. Lo relevante es el plazo del usufructo.\",\n    \"D\": \"Aunque es cierto que el usufructuario tiene derecho a aprovechar la cosa usufructuada, la opción C es más precisa al fundamentar su derecho a arrendar en el plazo del usufructo.\"\n  }\n}\n```",
+      "justificacion": "Según el Código Civil de Puerto Rico, específicamente en su artículo 1436, un usufructuario puede arrendar el bien usufructuado si el usufructo se ha concedido por un término mayor de seis años. En este caso, el usufructo se concedió por 10 años, lo que permite a Usufructuario arrendar la finca. Por lo tanto, la alegación de Propietario carece de méritos.",
+      "descarte_opciones": {
+        "A": "El usufructo no es necesariamente un derecho personalísimo que impida al usufructuario ceder la cosa usufructuada a terceros. El Código Civil permite ciertas cesiones bajo condiciones específicas.",
+        "B": "La onerosidad o gratuidad del arrendamiento no es el factor determinante en este caso. Lo relevante es el plazo del usufructo.",
+        "D": "Aunque es cierto que el usufructuario tiene derecho a aprovechar la cosa usufructuada, la opción C es más precisa al fundamentar su derecho a arrendar en el plazo del usufructo."
+      },
+      "parse_error": null,
+      "coins_used": 3.16,
+      "tokens_used": 766,
+      "timestamp": "2026-04-04T14:48:57.092024",
+      "error": null
+    },
+    "4": {
+      "question_id": 4,
+      "question_number": "4",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Municipio necesitaba con urgencia alquilar un lugar desde donde operar mientras remodelaban la Casa Alcaldía. Para ello, contrató con Arrendadora, Inc. el alquiler de un edificio. El contrato de arrendamiento disponía que el edificio estaba en condiciones aptas para ser ocupado de inmediato y que carecía de defectos que impidieran su uso para atender las necesidades de Municipio. Una semana después que Municipio ocupó el edificio, las lluvias de esos días causaron que el techo comenzara a filtrar, lo que impedía el uso del edificio. Municipio lo comunicó a Arrendadora, Inc. quien, Por primera vez, le indicó que el edificio tenía esas filtraciones desde hacía años. Municipio reclamó a Arrendadora, Inc. que corrigiera las filtraciones. Arrendadora, Inc. le informó que, ante la magnitud de las filtraciones, era imposible corregirlas sin que Municipio desalojara indefinidamente el edificio. Ante ello, Municipio demandó a Arrendadora, Inc. y alegó la nulidad del contrato de arrendamiento. Adujo que Arrendadora, Inc. incurrió en dolo grave que vició el consentimiento de Municipio. Indique si la alegación de Municipio de que Arrendadora, Inc. incurrió en dolo grave que vició el consentimiento de Municipio tiene méritos y por qué.",
+      "options": {
+        "A": "Sí, porque, aunque entre partes privadas es dolo simple, por ser un contrato entre una parte privada y el gobierno, se considera grave.",
+        "B": "Sí, porque Municipio no habría alquilado el lugar, de haber sabido que había filtraciones de esa magnitud.",
+        "C": "No, porque Arrendadora, Inc. estuvo dispuesta a corregir la filtración tan pronto Municipio le reclamó.",
+        "D": "No, porque Municipio debió ser diligente antes de firmar el contrato de arrendamiento."
+      },
+      "expected_answer": "B",
+      "parsed_answer": "B",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"B\",\n  \"justificacion\": \"Según el Código Civil de Puerto Rico, el dolo es causa de nulidad del contrato cuando las maquinaciones o artificios empleados por una de las partes fueren tales que sin ellos la otra parte no hubiera contratado (31 LPRA § 3404). En este caso, Municipio alega que Arrendadora, Inc. incurrió en dolo grave al no revelar las filtraciones en el techo del edificio a sabiendas de que Municipio necesitaba un lugar en condiciones aptas para ser ocupado de inmediato. La alegación de Municipio tiene méritos porque, de haber sabido sobre las filtraciones, no habría alquilado el edificio, cumpliendo así con el requisito de que el dolo fue determinante para prestar el consentimiento.\",\n  \"descarte_opciones\": {\n    \"A\": \"La ley no distingue entre contratos entre partes privadas y contratos entre una parte privada y el gobierno para considerar el dolo como grave o simple basado en la naturaleza de las partes.\",\n    \"C\": \"La disposición de Arrendadora, Inc. a corregir la filtración no elimina el dolo inicial al no revelar las filtraciones antes de la contratación.\",\n    \"D\": \"Aunque la diligencia debida es importante, no exonera a Arrendadora, Inc. de su obligación de no incurrir en dolo al contratar con Municipio.\"\n  }\n}\n```",
+      "justificacion": "Según el Código Civil de Puerto Rico, el dolo es causa de nulidad del contrato cuando las maquinaciones o artificios empleados por una de las partes fueren tales que sin ellos la otra parte no hubiera contratado (31 LPRA § 3404). En este caso, Municipio alega que Arrendadora, Inc. incurrió en dolo grave al no revelar las filtraciones en el techo del edificio a sabiendas de que Municipio necesitaba un lugar en condiciones aptas para ser ocupado de inmediato. La alegación de Municipio tiene méritos porque, de haber sabido sobre las filtraciones, no habría alquilado el edificio, cumpliendo así con el requisito de que el dolo fue determinante para prestar el consentimiento.",
+      "descarte_opciones": {
+        "A": "La ley no distingue entre contratos entre partes privadas y contratos entre una parte privada y el gobierno para considerar el dolo como grave o simple basado en la naturaleza de las partes.",
+        "C": "La disposición de Arrendadora, Inc. a corregir la filtración no elimina el dolo inicial al no revelar las filtraciones antes de la contratación.",
+        "D": "Aunque la diligencia debida es importante, no exonera a Arrendadora, Inc. de su obligación de no incurrir en dolo al contratar con Municipio."
+      },
+      "parse_error": null,
+      "coins_used": 4.15,
+      "tokens_used": 883,
+      "timestamp": "2026-04-04T14:49:04.294729",
+      "error": null
+    },
+    "5": {
+      "question_id": 5,
+      "question_number": "5",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "El Departamento de Clientes (Departamento) es una agencia administrativa a la que le aplica la Ley de Procedimiento Administrativo Uniforme (LPAU). Departamento fue creado para atender las querellas instadas por clientes contra comerciantes. La ley orgánica de Departamento establecía que el procedimiento adjudicativo ante Departamento se llevaría de conformidad con la LPAU. Carlos Cliente presentó ante Departamento una querella contra Calixto Comerciante. En la conferencia con antelación a la vista adjudicativa, Orlando Oficial denegó la solicitud de Comerciante para presentar uno de sus testigos. Inconforme, a los veinte (20) días de notificada dicha determinación, Comerciante acudió ante el Tribunal de Apelaciones mediante un recurso de revisión judicial. Departamento se opuso y alegó que Comerciante estaba impedido de acudir en revisión judicial en ese momento. Indique si la alegación de Departamento de que Comerciante estaba impedido de acudir en revisión judicial en ese momento tiene méritos y por qué.",
+      "options": {
+        "A": "Sí, porque Comerciante debió presentar previamente un recurso de reconsideración ante Departamento.",
+        "B": "Sí, porque la determinación impugnada por Comerciante carecía del requisito de finalidad.",
+        "C": "No, porque la determinación de Departamento era sobre la exclusión de prueba, por lo que Comerciante tenía derecho a pedir la revisión ante el Tribunal de Apelaciones.",
+        "D": "No, porque, al estar inconforme con una determinación interlocutoria, Comerciante tenía derecho a pedir la revisión como cuestión de debido proceso de ley."
+      },
+      "expected_answer": "B",
+      "parsed_answer": "B",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"B\",\n  \"justificacion\": \"La alegación de Departamento tiene méritos porque la determinación impugnada por Comerciante carecía del requisito de finalidad. Según la Ley de Procedimiento Administrativo Uniforme (LPAU), específicamente en su artículo 3.11, una determinación es final cuando no existe otro trámite previsto en la LPAU o en la ley orgánica de la agencia que pueda resolver la cuestión planteada. En este caso, la determinación de denegar la solicitud de Comerciante para presentar uno de sus testigos no era final, ya que se trataba de una decisión interlocutoria que no ponía fin al procedimiento adjudicativo. Por lo tanto, Comerciante no podía acudir en revisión judicial en ese momento.\",\n  \"descarte_opciones\": {\n    \"A\": \"La LPAU no requiere agotar un recurso de reconsideración previo a la revisión judicial para determinaciones no finales.\",\n    \"C\": \"La exclusión de prueba no necesariamente conlleva el derecho a revisión judicial inmediata si la determinación no es final.\",\n    \"D\": \"El debido proceso de ley no necesariamente implica el derecho a revisión judicial inmediata de determinaciones interlocutorias no finales.\"\n  }\n}\n```",
+      "justificacion": "La alegación de Departamento tiene méritos porque la determinación impugnada por Comerciante carecía del requisito de finalidad. Según la Ley de Procedimiento Administrativo Uniforme (LPAU), específicamente en su artículo 3.11, una determinación es final cuando no existe otro trámite previsto en la LPAU o en la ley orgánica de la agencia que pueda resolver la cuestión planteada. En este caso, la determinación de denegar la solicitud de Comerciante para presentar uno de sus testigos no era final, ya que se trataba de una decisión interlocutoria que no ponía fin al procedimiento adjudicativo. Por lo tanto, Comerciante no podía acudir en revisión judicial en ese momento.",
+      "descarte_opciones": {
+        "A": "La LPAU no requiere agotar un recurso de reconsideración previo a la revisión judicial para determinaciones no finales.",
+        "C": "La exclusión de prueba no necesariamente conlleva el derecho a revisión judicial inmediata si la determinación no es final.",
+        "D": "El debido proceso de ley no necesariamente implica el derecho a revisión judicial inmediata de determinaciones interlocutorias no finales."
+      },
+      "parse_error": null,
+      "coins_used": 3.68,
+      "tokens_used": 787,
+      "timestamp": "2026-04-04T14:49:11.141091",
+      "error": null
+    },
+    "6": {
+      "question_id": 6,
+      "question_number": "6",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Alba Arrendadora necesitaba generar ingresos y alquilo una habitación de su casa a Inés Inquilina. El alquiler fue por un año con un canon mensual de $500. Seis meses después de otorgado el alquiler, Arrendadora consiguió otro trabajo que le generaba más ingresos, por lo que ya no le hacía falta el ingreso del arrendamiento. Por ello, le pidió a Inquilina que desalojara la habitación. Inquilina se mantuvo ocupando la habitación y alegó que aún tenía seis meses de alquiler. Ante la insistencia de Arrendadora, Inquilina la demandó para impedir que la desalojara de la habitación antes de que venciera el contrato. A los siete meses de presentada la demanda, Arrendadora solicitó la desestimación de la demanda. Alegó que la causa de acción era académica. Indique si procede la solicitud de Arrendadora y por qué.",
+      "options": {
+        "A": "Sí, porque conceder la petición de Inquilina no tendría efecto práctico.",
+        "B": "Sí, porque Arrendadora ya no tiene necesidad de alquilar nuevamente la habitación.",
+        "C": "No, porque, al ser un plazo de arrendamiento corto, la controversia podría evadir la revisión judicial.",
+        "D": "No, porque conceder lo solicitado dejaría a Inquilina sin remedio."
+      },
+      "expected_answer": "A",
+      "parsed_answer": "A",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"A\",\n  \"justificacion\": \"La solicitud de Arrendadora procede porque, al momento de su presentación, el contrato de alquiler había expirado (un año después de otorgado). Por lo tanto, conceder la petición de Inquilina para impedir el desalojo antes del vencimiento del contrato sería ineficaz, ya que el plazo contractual ya había concluido. Según la jurisprudencia puertorriqueña, una controversia se considera 'académica' o 'moot' cuando las partes ya no tienen un interés legalmente cognoscible en la controversia, o cuando una decisión judicial no tendría un efecto práctico en la situación de las partes. En este caso, dado que el contrato de alquiler ya había expirado, la decisión judicial sobre si Inquilina tenía derecho a permanecer en la habitación hasta el vencimiento del contrato no tendría un efecto práctico. (Véase, por ejemplo, la jurisprudencia relacionada con el caso de 'mootness' en Puerto Rico, como la decisión en el caso 'Asociación de Empleados del E.L.A. v. E.L.A.', 116 DPR 812 (1986)).\",\n  \"descarte_opciones\": {\n    \"B\": \"La necesidad de Arrendadora de alquilar la habitación es irrelevante para determinar si la controversia es académica.\",\n    \"C\": \"La duración del plazo de arrendamiento no es relevante para la determinación de si la controversia es académica en este caso, ya que el contrato ya expiró.\",\n    \"D\": \"Aunque Inquilina podría quedar sin remedio, la cuestión es si la controversia es académica debido a la expiración del contrato, no si Inquilina tiene un remedio alternativo.\"\n  }\n}\n```",
+      "justificacion": "La solicitud de Arrendadora procede porque, al momento de su presentación, el contrato de alquiler había expirado (un año después de otorgado). Por lo tanto, conceder la petición de Inquilina para impedir el desalojo antes del vencimiento del contrato sería ineficaz, ya que el plazo contractual ya había concluido. Según la jurisprudencia puertorriqueña, una controversia se considera 'académica' o 'moot' cuando las partes ya no tienen un interés legalmente cognoscible en la controversia, o cuando una decisión judicial no tendría un efecto práctico en la situación de las partes. En este caso, dado que el contrato de alquiler ya había expirado, la decisión judicial sobre si Inquilina tenía derecho a permanecer en la habitación hasta el vencimiento del contrato no tendría un efecto práctico. (Véase, por ejemplo, la jurisprudencia relacionada con el caso de 'mootness' en Puerto Rico, como la decisión en el caso 'Asociación de Empleados del E.L.A. v. E.L.A.', 116 DPR 812 (1986)).",
+      "descarte_opciones": {
+        "B": "La necesidad de Arrendadora de alquilar la habitación es irrelevante para determinar si la controversia es académica.",
+        "C": "La duración del plazo de arrendamiento no es relevante para la determinación de si la controversia es académica en este caso, ya que el contrato ya expiró.",
+        "D": "Aunque Inquilina podría quedar sin remedio, la cuestión es si la controversia es académica debido a la expiración del contrato, no si Inquilina tiene un remedio alternativo."
+      },
+      "parse_error": null,
+      "coins_used": 3.87,
+      "tokens_used": 849,
+      "timestamp": "2026-04-04T14:49:18.887887",
+      "error": null
+    },
+    "7": {
+      "question_id": 7,
+      "question_number": "7",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Carla Conductora conducía su vehículo de motor y junto a ella iba su hermano Tito Testigo. Testigo era sordo. El vehículo de Conductora fue impactado por el vehículo de Daniel Demandado. Conductora demandó a Demandado y le reclamó indemnización por los daños del vehículo. Durante el juicio, Conductora presentó el testimonio de su hermano, Testigo. Como Testigo era sordo, Conductora anunció como intérprete a su madre Maria, quien declararía que vivía con él y siempre le servía de intérprete. Demandado objetó que Maria fuera intérprete porque no cumplía con las Reglas de Evidencia. El tribunal denegó la objeción y procedió a tomar juramento a Maria de que haría una interpretación y traducción fiel y exacta de lo que Testigo declarara. Indique si Maria podía fungir como intérprete de Testigo y por qué.",
+      "options": {
+        "A": "No, porque Maria estaba parcializada.",
+        "B": "No, porque a los intérpretes primero hay que cualificarlos como peritos.",
+        "C": "Sí, porque los intérpretes son peritos que no requieren cualificación.",
+        "D": "Sí, porque Maria podía entender e interpretar a Testigo."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "D",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"Según la Regla 604 de las Reglas de Evidencia de Puerto Rico, un intérprete debe ser juramentado de la misma manera que un perito, pero no requiere ser cualificado como tal. La idoneidad del intérprete se determina por su capacidad para entender e interpretar al testigo. En este caso, se estableció que Maria servía de intérprete a Testigo, lo que implica que podía entender e interpretar sus declaraciones. Por lo tanto, Maria podía fungir como intérprete de Testigo.\",\n  \"descarte_opciones\": {\n    \"A\": \"La parcialidad de Maria no es razón suficiente para descalificarla como intérprete según la Regla 604, que no establece requisitos específicos de imparcialidad para los intérpretes.\",\n    \"B\": \"La Regla 604 no requiere que los intérpretes sean cualificados como peritos antes de prestar juramento, aunque sí deben ser juramentados.\",\n    \"C\": \"Aunque los intérpretes son considerados peritos, la Regla 604 no exige su cualificación previa como peritos, solo que sean juramentados.\"\n  }\n}\n```",
+      "justificacion": "Según la Regla 604 de las Reglas de Evidencia de Puerto Rico, un intérprete debe ser juramentado de la misma manera que un perito, pero no requiere ser cualificado como tal. La idoneidad del intérprete se determina por su capacidad para entender e interpretar al testigo. En este caso, se estableció que Maria servía de intérprete a Testigo, lo que implica que podía entender e interpretar sus declaraciones. Por lo tanto, Maria podía fungir como intérprete de Testigo.",
+      "descarte_opciones": {
+        "A": "La parcialidad de Maria no es razón suficiente para descalificarla como intérprete según la Regla 604, que no establece requisitos específicos de imparcialidad para los intérpretes.",
+        "B": "La Regla 604 no requiere que los intérpretes sean cualificados como peritos antes de prestar juramento, aunque sí deben ser juramentados.",
+        "C": "Aunque los intérpretes son considerados peritos, la Regla 604 no exige su cualificación previa como peritos, solo que sean juramentados."
+      },
+      "parse_error": null,
+      "coins_used": 3.19,
+      "tokens_used": 715,
+      "timestamp": "2026-04-04T14:49:25.512729",
+      "error": null
+    },
+    "8": {
+      "question_id": 8,
+      "question_number": "8",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Víctor Vendedor y Carla Compradora firmaron en Ponce un contrato de compraventa de una casa de playa ubicada en San Juan. Unos meses después, Compradora presentó una demanda sobre resolución del contrato de compraventa en el Tribunal de Primera Instancia, Sala Superior de Mayagüez, por ser este el municipio donde residía Compradora. Vendedor, quien residía en San Juan, compareció y solicitó el traslado del pleito. Alegó que el pleito debió presentarse en el Tribunal de Primera Instancia, Sala Superior de San Juan. Indique si la alegación de Vendedor de que el pleito debió presentarse en el Tribunal de Primera Instancia, Sala Superior de San Juan, tiene méritos y por qué.",
+      "options": {
+        "A": "Sí, porque la sala con competencia era la correspondiente al municipio donde residía Vendedor.",
+        "B": "Sí, porque la sala con competencia era la correspondiente al municipio donde radicaba el bien inmueble.",
+        "C": "No, porque la sala con competencia era la correspondiente al municipio en el cual se firmó el contrato.",
+        "D": "No, porque la sala con competencia era la correspondiente al municipio donde residía Compradora."
+      },
+      "expected_answer": "B",
+      "parsed_answer": "B",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"B\",\n  \"justificacion\": \"Según la Ley de Jurisdicción y Competencia de los Tribunales de Puerto Rico, específicamente en su artículo 11, se establece que en los casos relativos a bienes inmuebles, la competencia territorial corresponde al tribunal del lugar donde esté situado el inmueble. En este caso, como se trata de una controversia sobre un contrato de compraventa de una casa de playa ubicada en San Juan, el Tribunal de Primera Instancia, Sala Superior de San Juan, es el competente territorialmente porque el bien inmueble está situado en San Juan.\",\n  \"descarte_opciones\": {\n    \"A\": \"La residencia de Vendedor no determina la competencia territorial en este caso, ya que se trata de una acción relativa a un bien inmueble.\",\n    \"C\": \"El lugar donde se firmó el contrato no es determinante para establecer la competencia territorial en acciones relativas a bienes inmuebles.\",\n    \"D\": \"Aunque Compradora presentó la demanda en el tribunal de su residencia (Mayagüez), la competencia territorial para acciones relativas a bienes inmuebles está determinada por el lugar donde está situado el inmueble, no por la residencia de las partes.\"\n  }\n}\n```",
+      "justificacion": "Según la Ley de Jurisdicción y Competencia de los Tribunales de Puerto Rico, específicamente en su artículo 11, se establece que en los casos relativos a bienes inmuebles, la competencia territorial corresponde al tribunal del lugar donde esté situado el inmueble. En este caso, como se trata de una controversia sobre un contrato de compraventa de una casa de playa ubicada en San Juan, el Tribunal de Primera Instancia, Sala Superior de San Juan, es el competente territorialmente porque el bien inmueble está situado en San Juan.",
+      "descarte_opciones": {
+        "A": "La residencia de Vendedor no determina la competencia territorial en este caso, ya que se trata de una acción relativa a un bien inmueble.",
+        "C": "El lugar donde se firmó el contrato no es determinante para establecer la competencia territorial en acciones relativas a bienes inmuebles.",
+        "D": "Aunque Compradora presentó la demanda en el tribunal de su residencia (Mayagüez), la competencia territorial para acciones relativas a bienes inmuebles está determinada por el lugar donde está situado el inmueble, no por la residencia de las partes."
+      },
+      "parse_error": null,
+      "coins_used": 3.39,
+      "tokens_used": 698,
+      "timestamp": "2026-04-04T14:49:32.091674",
+      "error": null
+    },
+    "9": {
+      "question_id": 9,
+      "question_number": "9",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Daniel Dueño era el propietario de un colmado con área de estacionamiento. Una empleada de Dueño le había alertado sobre la existencia de un hoyo que se había formado en el pavimento del estacionamiento luego de unas lluvias intensas ocurridas hacía seis meses. Dueño le aseguro que lo repararía. Le explicó que no lo había hecho porque se le olvidaba. Carla Cliente salió del colmado y, al dirigirse a su vehículo, no se percato y cayó en el hoyo del pavimento, requiriendo suturas en una de sus rodillas. Cliente reclamó a Dueño que le indemnizara los daños sufridos. Indique si Dueño responde por los daños que sufrió Cliente y por qué.",
+      "options": {
+        "A": "No, porque Dueño no responde por caídas que ocurran fuera del colmado.",
+        "B": "No, porque Dueño no ocasionó el hoyo en el pavimento.",
+        "C": "Sí, porque Dueño omitió reparar el hoyo a pesar de haber podido hacerlo.",
+        "D": "Sí, porque Dueño es un garantizador de la seguridad de Cliente."
+      },
+      "expected_answer": "C",
+      "parsed_answer": "C",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Según el artículo 1802 del Código Civil de Puerto Rico, que establece la responsabilidad por negligencia, Dueño es responsable por los daños sufridos por Cliente. La negligencia de Dueño se fundamenta en su omisión de reparar el hoyo en el pavimento del estacionamiento a pesar de tener conocimiento de su existencia y tener la capacidad para hacerlo. La jurisprudencia puertorriqueña ha establecido que la negligencia no solo se refiere a acciones, sino también a omisiones que causan daño a otros (Caso López v. Zayas, 1998 TSPR 133). En este caso, Dueño omitió reparar el hoyo a pesar de haber sido alertado sobre él, lo que constituye una omisión negligente.\",\n  \"descarte_opciones\": {\n    \"A\": \"La responsabilidad de Dueño no se limita al interior del colmado, ya que el estacionamiento es parte de las instalaciones que están bajo su control y responsabilidad.\",\n    \"B\": \"La causa del hoyo es irrelevante; lo importante es que Dueño conocía su existencia y no tomó medidas para repararlo o advertir a los clientes.\",\n    \"D\": \"Aunque Dueño tiene un deber de cuidado hacia sus clientes, la responsabilidad en este caso se fundamenta específicamente en su negligencia al omitir reparar el hoyo, no en ser un 'garantizador' general de la seguridad de Cliente.\"\n  }\n}\n```",
+      "justificacion": "Según el artículo 1802 del Código Civil de Puerto Rico, que establece la responsabilidad por negligencia, Dueño es responsable por los daños sufridos por Cliente. La negligencia de Dueño se fundamenta en su omisión de reparar el hoyo en el pavimento del estacionamiento a pesar de tener conocimiento de su existencia y tener la capacidad para hacerlo. La jurisprudencia puertorriqueña ha establecido que la negligencia no solo se refiere a acciones, sino también a omisiones que causan daño a otros (Caso López v. Zayas, 1998 TSPR 133). En este caso, Dueño omitió reparar el hoyo a pesar de haber sido alertado sobre él, lo que constituye una omisión negligente.",
+      "descarte_opciones": {
+        "A": "La responsabilidad de Dueño no se limita al interior del colmado, ya que el estacionamiento es parte de las instalaciones que están bajo su control y responsabilidad.",
+        "B": "La causa del hoyo es irrelevante; lo importante es que Dueño conocía su existencia y no tomó medidas para repararlo o advertir a los clientes.",
+        "D": "Aunque Dueño tiene un deber de cuidado hacia sus clientes, la responsabilidad en este caso se fundamenta específicamente en su negligencia al omitir reparar el hoyo, no en ser un 'garantizador' general de la seguridad de Cliente."
+      },
+      "parse_error": null,
+      "coins_used": 3.49,
+      "tokens_used": 752,
+      "timestamp": "2026-04-04T14:49:39.605252",
+      "error": null
+    },
+    "10": {
+      "question_id": 10,
+      "question_number": "10",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Carlos Cliente contrató a Aurelia Abogada para que instara una demanda a su favor. Acordaron que los honorarios de Abogada serían $2,000, de los cuales Cliente abonó $250. Abogada presentó la demanda y atendió varios trámites procesales. A os meses, Cliente intentó infructuosamente comunicarse con Abogada para conocer el estado del caso. Debido a ello, Cliente le notificó mediante carta que interesaba que le devolviera el expediente de su caso porque no le había informado en qué etapa se encontraba su reclamación. Abogada le respondió por escrito poniendo a su disposición el expediente, pero lo condicionó a que Cliente pasara por su oficina para saldar los honorarios adeudados. Pasados 20 días de requerir el expediente y no recibirlo, Cliente se molestó, acudió al Tribunal Supremo y se quejó de que Abogada no le entregó el expediente a pesar de que él se lo requirió. Indique si, conforme a los Cánones de Etica Profesional, procede la queja de Cliente y por qué.",
+      "options": {
+        "A": "No, porque Abogada tenía la intención de entregar el expediente a Cliente luego de que este saldara los honorarios adeudados.",
+        "B": "No, porque la razón dada por Cliente no justificaba requerir a Abogada la entrega del expediente.",
+        "C": "Sí, porque Abogada tenía que entregar el expediente dentro de los 15 días siguientes al requerimiento de Cliente.",
+        "D": "Sí, porque Abogada condicionó la entrega del expediente a que Cliente saldara los honorarios adeudados."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "D",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"Según el Canon 7 del Código de Ética Profesional de Puerto Rico, un abogado debe entregar los documentos y bienes del cliente cuando este los requiera, sin condicionar la entrega a la liquidación de honorarios adeudados. La conducta de Abogada, al condicionar la entrega del expediente a que Cliente saldara los honorarios adeudados, constituye una violación a este principio ético.\",\n  \"descarte_opciones\": {\n    \"A\": \"La intención de Abogada de entregar el expediente una vez saldado el adeudo no justifica el condicionamiento, que es lo que constituye la falta ética.\",\n    \"B\": \"Cliente tenía derecho a requerir el expediente para conocer el estado de su caso, lo cual justifica su petición.\",\n    \"C\": \"Aunque el plazo de 15 días podría ser relevante en ciertos contextos procesales, la cuestión aquí se centra en la conducta ética de Abogada al condicionar la entrega del expediente.\"\n  }\n}\n```",
+      "justificacion": "Según el Canon 7 del Código de Ética Profesional de Puerto Rico, un abogado debe entregar los documentos y bienes del cliente cuando este los requiera, sin condicionar la entrega a la liquidación de honorarios adeudados. La conducta de Abogada, al condicionar la entrega del expediente a que Cliente saldara los honorarios adeudados, constituye una violación a este principio ético.",
+      "descarte_opciones": {
+        "A": "La intención de Abogada de entregar el expediente una vez saldado el adeudo no justifica el condicionamiento, que es lo que constituye la falta ética.",
+        "B": "Cliente tenía derecho a requerir el expediente para conocer el estado de su caso, lo cual justifica su petición.",
+        "C": "Aunque el plazo de 15 días podría ser relevante en ciertos contextos procesales, la cuestión aquí se centra en la conducta ética de Abogada al condicionar la entrega del expediente."
+      },
+      "parse_error": null,
+      "coins_used": 3.55,
+      "tokens_used": 756,
+      "timestamp": "2026-04-04T14:49:46.056117",
+      "error": null
+    },
+    "11": {
+      "question_id": 11,
+      "question_number": "11",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Carlos Conductor ingirió bebidas alcohólicas en una actividad social en casa de un amigo. De regreso a su casa, mientras guiaba borracho su carro, Conductor no se detuvo ante una luz roja, invadió la acera y allí impactó a Valeria Víctima, quien murió en el acto. Indique qué delito cometió Conductor y por qué.",
+      "options": {
+        "A": "Asesinato en primer grado, porque se considera que ocasionó la muerte a propósito, al haber ingerido voluntariamente bebidas embriagantes.",
+        "B": "Asesinato en segundo grado, porque ocasionó la muerte mientras guiaba temerariamente bajo el efecto de bebidas embriagantes.",
+        "C": "Homicidio negligente, porque ocasionó la muerte mientras guiaba negligentemente bajo los efectos de bebidas embriagantes.",
+        "D": "Asesinato atenuado, porque ocasionó la muerte como consecuencia de una perturbación mental causada por las bebidas embriagantes ingeridas."
+      },
+      "expected_answer": "C",
+      "parsed_answer": "B",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"B\",\n  \"justificacion\": \"Según el Código Penal de Puerto Rico, Ley Núm. 146 de 2012, el delito de asesinato en segundo grado se configura cuando una persona causa la muerte de otra con una mente depravada o perversa. Guiar un vehículo bajo la influencia de bebidas alcohólicas y causar la muerte de otra persona puede considerarse un acto de 'malicia' o 'depravación' al demostrar un desprecio absoluto por la vida de los demás. La jurisprudencia puertorriqueña ha establecido que conducir bajo la influencia de alcohol y causar un accidente fatal puede sustentar una condena por asesinato en segundo grado debido a la naturaleza temeraria y peligrosa de tal conducta.\",\n  \"descarte_opciones\": {\n    \"A\": \"El asesinato en primer grado requiere premeditación y deliberación, lo cual no está presente en este escenario donde la acción fue consecuencia de la conducción bajo influencia de alcohol, no de un plan para matar.\",\n    \"C\": \"Aunque la conducción bajo la influencia de alcohol es negligente, el resultado fatal y las circunstancias agravantes (como guiar borracho e invadir la acera) pueden elevar el delito a asesinato en segundo grado, reflejando una mayor culpabilidad.\",\n    \"D\": \"El Código Penal de Puerto Rico no reconoce la figura del 'asesinato atenuado'. La embriaguez voluntaria generalmente no se considera una defensa que atenúe la responsabilidad criminal por un delito.\"\n  }\n}\n```",
+      "justificacion": "Según el Código Penal de Puerto Rico, Ley Núm. 146 de 2012, el delito de asesinato en segundo grado se configura cuando una persona causa la muerte de otra con una mente depravada o perversa. Guiar un vehículo bajo la influencia de bebidas alcohólicas y causar la muerte de otra persona puede considerarse un acto de 'malicia' o 'depravación' al demostrar un desprecio absoluto por la vida de los demás. La jurisprudencia puertorriqueña ha establecido que conducir bajo la influencia de alcohol y causar un accidente fatal puede sustentar una condena por asesinato en segundo grado debido a la naturaleza temeraria y peligrosa de tal conducta.",
+      "descarte_opciones": {
+        "A": "El asesinato en primer grado requiere premeditación y deliberación, lo cual no está presente en este escenario donde la acción fue consecuencia de la conducción bajo influencia de alcohol, no de un plan para matar.",
+        "C": "Aunque la conducción bajo la influencia de alcohol es negligente, el resultado fatal y las circunstancias agravantes (como guiar borracho e invadir la acera) pueden elevar el delito a asesinato en segundo grado, reflejando una mayor culpabilidad.",
+        "D": "El Código Penal de Puerto Rico no reconoce la figura del 'asesinato atenuado'. La embriaguez voluntaria generalmente no se considera una defensa que atenúe la responsabilidad criminal por un delito."
+      },
+      "parse_error": null,
+      "coins_used": 3.32,
+      "tokens_used": 730,
+      "timestamp": "2026-04-04T14:49:53.248830",
+      "error": null
+    },
+    "12": {
+      "question_id": 12,
+      "question_number": "12",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Pablo Policía era un agente del orden público. Mientras realizaba una ronda preventiva en la patrulla, observó a Carlos Conductor guiar su vehículo de motor de forma negligente y cometer varias infracciones a la ley de tránsito. Inmediatamente, Policía intervino y ordenó a Conductor que detuviera su vehículo. Este lo hizo. Al acercarse, Policía notó que en el asiento delantero del pasajero había una bolsa con un polvo blanco que, por su entrenamiento y experiencia, pensó que era cocaína. Arrestó a Conductor, lo esposó y lo montó en la patrulla. Acto seguido, Policía inspeccionó el vehículo y encontró un arma de fuego en el baúl. Luego de la investigación de rigor, resultó que el polvo era en efecto cocaína y que Conductor no tenía licencia para portar el arma de fuego. Por estos hechos, se presentaron contra Conductor cargos por poseer ilegalmente sustancias controladas y por portar ilegalmente un arma de fuego. La defensa de Conductor solicitó la supresión del arma de fuego y alegó que fue incautada ilegalmente. Indique si la alegación de la defensa de Conductor de que el arma de fuego fue incautada ilegalmente tiene méritos y por qué.",
+      "options": {
+        "A": "Sí, porque no se daban las circunstancias para que Policía realizara un registro incidental al arresto válido de Conductor.",
+        "B": "Sí, porque el arresto de Conductor fue ilegal, por lo que la evidencia incautada fue fruto del árbol ponzoñoso.",
+        "C": "No, porque el arresto de Conductor fue legal, por lo que la evidencia encontrada fue incautada legalmente.",
+        "D": "No, porque se daban las circunstancias para que Policía realizara un registro incidental al arresto válido de Conductor."
+      },
+      "expected_answer": "A",
+      "parsed_answer": "D",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"La defensa de Conductor alega que el arma de fuego fue incautada ilegalmente, pero según la jurisprudencia y las leyes de Puerto Rico, un registro incidental al arresto es válido si el arresto es legal. En este caso, Policía tenía causa probable para arrestar a Conductor por las infracciones de tránsito y por la posesión de cocaína que observó en el asiento delantero. El registro del vehículo, incluyendo el baúl, se realizó incidentalmente al arresto válido de Conductor. Según la jurisprudencia de la Corte Suprema de los Estados Unidos, aplicable en Puerto Rico, un registro incidental al arresto puede extenderse a áreas dentro del vehículo cuando el arrestado está cerca de él, como en este caso (Véase New York v. Belton, 453 U.S. 454 (1981)). Por lo tanto, el arma de fuego fue incautada legalmente durante un registro incidental al arresto válido.\",\n  \"descarte_opciones\": {\n    \"A\": \"Incorrecta porque el arresto de Conductor fue válido y el registro incidental al arresto es permitido bajo la ley puertorriqueña y la jurisprudencia estadounidense aplicable.\",\n    \"B\": \"Incorrecta porque el arresto de Conductor fue legal dado que Policía tenía causa probable para arrestarlo por las infracciones de tránsito y la posesión de cocaína.\",\n    \"C\": \"Incorrecta aunque afirma que el arresto fue legal, no aborda directamente la cuestión del registro incidental al arresto y su legalidad con respecto al arma de fuego encontrada en el baúl.\"\n  }\n}\n```",
+      "justificacion": "La defensa de Conductor alega que el arma de fuego fue incautada ilegalmente, pero según la jurisprudencia y las leyes de Puerto Rico, un registro incidental al arresto es válido si el arresto es legal. En este caso, Policía tenía causa probable para arrestar a Conductor por las infracciones de tránsito y por la posesión de cocaína que observó en el asiento delantero. El registro del vehículo, incluyendo el baúl, se realizó incidentalmente al arresto válido de Conductor. Según la jurisprudencia de la Corte Suprema de los Estados Unidos, aplicable en Puerto Rico, un registro incidental al arresto puede extenderse a áreas dentro del vehículo cuando el arrestado está cerca de él, como en este caso (Véase New York v. Belton, 453 U.S. 454 (1981)). Por lo tanto, el arma de fuego fue incautada legalmente durante un registro incidental al arresto válido.",
+      "descarte_opciones": {
+        "A": "Incorrecta porque el arresto de Conductor fue válido y el registro incidental al arresto es permitido bajo la ley puertorriqueña y la jurisprudencia estadounidense aplicable.",
+        "B": "Incorrecta porque el arresto de Conductor fue legal dado que Policía tenía causa probable para arrestarlo por las infracciones de tránsito y la posesión de cocaína.",
+        "C": "Incorrecta aunque afirma que el arresto fue legal, no aborda directamente la cuestión del registro incidental al arresto y su legalidad con respecto al arma de fuego encontrada en el baúl."
+      },
+      "parse_error": null,
+      "coins_used": 4.42,
+      "tokens_used": 923,
+      "timestamp": "2026-04-04T14:50:00.615564",
+      "error": null
+    },
+    "13": {
+      "question_id": 13,
+      "question_number": "13",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Alba Arrendadora arrendó una finca de su propiedad a Alberto Arrendatario por el término de siete (7) años. La finca estaba inscrita a nombre de Arrendadora en el Registro de la Propiedad (Registro). El contrato quedó plasmado en escritura pública. Nada se pactó con respecto a la inscripción del arrendamiento en el Registro. Arrendatario presentó en el Registro la mencionada escritura y pidió que se inscribiera el arrendamiento. Regina Registradora denegó la inscripción. Indique si Registradora actuó correctamente al denegar la inscripción y Por qué.",
+      "options": {
+        "A": "Sí, porque el arrendamiento es un derecho personal que no es inscribible en el Registro.",
+        "B": "Sí, porque las partes no pactaron que se inscribiera en el Registro.",
+        "C": "No, porque el arrendamiento tenía un término menor de diez (10) años.",
+        "D": "No, porque un contrato de arrendamiento de seis (6) años o más es inscribible."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "D",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"Según la Ley Hipotecaria de Puerto Rico, específicamente en su artículo 2, se establece que los contratos de arrendamiento por un término de seis años o más son inscribibles en el Registro de la Propiedad. Dado que el contrato de arrendamiento entre Alba Arrendadora y Alberto Arrendatario tiene un término de siete años, cumple con el requisito establecido por la ley para ser inscribible. Por lo tanto, Regina Registradora no actuó correctamente al denegar la inscripción.\",\n  \"descarte_opciones\": {\n    \"A\": \"El arrendamiento, aunque inicialmente considerado un derecho personal, puede ser inscrito en el Registro de la Propiedad si cumple con ciertos requisitos, como tener un término de seis años o más, según lo establece la Ley Hipotecaria.\",\n    \"B\": \"La falta de pacto expreso entre las partes sobre la inscripción no impide que el arrendamiento sea inscrito si cumple con los requisitos legales, como el término de seis años o más.\",\n    \"C\": \"Aunque esta opción indica que el arrendamiento tenía un término menor de diez años, no es la razón correcta para determinar su inscribibilidad. La Ley Hipotecaria establece el límite en seis años, no en diez.\"\n  }\n}\n```",
+      "justificacion": "Según la Ley Hipotecaria de Puerto Rico, específicamente en su artículo 2, se establece que los contratos de arrendamiento por un término de seis años o más son inscribibles en el Registro de la Propiedad. Dado que el contrato de arrendamiento entre Alba Arrendadora y Alberto Arrendatario tiene un término de siete años, cumple con el requisito establecido por la ley para ser inscribible. Por lo tanto, Regina Registradora no actuó correctamente al denegar la inscripción.",
+      "descarte_opciones": {
+        "A": "El arrendamiento, aunque inicialmente considerado un derecho personal, puede ser inscrito en el Registro de la Propiedad si cumple con ciertos requisitos, como tener un término de seis años o más, según lo establece la Ley Hipotecaria.",
+        "B": "La falta de pacto expreso entre las partes sobre la inscripción no impide que el arrendamiento sea inscrito si cumple con los requisitos legales, como el término de seis años o más.",
+        "C": "Aunque esta opción indica que el arrendamiento tenía un término menor de diez años, no es la razón correcta para determinar su inscribibilidad. La Ley Hipotecaria establece el límite en seis años, no en diez."
+      },
+      "parse_error": null,
+      "coins_used": 3.23,
+      "tokens_used": 695,
+      "timestamp": "2026-04-04T14:50:07.886653",
+      "error": null
+    },
+    "14": {
+      "question_id": 14,
+      "question_number": "14",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Noel Notario está autorizado a ejercer la notaría en Puerto Rico. También está comisionado como notario público en el estado de Florida. Pablo Poderdante acudió a Notario en el estado de Florida y suscribió un poder en el que Notario actuó como notario público de dicha jurisdicción. Meses después, Ana Apoderada acudió a la sede notarial de Notario en Puerto Rico. Apoderada preguntó a Notario los trámites que necesitaba hacer para realizar un traspaso de la titularidad de un vehículo de motor de Poderdante. Además, indicó a Notario que el vehículo se encontraba en Puerto Rico y que Poderdante la había autorizado para hacer esa gestión. A tales fines, mostró el poder que Notario autorizó en el estado de Florida. Notario indicó, entre otras cosas, que era necesario protocolizar ese poder. Apoderada preguntó si Notario podría realizar esa gestión a lo que él asintió. Indique si procedía que Notario protocolizara el poder y por qué.",
+      "options": {
+        "A": "Sí, porque era necesario protocolizar el poder para que surtiera efecto en Puerto Rico.",
+        "B": "Sí, porque el poder fue suscrito ante él mismo, quien estaba autorizado a ejercer la notaría en Florida y en Puerto Rico.",
+        "C": "No, porque, por no provenir de una jurisdicción extranjera, no hay que protocolizarlo.",
+        "D": "No, porque estaba impedido de protocolizarlo debido a que Notario lo autorizó en otra jurisdicción."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "D",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"Según el artículo 5 de la Ley Notarial de Puerto Rico (Ley Núm. 75 de 23 de junio de 1975, según enmendada), un notario no puede autorizar o protocolizar documentos en los que él mismo sea parte o tenga interés directo o indirecto. En este caso, Notario autorizó el poder en Florida y luego, en Puerto Rico, se le solicitó protocolizar el mismo poder que él había autorizado. Esto implica que Notario estaría interviniendo en un documento en el que tiene un interés directo, ya que él mismo lo autorizó en su capacidad como notario público de Florida. Por lo tanto, Notario estaba impedido de protocolizar el poder debido a este conflicto de interés.\",\n  \"descarte_opciones\": {\n    \"A\": \"La protocolización no es necesaria por el hecho de que el poder vaya a surtir efecto en Puerto Rico, sino que depende de si proviene de una jurisdicción extranjera o no.\",\n    \"B\": \"Aunque Notario estaba autorizado a ejercer la notaría en Florida y en Puerto Rico, el problema radica en que él mismo autorizó el poder en Florida y luego se le pidió que lo protocolizara en Puerto Rico, lo cual está prohibido por la Ley Notarial.\",\n    \"C\": \"La protocolización es necesaria para documentos públicos autorizados en el extranjero, pero en este caso, el poder fue autorizado en otro estado de EE.UU., no en el extranjero. Sin embargo, la razón correcta para no protocolizar no es esta, sino el impedimento del notario.\"\n  }\n}\n```",
+      "justificacion": "Según el artículo 5 de la Ley Notarial de Puerto Rico (Ley Núm. 75 de 23 de junio de 1975, según enmendada), un notario no puede autorizar o protocolizar documentos en los que él mismo sea parte o tenga interés directo o indirecto. En este caso, Notario autorizó el poder en Florida y luego, en Puerto Rico, se le solicitó protocolizar el mismo poder que él había autorizado. Esto implica que Notario estaría interviniendo en un documento en el que tiene un interés directo, ya que él mismo lo autorizó en su capacidad como notario público de Florida. Por lo tanto, Notario estaba impedido de protocolizar el poder debido a este conflicto de interés.",
+      "descarte_opciones": {
+        "A": "La protocolización no es necesaria por el hecho de que el poder vaya a surtir efecto en Puerto Rico, sino que depende de si proviene de una jurisdicción extranjera o no.",
+        "B": "Aunque Notario estaba autorizado a ejercer la notaría en Florida y en Puerto Rico, el problema radica en que él mismo autorizó el poder en Florida y luego se le pidió que lo protocolizara en Puerto Rico, lo cual está prohibido por la Ley Notarial.",
+        "C": "La protocolización es necesaria para documentos públicos autorizados en el extranjero, pero en este caso, el poder fue autorizado en otro estado de EE.UU., no en el extranjero. Sin embargo, la razón correcta para no protocolizar no es esta, sino el impedimento del notario."
+      },
+      "parse_error": null,
+      "coins_used": 4.17,
+      "tokens_used": 872,
+      "timestamp": "2026-04-04T14:50:15.577396",
+      "error": null
+    },
+    "15": {
+      "question_id": 15,
+      "question_number": "15",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Eli Esposo, de 17 años, contrajo matrimonio con Elena Esposa, de 20 años. Un año después del matrimonio, ambos solicitaron y obtuvieron del banco un préstamo con garantía hipotecaria para comprar una casa. Noel Notario, el notario del banco que autorizaría las escrituras de compraventa y constitución de hipoteca, notificó a Esposo que, por ser menor de edad, era necesario que sus padres comparecieran en la escritura para dar su consentimiento. Indique si se requería que los padres de Esposo consintieran a la compraventa de la casa y la constitución de la hipoteca y Por qué.",
+      "options": {
+        "A": "Sí, porque Esposo no había sido emancipado judicialmente por sus padres.",
+        "B": "Sí, porque, aun habiéndose emancipado por matrimonio y tener 18 años, Esposo no tenía capacidad para comprar e hipotecar la casa sin el consentimiento de sus padres.",
+        "C": "No, porque una persona emancipada por matrimonio no requiere el consentimiento de los padres.",
+        "D": "No, porque, al estar emancipado por matrimonio y tener 18 años, Esposo tenía capacidad para comprar e hipotecar la casa sin el consentimiento de sus padres."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "D",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"Según el Código Civil de Puerto Rico, específicamente en su Artículo 156, una persona menor de edad se emancipa por contraer matrimonio. Además, el Artículo 159 establece que el menor emancipado por matrimonio tiene capacidad para regir su persona y bienes como si fuera mayor de edad. Por lo tanto, al estar emancipado por matrimonio y tener 18 años, Esposo tenía capacidad para realizar actos jurídicos como comprar e hipotecar una casa sin necesidad del consentimiento de sus padres.\",\n  \"descarte_opciones\": {\n    \"A\": \"Esposo se emancipó por matrimonio, por lo que no requiere emancipación judicial.\",\n    \"B\": \"La emancipación por matrimonio otorga plena capacidad al menor para regir su persona y bienes.\",\n    \"C\": \"Aunque es cierto que una persona emancipada por matrimonio no requiere el consentimiento de los padres, la justificación más precisa se basa en que, al tener 18 años y estar emancipado, tiene capacidad plena para realizar actos jurídicos.\"\n  }\n}\n```",
+      "justificacion": "Según el Código Civil de Puerto Rico, específicamente en su Artículo 156, una persona menor de edad se emancipa por contraer matrimonio. Además, el Artículo 159 establece que el menor emancipado por matrimonio tiene capacidad para regir su persona y bienes como si fuera mayor de edad. Por lo tanto, al estar emancipado por matrimonio y tener 18 años, Esposo tenía capacidad para realizar actos jurídicos como comprar e hipotecar una casa sin necesidad del consentimiento de sus padres.",
+      "descarte_opciones": {
+        "A": "Esposo se emancipó por matrimonio, por lo que no requiere emancipación judicial.",
+        "B": "La emancipación por matrimonio otorga plena capacidad al menor para regir su persona y bienes.",
+        "C": "Aunque es cierto que una persona emancipada por matrimonio no requiere el consentimiento de los padres, la justificación más precisa se basa en que, al tener 18 años y estar emancipado, tiene capacidad plena para realizar actos jurídicos."
+      },
+      "parse_error": null,
+      "coins_used": 3.23,
+      "tokens_used": 699,
+      "timestamp": "2026-04-04T14:50:22.366447",
+      "error": null
+    },
+    "16": {
+      "question_id": 16,
+      "question_number": "16",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Delia Divorciada y Eliot Exesposo se divorciaron por consentimiento mutuo. Varios años después, Divorciada comenzó a vivir en público concubinato con Cano, quien sostenía económicamente a Divorciada. Vigente la relación, Cano quedó desempleado y Divorciada, al no tener suficientes recursos para subsistir, solicitó al tribunal que impusiera a Exesposo el pago de una pensión alimentaria. El tribunal denegó la petición de alimentos. Indique si el tribunal actuó correctamente y por qué.",
+      "options": {
+        "A": "No, porque existe un deber de alimentarse entre excónyuges.",
+        "B": "No, porque Divorciada se divorció por una causal no culposa.",
+        "C": "Sí, porque Divorciada vivía en público concubinato con Cano.",
+        "D": "Sí, porque el deber de alimentos es entre cónyuges."
+      },
+      "expected_answer": "C",
+      "parsed_answer": "C",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Según el artículo 142 del Código Civil de Puerto Rico, que regula las causas de cesación de la obligación de alimentos entre parientes, y por analogía se aplica a excónyuges, la obligación de prestar alimentos cesará cuando la fortuna del obligado a darlos se hubiere reducido hasta el punto de no poder satisfacerlos sin desatender sus propias necesidades y las de su familia. Además, la jurisprudencia puertorriqueña ha establecido que la obligación de alimentos entre excónyuges puede cesar o modificarse según las circunstancias. En este caso, Divorciada estaba viviendo en concubinato con Cano, quien inicialmente la sostenía económicamente. El hecho de que Cano quedara desempleado no revierte automáticamente la obligación de Exesposo, ya que Divorciada había optado por vivir en concubinato, lo que puede considerarse una circunstancia relevante. El tribunal actuó correctamente al denegar la petición de alimentos, ya que Divorciada estaba recibiendo apoyo de Cano, lo que sugiere que no estaba en una situación de necesidad absoluta que justificara la imposición de una pensión alimentaria a Exesposo.\",\n  \"descarte_opciones\": {\n    \"A\": \"La existencia de un deber de alimentarse entre excónyuges no es absoluta y puede cesar o modificarse según las circunstancias, como el concubinato de uno de ellos.\",\n    \"B\": \"La causal de divorcio no es directamente relevante para la decisión sobre la pensión alimentaria en este contexto, ya que la situación de concubinato y el apoyo económico recibido son factores más determinantes.\",\n    \"D\": \"Aunque el deber de alimentos es principalmente entre cónyuges o parientes, la ley y la jurisprudencia reconocen la posibilidad de una obligación de alimentos entre excónyuges bajo ciertas circunstancias, por lo que esta opción es demasiado absoluta.\"\n  }\n}\n```",
+      "justificacion": "Según el artículo 142 del Código Civil de Puerto Rico, que regula las causas de cesación de la obligación de alimentos entre parientes, y por analogía se aplica a excónyuges, la obligación de prestar alimentos cesará cuando la fortuna del obligado a darlos se hubiere reducido hasta el punto de no poder satisfacerlos sin desatender sus propias necesidades y las de su familia. Además, la jurisprudencia puertorriqueña ha establecido que la obligación de alimentos entre excónyuges puede cesar o modificarse según las circunstancias. En este caso, Divorciada estaba viviendo en concubinato con Cano, quien inicialmente la sostenía económicamente. El hecho de que Cano quedara desempleado no revierte automáticamente la obligación de Exesposo, ya que Divorciada había optado por vivir en concubinato, lo que puede considerarse una circunstancia relevante. El tribunal actuó correctamente al denegar la petición de alimentos, ya que Divorciada estaba recibiendo apoyo de Cano, lo que sugiere que no estaba en una situación de necesidad absoluta que justificara la imposición de una pensión alimentaria a Exesposo.",
+      "descarte_opciones": {
+        "A": "La existencia de un deber de alimentarse entre excónyuges no es absoluta y puede cesar o modificarse según las circunstancias, como el concubinato de uno de ellos.",
+        "B": "La causal de divorcio no es directamente relevante para la decisión sobre la pensión alimentaria en este contexto, ya que la situación de concubinato y el apoyo económico recibido son factores más determinantes.",
+        "D": "Aunque el deber de alimentos es principalmente entre cónyuges o parientes, la ley y la jurisprudencia reconocen la posibilidad de una obligación de alimentos entre excónyuges bajo ciertas circunstancias, por lo que esta opción es demasiado absoluta."
+      },
+      "parse_error": null,
+      "coins_used": 3.62,
+      "tokens_used": 811,
+      "timestamp": "2026-04-04T14:50:34.213096",
+      "error": null
+    },
+    "17": {
+      "question_id": 17,
+      "question_number": "17",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Daniel Dueño era propietario de una finca que formaba parte de una urbanización zonificada como residencial. La urbanización estaba gravada con una servidumbre en equidad que restringía el uso para fines exclusivamente residenciales. Esta restricción constaba inscrita en el Registro de la Propiedad (Registro). Posteriormente, la finca fue segregada en cinco solares que fueron vendidos. Empresario compró cuatro de estos cinco solares con el propósito de desarrollarlos para uso comercial. Empresario acudió a la oficina de Ángel Abogado y solicitó sus servicios para que gestionara la rezonificación de sus cuatro solares de residencial a comercial. Abogado le advirtió que, aunque lograra el cambio de zonificación, la restricción de uso impedía utilizar tos solares para propósitos comerciales. Indique si el asesoramiento de Abogado tiene méritos y por qué.",
+      "options": {
+        "A": "No, porque el cambio de zonificación de un predio sujeto a una servidumbre en equidad anula tas restricciones privadas de uso.",
+        "B": "No, porque, cuando se segregan porciones de la finca original gravada con una servidumbre en equidad, los solares segregados se inscriben en el Registro como fincas nuevas libres de gravámenes.",
+        "C": "Sí, porque, independientemente de que se logre el cambio de zonificación, la servidumbre en equidad limita a perpetuidad el uso del terreno gravado.",
+        "D": "Sí, porque el cambio de zonificación de un predio gravado con una servidumbre en equidad no anula las restricciones de uso."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "C",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"La servidumbre en equidad es una restricción de uso que se impone sobre una propiedad y se inscribe en el Registro de la Propiedad. Según la jurisprudencia puertorriqueña, estas servidumbres son vinculantes y limitan el uso de la propiedad a perpetuidad, independientemente de cambios en la zonificación. Por lo tanto, aunque Empresario logre rezonificar los solares de residencial a comercial, la servidumbre en equidad inscrita en el Registro sigue siendo efectiva y le impide utilizar los solares para fines comerciales. Esto hace que el asesoramiento de Abogado sea correcto.\",\n  \"descarte_opciones\": {\n    \"A\": \"La rezonificación de un predio no anula las restricciones privadas de uso impuestas por una servidumbre en equidad. La servidumbre sigue siendo efectiva a pesar del cambio de zonificación.\",\n    \"B\": \"La segregación de porciones de una finca gravada con una servidumbre en equidad no libera a los solares segregados de la servidumbre. La inscripción de los solares como fincas nuevas no elimina el gravamen.\",\n    \"D\": \"Aunque esta opción afirma que el cambio de zonificación no anula las restricciones de uso, la opción C es más precisa al explicar que la servidumbre en equidad limita a perpetuidad el uso del terreno gravado, lo que justifica directamente el asesoramiento de Abogado.\"\n  }\n}\n```",
+      "justificacion": "La servidumbre en equidad es una restricción de uso que se impone sobre una propiedad y se inscribe en el Registro de la Propiedad. Según la jurisprudencia puertorriqueña, estas servidumbres son vinculantes y limitan el uso de la propiedad a perpetuidad, independientemente de cambios en la zonificación. Por lo tanto, aunque Empresario logre rezonificar los solares de residencial a comercial, la servidumbre en equidad inscrita en el Registro sigue siendo efectiva y le impide utilizar los solares para fines comerciales. Esto hace que el asesoramiento de Abogado sea correcto.",
+      "descarte_opciones": {
+        "A": "La rezonificación de un predio no anula las restricciones privadas de uso impuestas por una servidumbre en equidad. La servidumbre sigue siendo efectiva a pesar del cambio de zonificación.",
+        "B": "La segregación de porciones de una finca gravada con una servidumbre en equidad no libera a los solares segregados de la servidumbre. La inscripción de los solares como fincas nuevas no elimina el gravamen.",
+        "D": "Aunque esta opción afirma que el cambio de zonificación no anula las restricciones de uso, la opción C es más precisa al explicar que la servidumbre en equidad limita a perpetuidad el uso del terreno gravado, lo que justifica directamente el asesoramiento de Abogado."
+      },
+      "parse_error": null,
+      "coins_used": 3.92,
+      "tokens_used": 856,
+      "timestamp": "2026-04-04T14:50:41.244631",
+      "error": null
+    },
+    "18": {
+      "question_id": 18,
+      "question_number": "18",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Camilo y Carlos eran dueños en común pro indiviso de una finca inscrita en el Registro de la Propiedad (Registro). Camilo tenía una participación de 60% y Carlos de 40%. Carlos vendió su participación a Tercero. Un año después, la participación de Tercero quedó inscrita en el Registro. Cinco días después de la inscripción, Camilo se enteró de la compraventa y, el mismo día, presentó una demanda de retracto contra Tercero. Indique si el retracto procede y por qué.",
+      "options": {
+        "A": "No, porque, al momento de ejercerse el derecho de retracto, la compraventa a favor de Tercero ya estaba inscrita en el Registro.",
+        "B": "No, porque, al haber transcurrido un año desde que se realizó la compraventa objeto del retracto, Camilo presentó tardíamente la demanda.",
+        "C": "Sí, porque, al tener una participación en la finca de más de 50%, Camilo tenía un derecho de adquisición preferente sobre Tercero.",
+        "D": "Sí, porque, al haber presentado la demanda dentro de los nueve días desde la inscripción de la compraventa, Camilo ejerció oportunamente su derecho de retracto."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "D",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"Según el artículo 364 de la Ley Hipotecaria de Puerto Rico, el derecho de retracto debe ejercerse dentro de los nueve días siguientes a la inscripción de la venta en el Registro de la Propiedad. En este caso, Camilo presentó la demanda de retracto dentro de ese plazo, específicamente cinco días después de la inscripción de la compraventa a favor de Tercero. Por lo tanto, el retracto procede porque Camilo ejerció su derecho dentro del término establecido por la ley.\",\n  \"descarte_opciones\": {\n    \"A\": \"La inscripción en el Registro no es un requisito para que nazca el derecho de retracto, sino que es el momento a partir del cual comienza a correr el término de nueve días para ejercitarlo.\",\n    \"B\": \"El término de un año se refiere al tiempo transcurrido entre la venta y la inscripción, no al plazo para ejercitar el retracto. El plazo relevante es el de nueve días contados a partir de la inscripción.\",\n    \"C\": \"La proporción de la participación en la finca no determina por sí sola el derecho de retracto. El derecho de retracto se fundamenta en la ley y se ejerce según los términos y condiciones establecidos en la misma, no directamente por la magnitud de la participación.\"\n  }\n}\n```",
+      "justificacion": "Según el artículo 364 de la Ley Hipotecaria de Puerto Rico, el derecho de retracto debe ejercerse dentro de los nueve días siguientes a la inscripción de la venta en el Registro de la Propiedad. En este caso, Camilo presentó la demanda de retracto dentro de ese plazo, específicamente cinco días después de la inscripción de la compraventa a favor de Tercero. Por lo tanto, el retracto procede porque Camilo ejerció su derecho dentro del término establecido por la ley.",
+      "descarte_opciones": {
+        "A": "La inscripción en el Registro no es un requisito para que nazca el derecho de retracto, sino que es el momento a partir del cual comienza a correr el término de nueve días para ejercitarlo.",
+        "B": "El término de un año se refiere al tiempo transcurrido entre la venta y la inscripción, no al plazo para ejercitar el retracto. El plazo relevante es el de nueve días contados a partir de la inscripción.",
+        "C": "La proporción de la participación en la finca no determina por sí sola el derecho de retracto. El derecho de retracto se fundamenta en la ley y se ejerce según los términos y condiciones establecidos en la misma, no directamente por la magnitud de la participación."
+      },
+      "parse_error": null,
+      "coins_used": 3.57,
+      "tokens_used": 746,
+      "timestamp": "2026-04-04T14:50:48.366117",
+      "error": null
+    },
+    "19": {
+      "question_id": 19,
+      "question_number": "19",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Tomás Testador, un emprendedor exitoso, era viudo y tenía tres hijos, Héctor, Hilda y Hugo. Testador otorgó testamento en el que declaró herederos de la legítima estricta a Héctor e Hilda y, además, dispuso del tercio de mejora a favor de Héctor y del tercio libre a favor de Hilda. Finalmente, dispuso cinco dólares a favor de Hugo. Al fallecer Testador, Hugo impugnó el testamento y alegó que era nulo. Indique si la alegación de Hugo tiene méritos y por qué.",
+      "options": {
+        "A": "Sí, porque se lesionó la legítima de Hugo ya que, Por ser descendiente de Testador, tenía derecho a la tercera parte de la legítima estricta.",
+        "B": "Sí, porque, al ser heredero forzoso, Hugo tenía derecho a la tercera parte de la herencia.",
+        "C": "No, porque la preterición de Hugo anula la institución de heredero, pero el testamento es válido.",
+        "D": "No, porque, al dejársele menos de lo que le correspondía, Hugo tenía derecho a solicitar el complemento de su legítima."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "D",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"Según el Código Civil de Puerto Rico, específicamente en sus artículos 756 y siguientes, la legítima estricta de los descendientes se divide en tantas porciones iguales como hijos o descendientes de hijos hubiere. En este caso, Hugo, al ser hijo de Testador, tiene derecho a una porción de la legítima estricta. La preterición de Hugo (dejarlo sin nada o con menos de lo que le correspondía) no anula el testamento, pero Hugo tiene derecho a reclamar el complemento de su legítima si lo que se le dejó (5 dólares) es menos de lo que le correspondía por legítima estricta. Por lo tanto, la alegación de nulidad del testamento no tiene méritos, pero Hugo podría solicitar el complemento de su legítima.\",\n  \"descarte_opciones\": {\n    \"A\": \"La legítima estricta se divide en tantas porciones iguales como hijos o descendientes de hijos hubiere. Hugo tiene derecho a una porción igual que Héctor e Hilda, no necesariamente a la tercera parte de la legítima estricta.\",\n    \"B\": \"Hugo, al ser heredero forzoso, tiene derecho a su legítima estricta, pero la afirmación de que tiene derecho a la tercera parte de la herencia es incorrecta. Su derecho es a una porción igual de la legítima estricta.\",\n    \"C\": \"La preterición de Hugo no anula la institución de heredero ni el testamento en sí mismo. Hugo tiene derecho a reclamar el complemento de su legítima si corresponde.\"\n  }\n}\n```",
+      "justificacion": "Según el Código Civil de Puerto Rico, específicamente en sus artículos 756 y siguientes, la legítima estricta de los descendientes se divide en tantas porciones iguales como hijos o descendientes de hijos hubiere. En este caso, Hugo, al ser hijo de Testador, tiene derecho a una porción de la legítima estricta. La preterición de Hugo (dejarlo sin nada o con menos de lo que le correspondía) no anula el testamento, pero Hugo tiene derecho a reclamar el complemento de su legítima si lo que se le dejó (5 dólares) es menos de lo que le correspondía por legítima estricta. Por lo tanto, la alegación de nulidad del testamento no tiene méritos, pero Hugo podría solicitar el complemento de su legítima.",
+      "descarte_opciones": {
+        "A": "La legítima estricta se divide en tantas porciones iguales como hijos o descendientes de hijos hubiere. Hugo tiene derecho a una porción igual que Héctor e Hilda, no necesariamente a la tercera parte de la legítima estricta.",
+        "B": "Hugo, al ser heredero forzoso, tiene derecho a su legítima estricta, pero la afirmación de que tiene derecho a la tercera parte de la herencia es incorrecta. Su derecho es a una porción igual de la legítima estricta.",
+        "C": "La preterición de Hugo no anula la institución de heredero ni el testamento en sí mismo. Hugo tiene derecho a reclamar el complemento de su legítima si corresponde."
+      },
+      "parse_error": null,
+      "coins_used": 3.67,
+      "tokens_used": 807,
+      "timestamp": "2026-04-04T14:50:55.682150",
+      "error": null
+    },
+    "20": {
+      "question_id": 20,
+      "question_number": "20",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Cecilio Causante falleció intestado. Su única descendiente, Hilda Hija, quien era mayor de edad, presentó ante el tribunal una petición de declaratoria de herederos. Pendiente este trámite, Hija administró provisionalmente varias propiedades de su padre. Al momento de fallecer, Causante tenía deudas relacionadas con sus propiedades, por lo que sus acreedores iniciaron gestiones de cobro contra Hija. Alegaron que esta respondía por las deudas de Causante pues había aceptado la herencia. Indique si la alegación de los acreedores de Causante procede y por qué.",
+      "options": {
+        "A": "Sí, porque la petición de declaratoria de herederos presentada por Hija constituye una aceptación tácita de la herencia.",
+        "B": "Sí, porque la administración de los bienes del caudal constituye un acto expreso de la voluntad de Hija de aceptar ¡a herencia.",
+        "C": "No, porque ¡a administración provisional realizada por Hija no constituye una aceptación tácita ni expresa de la herencia.",
+        "D": "No, porque, para la aceptación tácita, se requería que hubiera culminado el trámite de la declaratoria de herederos presentada por Hija."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "C",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Según el Código Civil de Puerto Rico, aplicable en este contexto, la mera administración provisional de los bienes de una herencia no implica la aceptación de la misma. La aceptación tácita o expresa de una herencia requiere actos que claramente indiquen la intención de aceptar la herencia de manera definitiva. En este caso, Hilda Hija administró provisionalmente las propiedades de su padre mientras estaba pendiente el trámite de declaratoria de herederos, lo cual no constituye una aceptación tácita o expresa de la herencia según el artículo 999 del Código Civil de Puerto Rico, que establece que los actos de mera conservación, administración provisional o tendentes a la liquidación de los bienes de la herencia no implican la aceptación de la herencia. Por lo tanto, la alegación de los acreedores no procede.\",\n  \"descarte_opciones\": {\n    \"A\": \"La presentación de una petición de declaratoria de herederos no implica necesariamente la aceptación de la herencia, ya que es un trámite legal para determinar los herederos.\",\n    \"B\": \"La administración de los bienes del caudal por parte de Hija fue provisional y no constituye un acto expreso de aceptación de la herencia según el Código Civil de Puerto Rico.\",\n    \"D\": \"La culminación del trámite de declaratoria de herederos no es un requisito para que se considere la aceptación tácita de la herencia; lo que importa son los actos realizados por el heredero.\"\n  }\n}\n```",
+      "justificacion": "Según el Código Civil de Puerto Rico, aplicable en este contexto, la mera administración provisional de los bienes de una herencia no implica la aceptación de la misma. La aceptación tácita o expresa de una herencia requiere actos que claramente indiquen la intención de aceptar la herencia de manera definitiva. En este caso, Hilda Hija administró provisionalmente las propiedades de su padre mientras estaba pendiente el trámite de declaratoria de herederos, lo cual no constituye una aceptación tácita o expresa de la herencia según el artículo 999 del Código Civil de Puerto Rico, que establece que los actos de mera conservación, administración provisional o tendentes a la liquidación de los bienes de la herencia no implican la aceptación de la herencia. Por lo tanto, la alegación de los acreedores no procede.",
+      "descarte_opciones": {
+        "A": "La presentación de una petición de declaratoria de herederos no implica necesariamente la aceptación de la herencia, ya que es un trámite legal para determinar los herederos.",
+        "B": "La administración de los bienes del caudal por parte de Hija fue provisional y no constituye un acto expreso de aceptación de la herencia según el Código Civil de Puerto Rico.",
+        "D": "La culminación del trámite de declaratoria de herederos no es un requisito para que se considere la aceptación tácita de la herencia; lo que importa son los actos realizados por el heredero."
+      },
+      "parse_error": null,
+      "coins_used": 3.69,
+      "tokens_used": 764,
+      "timestamp": "2026-04-04T14:51:03.157755",
+      "error": null
+    },
+    "21": {
+      "question_id": 21,
+      "question_number": "21",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "La Agencia de Servicio (Agencia) era una agencia a la que le aplicaba la Ley de Procedimiento Administrativo Uniforme (LPAU). Al amparo de sus facultades concedidas por ley, Agencia aprobó unas reglas nuevas para sus empleados sobre el uso de la licencia de vacaciones que cambiaban sustancialmente las reglas anteriores. Las reglas nuevas eran de vigencia inmediata. Agencia no notificó su intención de aprobarlas, ni ofreció la posibilidad de participar para presentar comentarios por escrito. Tan pronto Agencia notificó al personal las reglas nuevas, la Unión de Empleados de Agencia (Unión) presentó una acción ante el tribunal. Alegó que procedía declarar la nulidad de las reglas nuevas por haber sido adoptadas por Agencia sin cumplir con las disposiciones sobre el procedimiento ordinario de reglamentación de la LPAU. Indique si la alegación de Unión tiene méritos y por qué.",
+      "options": {
+        "A": "No, porque las reglas nuevas constituían una reglamentación relacionada con la administración interna, cuya aprobación estaba exenta de cumplir con el procedimiento ordinario de reglamentación dispuesto en la LPAU.",
+        "B": "No, porque, al tratarse de una enmienda a reglas existentes, no se requería que Agencia cumpliera con el procedimiento ordinario de reglamentación dispuesto en la LPAU.",
+        "C": "Sí, porque las reglas nuevas incidían sustancialmente sobre los derechos adquiridos de los empleados, por lo que debieron aprobarse según el procedimiento ordinario de reglamentación dispuesto en la LPAU.",
+        "D": "Sí, porque, independientemente de los efectos que tuvieran, se requería que las reglas, por ser nuevas, fueran aprobadas según el procedimiento ordinario de reglamentación dispuesto en la LPAU."
+      },
+      "expected_answer": "A",
+      "parsed_answer": "A",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"A\",\n  \"justificacion\": \"Según la Ley de Procedimiento Administrativo Uniforme (LPAU) de Puerto Rico, específicamente en su artículo 3.12, se establecen las excepciones al procedimiento ordinario de reglamentación. Entre estas excepciones se encuentran las reglamentaciones relacionadas con la administración interna de las agencias, a menos que tengan un efecto directo en el público en general o en una categoría particular de personas. Las reglas nuevas sobre el uso de la licencia de vacaciones para los empleados de la Agencia se refieren a la administración interna y, por lo tanto, están exentas del procedimiento ordinario de reglamentación. Por ende, la alegación de la Unión no tiene méritos.\",\n  \"descarte_opciones\": {\n    \"B\": \"La LPAU no exime de cumplir con el procedimiento ordinario de reglamentación simplemente porque se trate de una enmienda a reglas existentes si estas enmiendas afectan sustancialmente los derechos de los empleados o tienen un impacto significativo.\",\n    \"C\": \"Aunque las reglas nuevas incidían sustancialmente sobre los derechos de los empleados, la LPAU exime de cumplir con el procedimiento ordinario de reglamentación a aquellas relacionadas con la administración interna.\",\n    \"D\": \"La aprobación de reglas nuevas no necesariamente requiere el procedimiento ordinario de reglamentación si estas se refieren a la administración interna de la agencia, según las excepciones establecidas en la LPAU.\"\n  }\n}\n```",
+      "justificacion": "Según la Ley de Procedimiento Administrativo Uniforme (LPAU) de Puerto Rico, específicamente en su artículo 3.12, se establecen las excepciones al procedimiento ordinario de reglamentación. Entre estas excepciones se encuentran las reglamentaciones relacionadas con la administración interna de las agencias, a menos que tengan un efecto directo en el público en general o en una categoría particular de personas. Las reglas nuevas sobre el uso de la licencia de vacaciones para los empleados de la Agencia se refieren a la administración interna y, por lo tanto, están exentas del procedimiento ordinario de reglamentación. Por ende, la alegación de la Unión no tiene méritos.",
+      "descarte_opciones": {
+        "B": "La LPAU no exime de cumplir con el procedimiento ordinario de reglamentación simplemente porque se trate de una enmienda a reglas existentes si estas enmiendas afectan sustancialmente los derechos de los empleados o tienen un impacto significativo.",
+        "C": "Aunque las reglas nuevas incidían sustancialmente sobre los derechos de los empleados, la LPAU exime de cumplir con el procedimiento ordinario de reglamentación a aquellas relacionadas con la administración interna.",
+        "D": "La aprobación de reglas nuevas no necesariamente requiere el procedimiento ordinario de reglamentación si estas se refieren a la administración interna de la agencia, según las excepciones establecidas en la LPAU."
+      },
+      "parse_error": null,
+      "coins_used": 4.16,
+      "tokens_used": 854,
+      "timestamp": "2026-04-04T14:51:10.212646",
+      "error": null
+    },
+    "22": {
+      "question_id": 22,
+      "question_number": "22",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "La Agencia de Servicios al Consumidor (Agencia) era una agencia a la que le aplicaba la Ley de Procedimiento Administrativo Uniforme (LPAU). De conformidad con sus facultades, Agencia atendió una querella contra Quique Querellado en la que se alegaba que este alquilaba un edificio de su propiedad como hospedaje, sin cumplir con las disposiciones del Reglamento de Hospedajes aprobado por dicha agencia. Este reglamento establecía una multa por este tipo de incumplimiento. Como consecuencia, Agencia notificó a Querellado su intención de imponerle la multa y lo citó a una vista formal ante el juez administrativo de Agencia. En la conferencia con antelación a la vista, la Asociación de Propietarios de Hospedajes, Inc. (Asociación), de la que Querellado no era parte, presentó una solicitud por escrito para intervenir en el proceso adjudicativo. Alegó que Agencia imponía multas injustificadas a los propietarios y anejó cuantiosa evidencia a esos efectos. El juez administrativo denegó verbalmente la solicitud de intervención de Asociación. Indique si Agencia actuó correctamente con respecto a la solicitud de intervención y por qué.",
+      "options": {
+        "A": "No, porque Asociación presentó oportunamente una solicitud de intervención meritoria.",
+        "B": "No, porque la decisión de Agencia tenía que notificarse por escrito y advertir los términos y condiciones para acudir en revisión judicial.",
+        "C": "Sí, porque Agencia tenía discreción para conceder o denegar la intervención por su potencial de dilatar excesivamente los procesos.",
+        "D": "Sí, porque Querellado no era parte de la Asociación, por lo que esta no representaba a alguien que se vería afectado en el procedimiento."
+      },
+      "expected_answer": "B",
+      "parsed_answer": "B",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"B\",\n  \"justificacion\": \"Según la Ley de Procedimiento Administrativo Uniforme (LPAU) de Puerto Rico, específicamente en su artículo 3.14, toda resolución final o interlocutoria que deniegue o conceda una petición de intervención debe notificarse por escrito a la parte solicitante. Además, debe advertir sobre los términos y condiciones para acudir en revisión judicial si corresponde. La decisión verbal del juez administrativo denegando la intervención de Asociación incumple con estos requisitos, por lo que Agencia no actuó correctamente.\",\n  \"descarte_opciones\": {\n    \"A\": \"La LPAU establece requisitos y condiciones específicas para la intervención, y aunque Asociación presentó una solicitud por escrito, la decisión del juez administrativo fue verbal, lo cual ya es incorrecto según la ley.\",\n    \"C\": \"La discreción para conceder o denegar la intervención no exime a Agencia de cumplir con los requisitos de notificación establecidos en la LPAU.\",\n    \"D\": \"La representatividad o membresía de Querellado en Asociación no es el factor determinante en este caso; lo crucial es el cumplimiento de los requisitos de notificación establecidos por la LPAU para resoluciones que deniegan o conceden intervenciones.\"\n  }\n}\n```",
+      "justificacion": "Según la Ley de Procedimiento Administrativo Uniforme (LPAU) de Puerto Rico, específicamente en su artículo 3.14, toda resolución final o interlocutoria que deniegue o conceda una petición de intervención debe notificarse por escrito a la parte solicitante. Además, debe advertir sobre los términos y condiciones para acudir en revisión judicial si corresponde. La decisión verbal del juez administrativo denegando la intervención de Asociación incumple con estos requisitos, por lo que Agencia no actuó correctamente.",
+      "descarte_opciones": {
+        "A": "La LPAU establece requisitos y condiciones específicas para la intervención, y aunque Asociación presentó una solicitud por escrito, la decisión del juez administrativo fue verbal, lo cual ya es incorrecto según la ley.",
+        "C": "La discreción para conceder o denegar la intervención no exime a Agencia de cumplir con los requisitos de notificación establecidos en la LPAU.",
+        "D": "La representatividad o membresía de Querellado en Asociación no es el factor determinante en este caso; lo crucial es el cumplimiento de los requisitos de notificación establecidos por la LPAU para resoluciones que deniegan o conceden intervenciones."
+      },
+      "parse_error": null,
+      "coins_used": 3.91,
+      "tokens_used": 824,
+      "timestamp": "2026-04-04T14:51:17.085813",
+      "error": null
+    },
+    "23": {
+      "question_id": 23,
+      "question_number": "23",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Para impugnar la credibilidad de un testigo, se pretende presentar evidencia de que este era ateo, mediante el testimonio de opinión de una persona que conoce bien a ese testigo. Indique si tal evidencia es admisible y por qué.",
+      "options": {
+        "A": "No, porque, para ese propósito, solo se permite la evidencia de reputación sobre creencias religiosas.",
+        "B": "No, porque la evidencia sobre creencias religiosas, o su carencia, es inadmisible para impugnar credibilidad.",
+        "C": "Sí, porque evidencia de un rasgo de carácter que afecte la veracidad del testigo es admisible.",
+        "D": "Sí, porque es admisible presentar la opinión de una persona para probar el carácter de un testigo."
+      },
+      "expected_answer": "B",
+      "parsed_answer": "B",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"B\",\n  \"justificacion\": \"Según la Regla 610 de la Ley de Evidencia de Puerto Rico, evidencia sobre las creencias religiosas de una persona o la falta de ellas no es admisible para impugnar o sostener su credibilidad. Esta regla establece claramente que las creencias religiosas no deben ser consideradas para evaluar la veracidad de un testigo.\",\n  \"descarte_opciones\": {\n    \"A\": \"Aunque menciona la evidencia de reputación, la regla aplicable (Regla 610) directamente prohíbe el uso de creencias religiosas para impugnar credibilidad, sin hacer distinción entre reputación y opinión.\",\n    \"C\": \"La evidencia sobre un rasgo de carácter que afecte la veracidad generalmente es admisible, pero la Regla 610 específicamente excluye las creencias religiosas de esta consideración.\",\n    \"D\": \"Aunque la opinión de una persona puede ser admisible en ciertos contextos para probar el carácter de un testigo, la Regla 610 específicamente prohíbe el uso de creencias religiosas para este propósito.\"\n  }\n}\n```",
+      "justificacion": "Según la Regla 610 de la Ley de Evidencia de Puerto Rico, evidencia sobre las creencias religiosas de una persona o la falta de ellas no es admisible para impugnar o sostener su credibilidad. Esta regla establece claramente que las creencias religiosas no deben ser consideradas para evaluar la veracidad de un testigo.",
+      "descarte_opciones": {
+        "A": "Aunque menciona la evidencia de reputación, la regla aplicable (Regla 610) directamente prohíbe el uso de creencias religiosas para impugnar credibilidad, sin hacer distinción entre reputación y opinión.",
+        "C": "La evidencia sobre un rasgo de carácter que afecte la veracidad generalmente es admisible, pero la Regla 610 específicamente excluye las creencias religiosas de esta consideración.",
+        "D": "Aunque la opinión de una persona puede ser admisible en ciertos contextos para probar el carácter de un testigo, la Regla 610 específicamente prohíbe el uso de creencias religiosas para este propósito."
+      },
+      "parse_error": null,
+      "coins_used": 2.68,
+      "tokens_used": 584,
+      "timestamp": "2026-04-04T14:51:23.562626",
+      "error": null
+    },
+    "24": {
+      "question_id": 24,
+      "question_number": "24",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Ernesto Entrevistado es un perito electricista empleado de la firma constructora Edificios, Inc. Tras el fuego en uno de los edificios construidos por Edificios, Inc., Entrevistado fue enviado por la empresa a investigar las causas del incidente. Ernesto rindió su informe a Edificios, Inc. y, varios meses después, abandonó la empresa. Los dueños del edificio siniestrado demandaron a Edificios, Inc. Durante el juicio, los abogados de la parte demandante anunciaron el testimonio de Pablo Periodista. Este declararía en torno a una entrevista realizada a Ernesto dos semanas después de abandonar la firma, en la cual Ernesto declaró que el fuego se debió a \"serios defectos del sistema eléctrico\". Edificios, Inc. había instalado dicho sistema como parte de la construcción del edificio siniestrado. El abogado de Edificios, Inc. objetó dicho testimonio por considerar que era prueba de referencia. No obstante, el tribunal admitió el testimonio de Periodista como una admisión de parte. Indique si el tribunal actuó correctamente al admitir el testimonio de Periodista y por qué.",
+      "options": {
+        "A": "No, porque, aunque el testimonio se refiere a materia dentro del ámbito del empleo de Entrevistado, este no era parte del pleito.",
+        "B": "No, porque, aunque el testimonio se refiere a materia dentro del ámbito del empleo de Entrevistado, la declaración se produjo luego de concluida Ta relación de empleo.",
+        "C": "Sí, porque el testimonio de Periodista constituye una admisión contra Edificios, Inc., quien era parte del pleito.",
+        "D": "Sí, porque el testimonio de Periodista se refiere a un asunto que Entrevistado investigó cuando aún era empleado de Edificios, Inc."
+      },
+      "expected_answer": "B",
+      "parsed_answer": "B",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"B\",\n  \"justificacion\": \"El tribunal no actuó correctamente al admitir el testimonio de Periodista como una admisión de parte. Según la Regla 804(b)(3) de las Reglas de Evidencia de Puerto Rico, una declaración de un agente o empleado sobre un asunto dentro del ámbito de su empleo, hecha durante la relación de empleo, puede ser admitida como excepción a la regla contra la prueba de referencia. En este caso, aunque el testimonio de Ernesto se refiere a materia dentro del ámbito de su empleo en Edificios, Inc., la declaración se produjo después de que él abandonara la empresa. Por lo tanto, no cumple con el requisito de haber sido hecha 'durante la relación de empleo'. La jurisprudencia puertorriqueña y las reglas de evidencia establecen que las declaraciones hechas fuera del curso del empleo no califican como admisiones de parte de la empresa.\",\n  \"descarte_opciones\": {\n    \"A\": \"La opción A es incorrecta porque no aborda directamente la cuestión crucial de cuándo se hizo la declaración en relación con el empleo de Entrevistado.\",\n    \"C\": \"La opción C es incorrecta porque el testimonio de Periodista sobre las declaraciones de Ernesto no constituye directamente una admisión de Edificios, Inc., ya que fue hecho por un ex empleado fuera del curso de su empleo.\",\n    \"D\": \"La opción D es incorrecta porque, aunque el asunto sobre el que declaró Ernesto estaba relacionado con su investigación durante su empleo, la declaración en sí se hizo después de que él dejara la empresa, lo que la hace inadmisible como admisión de parte según las reglas de evidencia.\"\n  }\n}\n```",
+      "justificacion": "El tribunal no actuó correctamente al admitir el testimonio de Periodista como una admisión de parte. Según la Regla 804(b)(3) de las Reglas de Evidencia de Puerto Rico, una declaración de un agente o empleado sobre un asunto dentro del ámbito de su empleo, hecha durante la relación de empleo, puede ser admitida como excepción a la regla contra la prueba de referencia. En este caso, aunque el testimonio de Ernesto se refiere a materia dentro del ámbito de su empleo en Edificios, Inc., la declaración se produjo después de que él abandonara la empresa. Por lo tanto, no cumple con el requisito de haber sido hecha 'durante la relación de empleo'. La jurisprudencia puertorriqueña y las reglas de evidencia establecen que las declaraciones hechas fuera del curso del empleo no califican como admisiones de parte de la empresa.",
+      "descarte_opciones": {
+        "A": "La opción A es incorrecta porque no aborda directamente la cuestión crucial de cuándo se hizo la declaración en relación con el empleo de Entrevistado.",
+        "C": "La opción C es incorrecta porque el testimonio de Periodista sobre las declaraciones de Ernesto no constituye directamente una admisión de Edificios, Inc., ya que fue hecho por un ex empleado fuera del curso de su empleo.",
+        "D": "La opción D es incorrecta porque, aunque el asunto sobre el que declaró Ernesto estaba relacionado con su investigación durante su empleo, la declaración en sí se hizo después de que él dejara la empresa, lo que la hace inadmisible como admisión de parte según las reglas de evidencia."
+      },
+      "parse_error": null,
+      "coins_used": 4.52,
+      "tokens_used": 928,
+      "timestamp": "2026-04-04T14:51:31.004516",
+      "error": null
+    },
+    "25": {
+      "question_id": 25,
+      "question_number": "25",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Como consecuencia de un accidente automovilístico causado por Diego Demandado, Daniel Demandante presentó una demanda en la que reclamó indemnización de $10,000 por los daños sufridos. Demandado no contestó la demanda por lo que, a solicitud de Demandante, el tribunal anotó la rebeldía. A la vista en rebeldía compareció solamente Demandante, quien presentó prueba testifical y documental que establecía los daños en $10,500. El tribunal dictó sentencia a favor de Demandante concediéndole una indemnización de $10,500. lndique si procedía conceder la cantidad de $10,500 y Por qué.",
+      "options": {
+        "A": "Sí, porque el tribunal puede conceder el remedio a que tenga derecho una parte, aun cuando no se haya solicitado en la demanda.",
+        "B": "Sí, porque la prueba presentada enmendó las alegaciones.",
+        "C": "No, porque, como el sistema es uno rogado, el tribunal está impedido de conceder un remedio mayor al que se solicita en la demanda.",
+        "D": "No, porque se trata de una sentencia dictada en rebeldía."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "C",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Según la Regla 35 de las Reglas de Procedimiento Civil de Puerto Rico, el tribunal no puede conceder un remedio mayor al solicitado en la demanda. La sentencia dictada en rebeldía no puede exceder el monto reclamado en la demanda ($10,000). La decisión del tribunal de conceder $10,500 contraviene este principio, ya que se está otorgando un remedio mayor al solicitado.\",\n  \"descarte_opciones\": {\n    \"A\": \"Aunque es cierto que el tribunal puede conceder el remedio a que tenga derecho una parte según la Regla 44.2 de las Reglas de Procedimiento Civil, esto no implica que pueda exceder el monto reclamado en la demanda.\",\n    \"B\": \"La prueba presentada no puede enmendar las alegaciones de la demanda de manera que se aumente el monto reclamado, ya que esto requeriría una enmienda a la demanda, lo cual no ocurrió.\",\n    \"D\": \"El hecho de que se trate de una sentencia dictada en rebeldía no es la razón por la cual no procedía conceder la cantidad de $10,500. La razón es que el monto concedido excede el reclamado en la demanda.\"\n  }\n}\n```",
+      "justificacion": "Según la Regla 35 de las Reglas de Procedimiento Civil de Puerto Rico, el tribunal no puede conceder un remedio mayor al solicitado en la demanda. La sentencia dictada en rebeldía no puede exceder el monto reclamado en la demanda ($10,000). La decisión del tribunal de conceder $10,500 contraviene este principio, ya que se está otorgando un remedio mayor al solicitado.",
+      "descarte_opciones": {
+        "A": "Aunque es cierto que el tribunal puede conceder el remedio a que tenga derecho una parte según la Regla 44.2 de las Reglas de Procedimiento Civil, esto no implica que pueda exceder el monto reclamado en la demanda.",
+        "B": "La prueba presentada no puede enmendar las alegaciones de la demanda de manera que se aumente el monto reclamado, ya que esto requeriría una enmienda a la demanda, lo cual no ocurrió.",
+        "D": "El hecho de que se trate de una sentencia dictada en rebeldía no es la razón por la cual no procedía conceder la cantidad de $10,500. La razón es que el monto concedido excede el reclamado en la demanda."
+      },
+      "parse_error": null,
+      "coins_used": 3.25,
+      "tokens_used": 725,
+      "timestamp": "2026-04-04T14:51:37.892422",
+      "error": null
+    },
+    "26": {
+      "question_id": 26,
+      "question_number": "26",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Dino Demandante presentó una demanda de daños y perjuicios contra Daniel Demandado. Durante el descubrimiento de prueba, Demandado envió, mediante correo certificado, una carta a Demandante. En la carta, Demandado ofreció que se dictara sentencia en su contra por la suma de $60,000 en concepto de daños para finalizar la reclamación. Además, ofreció el pago de $3,000 en concepto de costas devengadas hasta ese momento y $3,000 en honorarios de abogado. Demandante no contestó la ca rfa. Varios meses después, se llevó a cabo el juicio y el tribunal emitió sentencia en contra de Demandado en la que concedió a Demandante la suma de $60,000 en daños, $3,000 en costas y $3,000 en honorarios de abogado. Inmediatamente, Demandado solicitó que el tribunal le impusiera a Demandante el pago de todas las costas y todos los honorarios de abogado incurridos en el pleito. A tales efectos, presentó evidencia de la oferta que le hizo a Demandante. Indique si la solicitud de Demandado procede y por qué.",
+      "options": {
+        "A": "No, porque, al ser Demandado la parte perdidosa, no procedía la concesión de costas ni honorarios a su favor.",
+        "B": "No, porque la obligación de pagar de Demandante se limitaba a las costas y tos honorarios de abogado incurridos después de la oferta de sentencia.",
+        "C": "Sí, porque Demandado presentó, conforme a derecho, una oferta de sentencia que lo liberaba del pago de costas y honorarios de abogado incurridos.",
+        "D": "Sí, porque, como Demandante no contestó la carta, Demandado tenía derecho al pago de todas las costas y los honorarios de abogado incurridos."
+      },
+      "expected_answer": "B",
+      "parsed_answer": "C",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Según la Regla 44.1 de las Reglas de Procedimiento Civil de Puerto Rico, si una parte que ha rechazado una oferta de sentencia no obtiene un resultado más favorable que la oferta, el tribunal puede imponer al oferente las costas y honorarios de abogado razonables incurridos por el oferente desde la fecha de la oferta. En este caso, Demandado presentó una oferta de sentencia que fue rechazada por Demandante, y el resultado del juicio no fue más favorable para Demandante que la oferta. Por lo tanto, la solicitud de Demandado para que se le imponga a Demandante el pago de las costas y honorarios de abogado incurridos después de la oferta procede.\",\n  \"descarte_opciones\": {\n    \"A\": \"La parte perdidosa normalmente paga costas y honorarios, pero la Regla 44.1 establece una excepción cuando se hace una oferta de sentencia y el resultado no es más favorable para la parte que rechazó la oferta.\",\n    \"B\": \"La Regla 44.1 no limita la obligación al pago de costas y honorarios incurridos después de la oferta de sentencia de esta manera; en su lugar, faculta al tribunal para imponer al rechazante las costas y honorarios incurridos por el oferente desde la fecha de la oferta si el resultado no es más favorable.\",\n    \"D\": \"La falta de respuesta a la oferta de sentencia no automáticamente concede el derecho al pago de todas las costas y honorarios; es el resultado del juicio en comparación con la oferta lo que determina la procedencia de la solicitud según la Regla 44.1.\"\n  }\n}\n```",
+      "justificacion": "Según la Regla 44.1 de las Reglas de Procedimiento Civil de Puerto Rico, si una parte que ha rechazado una oferta de sentencia no obtiene un resultado más favorable que la oferta, el tribunal puede imponer al oferente las costas y honorarios de abogado razonables incurridos por el oferente desde la fecha de la oferta. En este caso, Demandado presentó una oferta de sentencia que fue rechazada por Demandante, y el resultado del juicio no fue más favorable para Demandante que la oferta. Por lo tanto, la solicitud de Demandado para que se le imponga a Demandante el pago de las costas y honorarios de abogado incurridos después de la oferta procede.",
+      "descarte_opciones": {
+        "A": "La parte perdidosa normalmente paga costas y honorarios, pero la Regla 44.1 establece una excepción cuando se hace una oferta de sentencia y el resultado no es más favorable para la parte que rechazó la oferta.",
+        "B": "La Regla 44.1 no limita la obligación al pago de costas y honorarios incurridos después de la oferta de sentencia de esta manera; en su lugar, faculta al tribunal para imponer al rechazante las costas y honorarios incurridos por el oferente desde la fecha de la oferta si el resultado no es más favorable.",
+        "D": "La falta de respuesta a la oferta de sentencia no automáticamente concede el derecho al pago de todas las costas y honorarios; es el resultado del juicio en comparación con la oferta lo que determina la procedencia de la solicitud según la Regla 44.1."
+      },
+      "parse_error": null,
+      "coins_used": 4.5,
+      "tokens_used": 938,
+      "timestamp": "2026-04-04T14:51:45.328257",
+      "error": null
+    },
+    "27": {
+      "question_id": 27,
+      "question_number": "27",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "El negocio de Carlos Comerciante fue escalado varias veces durante las noches. Para proteger su negocio, Comerciante pidió a su hermano que le prestara su perro Guardián. Comerciante colocó un letrero en la verja del solar que avisaba sobre la presencia del perro y se aseguró de que el perro no pudiera escapar. Durante una madrugada, Víctor Vecino, quien sabía de la presencia del perro, abrió el portón y entró al solar de Comerciante para recoger unas toronjas de su árbol que cayeron en el patio del negocio. Guardián Lo atacó. Vecino demandó a Comerciante por los daños sufridos. Indique si la demanda contra Comerciante procede y por qué.",
+      "options": {
+        "A": "Sí, porque Guardián estaba en la propiedad de Comerciante al momento del incidente.",
+        "B": "Sí, porque Comerciante se servía de Guardián.",
+        "C": "No, porque Vecino tuvo la culpa de ser atacado.",
+        "D": "No, porque el propietario de Guardián no era Comerciante sino su hermano."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "C",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Según el artículo 1808 del Código Civil de Puerto Rico, el dueño de un animal es responsable de los daños causados por éste, salvo que el daño se hubiera podido evitar con el cuidado debido del dueño o la víctima hubiera contribuido a sufrir el daño. En este caso, Vecino sabía de la presencia del perro Guardián y aun así decidió entrar al solar, lo que indica una conducta negligente de su parte. La jurisprudencia puertorriqueña ha establecido que la responsabilidad del dueño del animal puede ser atenuada o eliminada si se prueba que la víctima tuvo culpa en el evento dañoso (Sentencia del Tribunal Supremo de Puerto Rico, 14 de abril de 1944, JTS 44-371). Por lo tanto, la demanda contra Comerciante no procede porque Vecino tuvo la culpa de ser atacado al entrar conscientemente en un lugar donde sabía que había un perro guardián.\",\n  \"descarte_opciones\": {\n    \"A\": \"La mera presencia del perro en la propiedad de Comerciante no establece automáticamente la responsabilidad de Comerciante, ya que hay que considerar otros factores como la culpa de la víctima.\",\n    \"B\": \"Aunque Comerciante se servía de Guardián para proteger su negocio, esto no lo hace automáticamente responsable si la víctima tuvo culpa en el evento.\",\n    \"D\": \"La responsabilidad por los daños causados por un animal recae en la persona que lo tiene bajo su custodia o se sirve de él, no necesariamente en el propietario. Comerciante, al tener al perro en su propiedad y utilizarlo para proteger su negocio, podría ser considerado responsable si no se demostrara la culpa de Vecino.\"\n  }\n}\n```",
+      "justificacion": "Según el artículo 1808 del Código Civil de Puerto Rico, el dueño de un animal es responsable de los daños causados por éste, salvo que el daño se hubiera podido evitar con el cuidado debido del dueño o la víctima hubiera contribuido a sufrir el daño. En este caso, Vecino sabía de la presencia del perro Guardián y aun así decidió entrar al solar, lo que indica una conducta negligente de su parte. La jurisprudencia puertorriqueña ha establecido que la responsabilidad del dueño del animal puede ser atenuada o eliminada si se prueba que la víctima tuvo culpa en el evento dañoso (Sentencia del Tribunal Supremo de Puerto Rico, 14 de abril de 1944, JTS 44-371). Por lo tanto, la demanda contra Comerciante no procede porque Vecino tuvo la culpa de ser atacado al entrar conscientemente en un lugar donde sabía que había un perro guardián.",
+      "descarte_opciones": {
+        "A": "La mera presencia del perro en la propiedad de Comerciante no establece automáticamente la responsabilidad de Comerciante, ya que hay que considerar otros factores como la culpa de la víctima.",
+        "B": "Aunque Comerciante se servía de Guardián para proteger su negocio, esto no lo hace automáticamente responsable si la víctima tuvo culpa en el evento.",
+        "D": "La responsabilidad por los daños causados por un animal recae en la persona que lo tiene bajo su custodia o se sirve de él, no necesariamente en el propietario. Comerciante, al tener al perro en su propiedad y utilizarlo para proteger su negocio, podría ser considerado responsable si no se demostrara la culpa de Vecino."
+      },
+      "parse_error": null,
+      "coins_used": 3.84,
+      "tokens_used": 801,
+      "timestamp": "2026-04-04T14:51:52.999470",
+      "error": null
+    },
+    "28": {
+      "question_id": 28,
+      "question_number": "28",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Al año de haber sufrido daños físicos severos, como consecuencia de la negligencia de David Demandado, Daniel Demandante lo demandó Por daños y perjuicios. Demandante reclamó indemnización por la pérdida de ingresos, pues los daños físicos recibidos ocasionaron que tuviera que dejar su empleo como editor de una reconocida revista de negocios. Luego de probarse que la expectativa laboral de Demandante era de cinco años, este solicitO que se le indemnizara su salario correspondiente a ese periodo. Por su parte, Demandado probó que, un año después del accidente, el médico de Demandante autorizó su regreso al trabajo y que su patrono deseaba reemplearlo, aunque Demandante se negó a regresar. Conforme a esta prueba, entre otras cosas, el tribunal limitó la partida de pérdida de ingresos al salario que Demandante hubiese devengado en un año. Indique si la determinación del tribunal fue correcta y por qué.",
+      "options": {
+        "A": "Sí, porque los restantes cuatro años de expectativa laboral estaban prescritos.",
+        "B": "Sí, porque Demandante debió emplear los medios razonables a su alcance para mitigar sus daños.",
+        "C": "No, porque el tribunal debió indemnizar a Demandante conforme a todos los daños que pudo prever Demandado.",
+        "D": "No, porque Demandante no trabajó durante los cinco años posteriores al accidente."
+      },
+      "expected_answer": "B",
+      "parsed_answer": "B",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"B\",\n  \"justificacion\": \"La determinación del tribunal fue correcta porque, según el derecho puertorriqueño, una víctima de daños tiene el deber de mitigar sus pérdidas. En este caso, Demandante se negó a regresar al trabajo a pesar de que su médico lo autorizó y su patrono estaba dispuesto a reemplearlo. Esto implica que Demandante no tomó las medidas razonables para minimizar sus daños, lo que justifica limitar la indemnización por pérdida de ingresos a un año. El artículo 1802 del Código Civil de Puerto Rico, que trata sobre la responsabilidad por negligencia, implica el deber de mitigar los daños.\",\n  \"descarte_opciones\": {\n    \"A\": \"La prescripción no es relevante en este caso, ya que la demanda se presentó dentro del plazo legal. La cuestión es sobre la mitigación de daños, no sobre la prescripción de la acción.\",\n    \"C\": \"La previsibilidad de los daños es un factor en la determinación de la responsabilidad, pero no es directamente aplicable a la mitigación de daños. El deber de mitigar los daños es una doctrina separada que requiere que la víctima tome medidas razonables para minimizar sus pérdidas.\",\n    \"D\": \"El hecho de que Demandante no trabajara durante los cinco años posteriores al accidente no es directamente relevante. Lo crucial es que se negó a regresar al trabajo cuando estaba autorizado y había una oportunidad disponible.\"\n  }\n}\n```",
+      "justificacion": "La determinación del tribunal fue correcta porque, según el derecho puertorriqueño, una víctima de daños tiene el deber de mitigar sus pérdidas. En este caso, Demandante se negó a regresar al trabajo a pesar de que su médico lo autorizó y su patrono estaba dispuesto a reemplearlo. Esto implica que Demandante no tomó las medidas razonables para minimizar sus daños, lo que justifica limitar la indemnización por pérdida de ingresos a un año. El artículo 1802 del Código Civil de Puerto Rico, que trata sobre la responsabilidad por negligencia, implica el deber de mitigar los daños.",
+      "descarte_opciones": {
+        "A": "La prescripción no es relevante en este caso, ya que la demanda se presentó dentro del plazo legal. La cuestión es sobre la mitigación de daños, no sobre la prescripción de la acción.",
+        "C": "La previsibilidad de los daños es un factor en la determinación de la responsabilidad, pero no es directamente aplicable a la mitigación de daños. El deber de mitigar los daños es una doctrina separada que requiere que la víctima tome medidas razonables para minimizar sus pérdidas.",
+        "D": "El hecho de que Demandante no trabajara durante los cinco años posteriores al accidente no es directamente relevante. Lo crucial es que se negó a regresar al trabajo cuando estaba autorizado y había una oportunidad disponible."
+      },
+      "parse_error": null,
+      "coins_used": 3.88,
+      "tokens_used": 790,
+      "timestamp": "2026-04-04T14:52:00.465529",
+      "error": null
+    },
+    "29": {
+      "question_id": 29,
+      "question_number": "29",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "María Mandataria aceptó un mandato de Miguel Mandante para que, en su representación, vendiera una obra de arte por un precio entre $180,000 y $200,000. Luego de examinar la obra, Mandataria decidió comprarla por el precio máximo autorizado. Una semana después de realizada la compraventa, Mandante falleció sin tener conocimiento del negocio jurídico. Los herederos de Mandante impugnaron la validez de la compraventa ante el tribunal. Indique si los herederos deben prevalecer en su acción de impugnación y por qué.",
+      "options": {
+        "A": "No, porque Mandataria logró que Mandante obtuviera el mejor precio por la obra, de conformidad con el mandato.",
+        "B": "No, porque Mandante era el único que podía impugnar la validez de la transacción.",
+        "C": "Sí, porque Mandataria podía comprar la obra, cuya venta le fue encargada, pero por medio de un intermediario.",
+        "D": "Sí, porque Mandataria estaba impedida de comprar la obra cuya venta le fue encargada."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "D",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"Según el Código Civil de Puerto Rico, específicamente en su Artículo 1621, el mandatario no puede comprar ni vender para sí mismo los bienes cuya administración o enajenación le hubiere sido confiada. En este caso, María Mandataria compró la obra de arte cuya venta le fue encargada por Miguel Mandante, lo que constituye una violación directa a dicha disposición. Por lo tanto, la compraventa es inválida y los herederos de Mandante deben prevalecer en su acción de impugnación.\",\n  \"descarte_opciones\": {\n    \"A\": \"La opción A es incorrecta porque, aunque Mandataria pagó el precio máximo autorizado, la compraventa es inválida debido a la prohibición legal de que el mandatario compre los bienes cuya venta le ha sido encomendada.\",\n    \"B\": \"La opción B es incorrecta porque los herederos de Mandante tienen legitimación para impugnar la validez de la transacción después de su fallecimiento, ya que sus derechos y acciones pasan a ellos.\",\n    \"C\": \"La opción C es incorrecta porque, aunque sugiere una forma en que Mandataria podría haber comprado la obra legalmente (a través de un intermediario), no cambia el hecho de que la compraventa se realizó directamente por Mandataria, lo que está prohibido.\"\n  }\n}\n```",
+      "justificacion": "Según el Código Civil de Puerto Rico, específicamente en su Artículo 1621, el mandatario no puede comprar ni vender para sí mismo los bienes cuya administración o enajenación le hubiere sido confiada. En este caso, María Mandataria compró la obra de arte cuya venta le fue encargada por Miguel Mandante, lo que constituye una violación directa a dicha disposición. Por lo tanto, la compraventa es inválida y los herederos de Mandante deben prevalecer en su acción de impugnación.",
+      "descarte_opciones": {
+        "A": "La opción A es incorrecta porque, aunque Mandataria pagó el precio máximo autorizado, la compraventa es inválida debido a la prohibición legal de que el mandatario compre los bienes cuya venta le ha sido encomendada.",
+        "B": "La opción B es incorrecta porque los herederos de Mandante tienen legitimación para impugnar la validez de la transacción después de su fallecimiento, ya que sus derechos y acciones pasan a ellos.",
+        "C": "La opción C es incorrecta porque, aunque sugiere una forma en que Mandataria podría haber comprado la obra legalmente (a través de un intermediario), no cambia el hecho de que la compraventa se realizó directamente por Mandataria, lo que está prohibido."
+      },
+      "parse_error": null,
+      "coins_used": 3.31,
+      "tokens_used": 723,
+      "timestamp": "2026-04-04T14:52:07.653919",
+      "error": null
+    },
+    "30": {
+      "question_id": 30,
+      "question_number": "30",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "David Deudor tomó $10,000 prestados a Ariel Acreedor. Deudor no pudo pagar la deuda en la fecha de vencimiento. Ante esta situación, Deudor cedió a Acreedor una excavadora para que la vendiera y acreditara el importe de la venta a la deuda. Acreedor vendió la excavadora por $8,000 y reclamó a Deudor el pago de los restantes $2,000. Deudor se negó a pagar y alegó que la deuda fue satisfecha en su totalidad. Indique si la alegación de Deudor procede y por qué.",
+      "options": {
+        "A": "No, porque, para que liberara al deudor, la cesión debió realizarse antes de que la obligación fuera líquida y exigible.",
+        "B": "No, porque hubo una cesión que liberó al deudor solo hasta el importe líquido del bien cedido.",
+        "C": "Sí, porque hubo una novación de la obligación y el acreedor la consintió.",
+        "D": "Sí, porque hubo una dación en pago que extinguió la obligación."
+      },
+      "expected_answer": "B",
+      "parsed_answer": "D",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"La alegación de Deudor procede porque hubo una dación en pago que extinguió la obligación. Según el Código Civil de Puerto Rico, específicamente en su Artículo 1141, 'La obligación se extingue por la prestación de la cosa o servicio que fue objeto de la obligación'. En este caso, aunque inicialmente se configuró como una cesión para pago, la intención de las partes y la ejecución del acuerdo indican que se trató de una dación en pago, donde el Acreedor aceptó la excavadora como pago de la deuda. La dación en pago es una forma de extinguir obligaciones y, según el Artículo 1144 del Código Civil de Puerto Rico, 'El deudor no puede compeler al acreedor a que reciba en pago una cosa distinta de la que se le debe, aunque sea de igual o mayor valor que la deuda'. Sin embargo, si el acreedor acepta, como en este caso, la obligación se extingue. Por lo tanto, si Acreedor aceptó la excavadora como pago, la deuda se extinguió.\",\n  \"descarte_opciones\": {\n    \"A\": \"La cesión para pago no necesariamente debe realizarse antes de que la obligación sea líquida y exigible para liberar al deudor. La clave está en la intención de las partes y el acuerdo alcanzado.\",\n    \"B\": \"La cesión para pago no libera automáticamente al deudor solo hasta el importe del bien cedido. La liberación depende de la intención de las partes y del acuerdo específico alcanzado.\",\n    \"C\": \"No hubo novación de la obligación. La novación implica la sustitución de una obligación por otra nueva, lo cual no ocurrió en este caso. La obligación original se extinguió mediante la dación en pago, no por novación.\"\n  }\n}\n```",
+      "justificacion": "La alegación de Deudor procede porque hubo una dación en pago que extinguió la obligación. Según el Código Civil de Puerto Rico, específicamente en su Artículo 1141, 'La obligación se extingue por la prestación de la cosa o servicio que fue objeto de la obligación'. En este caso, aunque inicialmente se configuró como una cesión para pago, la intención de las partes y la ejecución del acuerdo indican que se trató de una dación en pago, donde el Acreedor aceptó la excavadora como pago de la deuda. La dación en pago es una forma de extinguir obligaciones y, según el Artículo 1144 del Código Civil de Puerto Rico, 'El deudor no puede compeler al acreedor a que reciba en pago una cosa distinta de la que se le debe, aunque sea de igual o mayor valor que la deuda'. Sin embargo, si el acreedor acepta, como en este caso, la obligación se extingue. Por lo tanto, si Acreedor aceptó la excavadora como pago, la deuda se extinguió.",
+      "descarte_opciones": {
+        "A": "La cesión para pago no necesariamente debe realizarse antes de que la obligación sea líquida y exigible para liberar al deudor. La clave está en la intención de las partes y el acuerdo alcanzado.",
+        "B": "La cesión para pago no libera automáticamente al deudor solo hasta el importe del bien cedido. La liberación depende de la intención de las partes y del acuerdo específico alcanzado.",
+        "C": "No hubo novación de la obligación. La novación implica la sustitución de una obligación por otra nueva, lo cual no ocurrió en este caso. La obligación original se extinguió mediante la dación en pago, no por novación."
+      },
+      "parse_error": null,
+      "coins_used": 3.89,
+      "tokens_used": 815,
+      "timestamp": "2026-04-04T14:52:15.319577",
+      "error": null
+    },
+    "31": {
+      "question_id": 31,
+      "question_number": "31",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Leo Letrado representaba a la compañía SUMICO, un fabricante de automóviles, quien era la parte demandada en un pleito por daños presentado por Alberto Afectado. Antes del juicio, SUMICO autorizó a Letrado a transigir el caso por una suma cercana a la cantidad reclamada. Letrado trató infructuosamente de comunicarse con el abogado de Afectado para hacerle una oferta, pero, al no conseguirlo, llamó a Afectado. Letrado hizo la oferta a Afectado e insistió en recomendarle que consultara a su abogado antes de aceptarla. No obstante, Afectado aceptó la oferta, acudió a la oficina de Letrado y firmó la transacción. Indique si Letrado actuó correctamente y por qué.",
+      "options": {
+        "A": "Sí, porque atendió oportunamente los deseos de su cliente de transigir el caso con Afectado.",
+        "B": "Sí, porque insistió y recomendó a Afectado que consultara a su abogado antes de aceptar la oferta.",
+        "C": "No, porque se comunicó con Afectado y negoció una transacción en ausencia del abogado de este.",
+        "D": "No, porque debió obtener el permiso del tribunal antes de transigir el caso con Afectado."
+      },
+      "expected_answer": "C",
+      "parsed_answer": "C",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Letrado violó las Reglas de Conducta Profesional al comunicarse directamente con Afectado, quien estaba representado por un abogado, para negociar una transacción. La Regla 4.02 de las Reglas de Conducta Profesional prohíbe a un abogado comunicarse con una parte representada sin el consentimiento de su abogado. Al hacerlo, Letrado comprometió la integridad del proceso legal y potencialmente la relación entre Afectado y su abogado.\",\n  \"descarte_opciones\": {\n    \"A\": \"Aunque Letrado atendió los deseos de su cliente, lo hizo de manera inapropiada al comunicarse directamente con Afectado sin el consentimiento de su abogado.\",\n    \"B\": \"La insistencia de Letrado en que Afectado consultara a su abogado antes de aceptar la oferta no justifica la comunicación directa con una parte representada, lo cual está prohibido.\",\n    \"D\": \"No hay evidencia de que se requiriera permiso del tribunal para transigir el caso en las circunstancias descritas.\"\n  }\n}\n```",
+      "justificacion": "Letrado violó las Reglas de Conducta Profesional al comunicarse directamente con Afectado, quien estaba representado por un abogado, para negociar una transacción. La Regla 4.02 de las Reglas de Conducta Profesional prohíbe a un abogado comunicarse con una parte representada sin el consentimiento de su abogado. Al hacerlo, Letrado comprometió la integridad del proceso legal y potencialmente la relación entre Afectado y su abogado.",
+      "descarte_opciones": {
+        "A": "Aunque Letrado atendió los deseos de su cliente, lo hizo de manera inapropiada al comunicarse directamente con Afectado sin el consentimiento de su abogado.",
+        "B": "La insistencia de Letrado en que Afectado consultara a su abogado antes de aceptar la oferta no justifica la comunicación directa con una parte representada, lo cual está prohibido.",
+        "D": "No hay evidencia de que se requiriera permiso del tribunal para transigir el caso en las circunstancias descritas."
+      },
+      "parse_error": null,
+      "coins_used": 3.14,
+      "tokens_used": 711,
+      "timestamp": "2026-04-04T14:52:22.118151",
+      "error": null
+    },
+    "32": {
+      "question_id": 32,
+      "question_number": "32",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Mientras los hermanos Pepe y Pablo intentaban encender un generador de energía, este explotO. Pablo solo sufrió daños menores, pero Pepe perdió el ojo izquierdo. Ambos contrataron a Ariel Abogado para demandar al fabricante del generador. Presentada la demanda, pero antes de contestarla, el fabricante informó a Abogado que estaba dispuesto a transigir el caso y ofreció $5,000 a cada uno de los hermanos. Abogado intentó inicialmente comunicarse con los hermanos para informarles el contenido de la oferta de transacción. Posteriormente logró contactar a Pepe y le informó la oferta que les hicieron. Pepe la aceptó y, además, expresó a Abogado: \"Acepta la oferta para mi hermano también. Estoy seguro que le va a parecer razonable ya que apenas sufrió daños\". Acto seguido, Abogado informó al tribunal que las partes habían llegado a un acuerdo transaccional. lndique si Abogado actuó correctamente y por qué.",
+      "options": {
+        "A": "Sí, porque cumplió con su deber de informar la oferta de transacción hecha y obtuvo el consentimiento directamente de Pepe e indirectamente de Pablo.",
+        "B": "Sí, porque ambos clientes tenían intereses comunes.",
+        "C": "No, porque no obtuvo el consentimiento de Pablo.",
+        "D": "No, porque, debido a la disparidad en los daños, existían intereses en conflicto entre ambos clientes, por lo que no podía asumir la representación legal de ambos."
+      },
+      "expected_answer": "C",
+      "parsed_answer": "C",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Ariel Abogado no actuó correctamente al no obtener el consentimiento directo de Pablo para la transacción. Según el Código de Ética de la Abogacía de Puerto Rico, un abogado debe obtener el consentimiento informado de su cliente antes de tomar decisiones importantes en su representación. En este caso, Abogado solo obtuvo el consentimiento de Pepe y no verificó directamente con Pablo si aceptaba la oferta de transacción. La mera expresión de Pepe indicando que Pablo probablemente aceptaría no sustituye el consentimiento informado requerido de Pablo mismo.\",\n  \"descarte_opciones\": {\n    \"A\": \"La opción A es incorrecta porque, aunque Abogado informó a Pepe sobre la oferta de transacción y obtuvo su consentimiento, no obtuvo el consentimiento directo de Pablo. El consentimiento 'indirecto' de Pablo a través de Pepe no cumple con el requisito ético de obtener el consentimiento informado directamente del cliente.\",\n    \"B\": \"La opción B es incorrecta porque, aunque ambos clientes tenían intereses comunes en el sentido de que ambos fueron representados en la misma demanda, la decisión de aceptar o rechazar la oferta de transacción es personal para cada cliente. La comunidad de intereses no exime al abogado de obtener el consentimiento informado de cada cliente.\",\n    \"D\": \"La opción D es incorrecta porque, aunque existía una disparidad en los daños sufridos por los hermanos, esto no necesariamente implica un conflicto de intereses que impida a Abogado representar a ambos. La decisión de aceptar o rechazar la oferta de transacción sigue siendo una decisión personal de cada cliente, y Abogado podría haber continuado representando a ambos si hubiera obtenido el consentimiento informado de cada uno de ellos por separado.\"\n  }\n}\n```",
+      "justificacion": "Ariel Abogado no actuó correctamente al no obtener el consentimiento directo de Pablo para la transacción. Según el Código de Ética de la Abogacía de Puerto Rico, un abogado debe obtener el consentimiento informado de su cliente antes de tomar decisiones importantes en su representación. En este caso, Abogado solo obtuvo el consentimiento de Pepe y no verificó directamente con Pablo si aceptaba la oferta de transacción. La mera expresión de Pepe indicando que Pablo probablemente aceptaría no sustituye el consentimiento informado requerido de Pablo mismo.",
+      "descarte_opciones": {
+        "A": "La opción A es incorrecta porque, aunque Abogado informó a Pepe sobre la oferta de transacción y obtuvo su consentimiento, no obtuvo el consentimiento directo de Pablo. El consentimiento 'indirecto' de Pablo a través de Pepe no cumple con el requisito ético de obtener el consentimiento informado directamente del cliente.",
+        "B": "La opción B es incorrecta porque, aunque ambos clientes tenían intereses comunes en el sentido de que ambos fueron representados en la misma demanda, la decisión de aceptar o rechazar la oferta de transacción es personal para cada cliente. La comunidad de intereses no exime al abogado de obtener el consentimiento informado de cada cliente.",
+        "D": "La opción D es incorrecta porque, aunque existía una disparidad en los daños sufridos por los hermanos, esto no necesariamente implica un conflicto de intereses que impida a Abogado representar a ambos. La decisión de aceptar o rechazar la oferta de transacción sigue siendo una decisión personal de cada cliente, y Abogado podría haber continuado representando a ambos si hubiera obtenido el consentimiento informado de cada uno de ellos por separado."
+      },
+      "parse_error": null,
+      "coins_used": 4.3,
+      "tokens_used": 875,
+      "timestamp": "2026-04-04T14:52:29.476794",
+      "error": null
+    },
+    "33": {
+      "question_id": 33,
+      "question_number": "33",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Carlos Conductor se dirigía a su trabajo temprano en la mañana conduciendo su carro. En el camino, al pasar por debajo de un puente peatonal, atropello a Víctor Víctima, quien justo antes se había lanzado del puente. Víctima murió a consecuencia de los golpes recibidos al ser atropellado. Indique por cuál delito, si alguno, Conductor debe ser acusado y por qué.",
+      "options": {
+        "A": "Asesinato en segundo grado, porque con conocimiento causó la muerte de Víctima.",
+        "B": "Homicidio negligente, porque atropelló una persona mientras conducía un vehículo de motor.",
+        "C": "Ninguno, porque no causó la muerte de Víctima a propósito, con conocimiento ni de forma temeraria o negligente.",
+        "D": "Ninguno, porque, aunque causó la muerte de un ser humano, aplica la defensa de caso fortuito que lo libera de responsabilidad."
+      },
+      "expected_answer": "C",
+      "parsed_answer": "C",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Según el Código Penal de Puerto Rico, para que exista responsabilidad penal por un delito contra la vida, como el homicidio o el asesinato, es necesario que concurra el elemento subjetivo correspondiente, ya sea intención (dolo), conocimiento, imprudencia temeraria o negligencia. En este caso, Carlos Conductor no tenía intención de causar la muerte de Víctor Víctima, ni actuó con conocimiento de que su acción causaría la muerte. Tampoco se describe que Conductor condujera de forma temeraria o negligente. La acción de Víctima al lanzarse del puente peatonal y ser atropellado posteriormente rompe la cadena de causalidad atribuible a Conductor, ya que el resultado (muerte de Víctima) no puede ser atribuido a una acción u omisión imprudente o negligente de Conductor. Por lo tanto, no se cumplen los elementos objetivos ni subjetivos necesarios para atribuir responsabilidad penal a Conductor por la muerte de Víctima.\",\n  \"descarte_opciones\": {\n    \"A\": \"No hay evidencia de que Conductor actuara con conocimiento de que causaría la muerte de Víctima.\",\n    \"B\": \"No se establece que Conductor condujera de forma negligente; el hecho de que Víctima se lanzara del puente peatonal fue un evento imprevisible.\",\n    \"D\": \"Aunque el resultado fue fortuito desde la perspectiva de Conductor, la defensa de caso fortuito se aplica cuando se cumplen ciertos requisitos y no necesariamente exonera de toda responsabilidad. Sin embargo, en este caso, la razón principal para no atribuir responsabilidad es la falta de causalidad y de elementos subjetivos necesarios para el delito.\"\n  }\n}\n```",
+      "justificacion": "Según el Código Penal de Puerto Rico, para que exista responsabilidad penal por un delito contra la vida, como el homicidio o el asesinato, es necesario que concurra el elemento subjetivo correspondiente, ya sea intención (dolo), conocimiento, imprudencia temeraria o negligencia. En este caso, Carlos Conductor no tenía intención de causar la muerte de Víctor Víctima, ni actuó con conocimiento de que su acción causaría la muerte. Tampoco se describe que Conductor condujera de forma temeraria o negligente. La acción de Víctima al lanzarse del puente peatonal y ser atropellado posteriormente rompe la cadena de causalidad atribuible a Conductor, ya que el resultado (muerte de Víctima) no puede ser atribuido a una acción u omisión imprudente o negligente de Conductor. Por lo tanto, no se cumplen los elementos objetivos ni subjetivos necesarios para atribuir responsabilidad penal a Conductor por la muerte de Víctima.",
+      "descarte_opciones": {
+        "A": "No hay evidencia de que Conductor actuara con conocimiento de que causaría la muerte de Víctima.",
+        "B": "No se establece que Conductor condujera de forma negligente; el hecho de que Víctima se lanzara del puente peatonal fue un evento imprevisible.",
+        "D": "Aunque el resultado fue fortuito desde la perspectiva de Conductor, la defensa de caso fortuito se aplica cuando se cumplen ciertos requisitos y no necesariamente exonera de toda responsabilidad. Sin embargo, en este caso, la razón principal para no atribuir responsabilidad es la falta de causalidad y de elementos subjetivos necesarios para el delito."
+      },
+      "parse_error": null,
+      "coins_used": 3.52,
+      "tokens_used": 774,
+      "timestamp": "2026-04-04T14:52:37.484878",
+      "error": null
+    },
+    "34": {
+      "question_id": 34,
+      "question_number": "34",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Durante ¡a investigación de un caso criminal contra Iván Imputado, se tomaron declaraciones juradas a los testigos de cargo. En la vista preliminar, luego de que Felipe Fiscal finalizara el interrogatorio a su primer testigo, la defensa solicitó copia de su declaración jurada para contrainterrogarlo. Fiscal se negó, pero el tribunal ordenó la entrega del documento solicitado. Indique si el tribunal actuó correctamente y Por qué.",
+      "options": {
+        "A": "Sí, porque, en la etapa de vista preliminar, la defensa tiene derecho a las declaraciones juradas de todos los testigos que han sido incluidos en la denuncia, aun cuando estos no hayan declarado.",
+        "B": "Sí, porque, al ser requerido, el fiscal deberá poner a disposición de la defensa las declaraciones juradas de los testigos que declaren en ¡a vista preliminar.",
+        "C": "No, porque, en la etapa de vista preliminar, la defensa no tiene derecho a descubrimiento de prueba con respecto a las declaraciones previas, aun cuando los testigos hayan declarado en dicha vista.",
+        "D": "No, porque el imputado tenía que esperar hasta la presentación de la acusación, ya que es en esa etapa que se activa el derecho al descubrimiento de prueba."
+      },
+      "expected_answer": "B",
+      "parsed_answer": "B",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"B\",\n  \"justificacion\": \"Según la Regla 196 del Reglamento de Enjuiciamiento Criminal de Puerto Rico, en la vista preliminar, el fiscal deberá poner a disposición de la defensa las declaraciones juradas de los testigos que declaren en dicha vista, para fines de contrainterrogatorio. Esto se fundamenta en el derecho a confrontar a los testigos y a tener acceso a la información necesaria para ejercer adecuadamente la defensa.\",\n  \"descarte_opciones\": {\n    \"A\": \"La Regla 196 no establece que la defensa tenga derecho a las declaraciones juradas de todos los testigos incluidos en la denuncia, solo de aquellos que declaren en la vista preliminar.\",\n    \"C\": \"La Regla 196 específicamente establece que el fiscal deberá poner a disposición de la defensa las declaraciones juradas de los testigos que declaren en la vista preliminar, lo que contradice esta afirmación.\",\n    \"D\": \"El derecho al descubrimiento de prueba se activa en diferentes etapas del proceso, y la Regla 196 permite el acceso a las declaraciones juradas de los testigos que declaran en la vista preliminar, lo que no requiere esperar hasta la presentación de la acusación.\"\n  }\n}\n```",
+      "justificacion": "Según la Regla 196 del Reglamento de Enjuiciamiento Criminal de Puerto Rico, en la vista preliminar, el fiscal deberá poner a disposición de la defensa las declaraciones juradas de los testigos que declaren en dicha vista, para fines de contrainterrogatorio. Esto se fundamenta en el derecho a confrontar a los testigos y a tener acceso a la información necesaria para ejercer adecuadamente la defensa.",
+      "descarte_opciones": {
+        "A": "La Regla 196 no establece que la defensa tenga derecho a las declaraciones juradas de todos los testigos incluidos en la denuncia, solo de aquellos que declaren en la vista preliminar.",
+        "C": "La Regla 196 específicamente establece que el fiscal deberá poner a disposición de la defensa las declaraciones juradas de los testigos que declaren en la vista preliminar, lo que contradice esta afirmación.",
+        "D": "El derecho al descubrimiento de prueba se activa en diferentes etapas del proceso, y la Regla 196 permite el acceso a las declaraciones juradas de los testigos que declaran en la vista preliminar, lo que no requiere esperar hasta la presentación de la acusación."
+      },
+      "parse_error": null,
+      "coins_used": 3.49,
+      "tokens_used": 708,
+      "timestamp": "2026-04-04T14:52:45.213991",
+      "error": null
+    },
+    "35": {
+      "question_id": 35,
+      "question_number": "35",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Contra Ariel Acusado se presentó una acusación por apropiación ilegal agravada. Después de tomado el juramento al jurado, el ministerio público comenzó con la presentación de su prueba. Sin embargo, luego de haberse juramentado el primer testigo de cargo, y sin haberse admitido en evidencia ningún exhibit, el juicio fue sobreseído. Posteriormente, se presentó contra Acusado una nueva acusación por el mismo delito y Por los mismos hechos. Su abogado solicitó la desestimación invocando la protección constitucional contra la doble exposición. Alegó que Acusado había estado expuesto a convicción por esos mismos hechos. El ministerio público se opuso y alegó que a Acusado no le cobijaba la protección constitucional. Indique si la alegación del ministerio público de que a Acusado no le cobijaba la protección constitucional tiene méritos Y Por qué.",
+      "options": {
+        "A": "Sí, porque, para propósitos de esta protección constitucional, el juicio se considera iniciado cuando el ministerio público termina la presentación de la prueba de cargo.",
+        "B": "Sí, porque, para propósitos de esta protección constitucional, el juicio se considera iniciado cuando se admite en evidencia el primer exhibit presentado por el ministerio público.",
+        "C": "No, porque, para propósitos de esta protección constitucional, el juicio por jurado se considera iniciado cuando se toma el juramento definitivo al jurado.",
+        "D": "No, porque, para propósitos de esta protección constitucional, el juicio por jurado se considera iniciado cuando se toma el juramento al primer testigo de cargo."
+      },
+      "expected_answer": "C",
+      "parsed_answer": "C",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Según la jurisprudencia puertorriqueña, para propósitos de la protección constitucional contra la doble exposición, el juicio por jurado se considera iniciado cuando se toma el juramento definitivo al jurado. Esto está establecido en casos como Pueblo v. Colón Berrios (1985). Por lo tanto, como el juramento al jurado ya se había tomado antes del sobreseimiento, Acusado había estado expuesto a convicción y la protección constitucional le cobija.\",\n  \"descarte_opciones\": {\n    \"A\": \"La afirmación de que el juicio se considera iniciado cuando el ministerio público termina la presentación de la prueba de cargo es incorrecta según la jurisprudencia puertorriqueña.\",\n    \"B\": \"La admisión del primer exhibit no es el criterio para determinar el inicio del juicio a los efectos de la protección contra la doble exposición.\",\n    \"D\": \"Tomar el juramento al primer testigo de cargo no es el criterio correcto para determinar el inicio del juicio según la jurisprudencia aplicable.\"\n  }\n}\n```",
+      "justificacion": "Según la jurisprudencia puertorriqueña, para propósitos de la protección constitucional contra la doble exposición, el juicio por jurado se considera iniciado cuando se toma el juramento definitivo al jurado. Esto está establecido en casos como Pueblo v. Colón Berrios (1985). Por lo tanto, como el juramento al jurado ya se había tomado antes del sobreseimiento, Acusado había estado expuesto a convicción y la protección constitucional le cobija.",
+      "descarte_opciones": {
+        "A": "La afirmación de que el juicio se considera iniciado cuando el ministerio público termina la presentación de la prueba de cargo es incorrecta según la jurisprudencia puertorriqueña.",
+        "B": "La admisión del primer exhibit no es el criterio para determinar el inicio del juicio a los efectos de la protección contra la doble exposición.",
+        "D": "Tomar el juramento al primer testigo de cargo no es el criterio correcto para determinar el inicio del juicio según la jurisprudencia aplicable."
+      },
+      "parse_error": null,
+      "coins_used": 3.6,
+      "tokens_used": 759,
+      "timestamp": "2026-04-04T14:52:52.078450",
+      "error": null
+    },
+    "36": {
+      "question_id": 36,
+      "question_number": "36",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Noel Notario presentó en el Registro de la Propiedad una escritura de constitución de hipoteca sobre la finca Las Gaviotas, otorgada a favor de Pablo Prestamista. El registrador calificó la escritura y notificó varias faltas. Oportunamente, Notario presentó un escrito de recalificación. El registrador mantuvo su calificación original y, el mismo día, extendió una anotación de denegatoria sobre la finca afectada y lo notificó a Notario. Dos días después, Banco Acreedor presentó una escritura de constitución de hipoteca a su favor sobre Las Gaviotas. Sesenta y cinco días después de la anotación de denegatoria, Notario presentó los documentos requeridos para corregir las faltas notificadas. El registrador inscribió las hipotecas en el siguiente orden: primero, la hipoteca a favor de Prestamista y luego, la de Banco Acreedor. Indique si el registrador actuó correctamente al inscribir primero la hipoteca a favor de Prestamista y por qué.",
+      "options": {
+        "A": "Sí, porque las faltas notificadas fueron corregidas dentro del plazo de 120 días de la anotación de denegatoria.",
+        "B": "Sí, porque las faltas notificadas fueron corregidas dentro del plazo de 90 días de la anotación de denegatoria.",
+        "C": "No, porque las faltas notificadas fueron corregidas sin interponer un recurso gubernativo.",
+        "D": "No, porque las faltas notificadas fueron corregidas fuera del plazo de vigencia de la anotación de denegatoria."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "D",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"Según el artículo 18 de la Ley Hipotecaria de Puerto Rico, la anotación de denegatoria tiene un plazo de vigencia de sesenta (60) días, prorrogable por otros sesenta (60) días si se solicita dentro del plazo inicial. En este caso, Notario presentó los documentos para corregir las faltas 65 días después de la anotación de denegatoria, lo que excede el plazo de vigencia de la anotación. Por lo tanto, el registrador no debió inscribir la hipoteca a favor de Prestamista después de expirado el plazo de la anotación de denegatoria, ya que la presentación de la escritura de Prestamista había perdido su prioridad frente a la presentación posterior de Banco Acreedor.\",\n  \"descarte_opciones\": {\n    \"A\": \"La Ley Hipotecaria establece un plazo de 60 días prorrogables por otros 60 días para la anotación de denegatoria, no 120 días.\",\n    \"B\": \"El plazo para corregir las faltas es de 60 días prorrogables por otros 60 días, y Notario no solicitó prórroga, por lo que el plazo venció a los 60 días.\",\n    \"C\": \"La interposición de un recurso gubernativo no es requisito para corregir las faltas notificadas dentro del plazo establecido.\"\n  }\n}\n```",
+      "justificacion": "Según el artículo 18 de la Ley Hipotecaria de Puerto Rico, la anotación de denegatoria tiene un plazo de vigencia de sesenta (60) días, prorrogable por otros sesenta (60) días si se solicita dentro del plazo inicial. En este caso, Notario presentó los documentos para corregir las faltas 65 días después de la anotación de denegatoria, lo que excede el plazo de vigencia de la anotación. Por lo tanto, el registrador no debió inscribir la hipoteca a favor de Prestamista después de expirado el plazo de la anotación de denegatoria, ya que la presentación de la escritura de Prestamista había perdido su prioridad frente a la presentación posterior de Banco Acreedor.",
+      "descarte_opciones": {
+        "A": "La Ley Hipotecaria establece un plazo de 60 días prorrogables por otros 60 días para la anotación de denegatoria, no 120 días.",
+        "B": "El plazo para corregir las faltas es de 60 días prorrogables por otros 60 días, y Notario no solicitó prórroga, por lo que el plazo venció a los 60 días.",
+        "C": "La interposición de un recurso gubernativo no es requisito para corregir las faltas notificadas dentro del plazo establecido."
+      },
+      "parse_error": null,
+      "coins_used": 3.73,
+      "tokens_used": 824,
+      "timestamp": "2026-04-04T14:52:59.375862",
+      "error": null
+    },
+    "37": {
+      "question_id": 37,
+      "question_number": "37",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Antonio Acreedor solicitó la ejecución de una hipoteca inscrita a su favor con rango de segunda en el Registro de la Propiedad (Registro). Luego de advenir final y firme la sentencia que declaraba con lugar la demanda, se publicó el edicto de subasta de conformidad con la ley. Banco, quien era acreedor de una primera hipoteca sobre la propiedad subastada, obtuvo la buena pro. Pedro Prestamista, quien era acreedor de una tercera hipoteca y fue parte del pleito de ejecución incoado por Acreedor, no fue notificado de la subasta. Banco notificó por escrito a Prestamista que había obtenido la buena pro en el procedimiento. Asimismo, notificó a Prestamista que tenía un plazo de 20 días para solicitar una nueva subasta o para pagar el importe de la buena pro dentro del mismo plazo. Prestamista alegó que el procedimiento fue contrario a derecho. lndique si la alegación de Prestamista tiene méritos y por qué.",
+      "options": {
+        "A": "Sí, porque, al ser Prestamista un acreedor posterior, era obligatorio notificarle previamente la celebración de la subasta.",
+        "B": "Sí, porque la notificación posterior a Prestamista no podía hacerla Banco, sino Acreedor, quien fue el acreedor ejecutante.",
+        "C": "No, porque, aun cuando Prestamista no fue notificado previamente de la subasta, la notificación posterior realizada por Banco salvaguardó sus derechos.",
+        "D": "No, porque, de conformidad con la ley aplicable, se entiende que Prestamista fue debidamente notificado mediante la publicación del edicto de subasta."
+      },
+      "expected_answer": "C",
+      "parsed_answer": "C",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Según la Ley de Enjuiciamiento Civil de Puerto Rico, aplicable a procedimientos de ejecución hipotecaria, la notificación previa de la subasta a los acreedores posteriores no es obligatoria, pero sí lo es la notificación posterior de la adjudicación al mejor postor. En este caso, Banco, como adjudicatario, notificó a Prestamista, un acreedor posterior, de la buena pro y le dio un plazo para solicitar una nueva subasta o pagar el importe de la buena pro, lo que salvaguardó los derechos de Prestamista. Por lo tanto, la alegación de Prestamista no tiene méritos.\",\n  \"descarte_opciones\": {\n    \"A\": \"La notificación previa de la subasta a los acreedores posteriores no es obligatoria según la ley puertorriqueña aplicable.\",\n    \"B\": \"La ley no especifica que la notificación posterior deba ser realizada por el acreedor ejecutante, por lo que Banco pudo hacerla válidamente.\",\n    \"D\": \"Aunque la publicación del edicto de subasta es un requisito legal, la notificación posterior de la adjudicación al acreedor posterior es necesaria para salvaguardar sus derechos, lo que se cumplió en este caso.\"\n  }\n}\n```",
+      "justificacion": "Según la Ley de Enjuiciamiento Civil de Puerto Rico, aplicable a procedimientos de ejecución hipotecaria, la notificación previa de la subasta a los acreedores posteriores no es obligatoria, pero sí lo es la notificación posterior de la adjudicación al mejor postor. En este caso, Banco, como adjudicatario, notificó a Prestamista, un acreedor posterior, de la buena pro y le dio un plazo para solicitar una nueva subasta o pagar el importe de la buena pro, lo que salvaguardó los derechos de Prestamista. Por lo tanto, la alegación de Prestamista no tiene méritos.",
+      "descarte_opciones": {
+        "A": "La notificación previa de la subasta a los acreedores posteriores no es obligatoria según la ley puertorriqueña aplicable.",
+        "B": "La ley no especifica que la notificación posterior deba ser realizada por el acreedor ejecutante, por lo que Banco pudo hacerla válidamente.",
+        "D": "Aunque la publicación del edicto de subasta es un requisito legal, la notificación posterior de la adjudicación al acreedor posterior es necesaria para salvaguardar sus derechos, lo que se cumplió en este caso."
+      },
+      "parse_error": null,
+      "coins_used": 3.78,
+      "tokens_used": 808,
+      "timestamp": "2026-04-04T14:53:07.924527",
+      "error": null
+    },
+    "38": {
+      "question_id": 38,
+      "question_number": "38",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Agencia para la Adquisición de Terrenos (Agencia) era una agencia pública creada para adquirir y conservar terrenos que tuvieran valor ambiental, histórico o cultural en Puerto Rico. Su Director Ejecutivo autorizó la compra de un terreno privado por su gran importancia ambiental y su valor arqueológico. En el terreno también ubicaba un santuario dedicado a la Virgen del Carmen que tenía gran valor por formar parte del conjunto estético e histórico del terreno. Carla Contribuyente ha trabajado y residido en Puerto Rico toda su vida. También presidía una organización dedicada a promover el uso de fondos públicos para fines públicos. Tan pronto supo que Agencia había comprado el terreno, Contribuyente impugnó la compra en el tribunal. En su demanda alegó que era inconstitucional utilizar fondos públicos para la compra del terreno porque con ello el Estado promovía asuntos religiosos. Alegó que tenía capacidad para demandar por ser contribuyente en Puerto Rico. Indique si Contribuyente tenía capacidad para demandar y por qué.",
+      "options": {
+        "A": "Sí, porque se trataba de una acción para impugnar el uso de fondos públicos en violación a la cláusula de separación entre Iglesia y Estado.",
+        "B": "Sí, porque Contribuyente presidía una organización que se dedicaba a promover el buen uso de los fondos públicos.",
+        "C": "No, porque en Puerto Rico aún no se ha reconocido la acción del contribuyente.",
+        "D": "No, porque ni Contribuyente ni su organización habían sufrido un daño claro, real y palpable."
+      },
+      "expected_answer": "A",
+      "parsed_answer": "C",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"En Puerto Rico, la capacidad para demandar como contribuyente no ha sido reconocida de manera general. La jurisprudencia puertorriqueña ha sido restrictiva en cuanto a reconocer la legitimación de los contribuyentes para impugnar actos gubernamentales, salvo en casos muy específicos y bajo ciertas circunstancias. La opción C es correcta porque refleja la postura tradicional en el derecho puertorriqueño respecto a la acción del contribuyente.\",\n  \"descarte_opciones\": {\n    \"A\": \"La opción A es incorrecta porque, aunque invoca una causa potencialmente válida (violación a la cláusula de separación entre Iglesia y Estado), no aborda directamente la cuestión de la capacidad para demandar como contribuyente.\",\n    \"B\": \"La opción B es incorrecta porque presidir una organización dedicada a promover el buen uso de los fondos públicos no confiere automáticamente capacidad para demandar como contribuyente en Puerto Rico.\",\n    \"D\": \"La opción D, aunque menciona un criterio relevante para la legitimación en muchos contextos (daño claro, real y palpable), no es la razón más precisa en este caso porque la cuestión central es la falta de reconocimiento de la acción del contribuyente en Puerto Rico.\"\n  }\n}\n```",
+      "justificacion": "En Puerto Rico, la capacidad para demandar como contribuyente no ha sido reconocida de manera general. La jurisprudencia puertorriqueña ha sido restrictiva en cuanto a reconocer la legitimación de los contribuyentes para impugnar actos gubernamentales, salvo en casos muy específicos y bajo ciertas circunstancias. La opción C es correcta porque refleja la postura tradicional en el derecho puertorriqueño respecto a la acción del contribuyente.",
+      "descarte_opciones": {
+        "A": "La opción A es incorrecta porque, aunque invoca una causa potencialmente válida (violación a la cláusula de separación entre Iglesia y Estado), no aborda directamente la cuestión de la capacidad para demandar como contribuyente.",
+        "B": "La opción B es incorrecta porque presidir una organización dedicada a promover el buen uso de los fondos públicos no confiere automáticamente capacidad para demandar como contribuyente en Puerto Rico.",
+        "D": "La opción D, aunque menciona un criterio relevante para la legitimación en muchos contextos (daño claro, real y palpable), no es la razón más precisa en este caso porque la cuestión central es la falta de reconocimiento de la acción del contribuyente en Puerto Rico."
+      },
+      "parse_error": null,
+      "coins_used": 3.84,
+      "tokens_used": 787,
+      "timestamp": "2026-04-04T14:53:14.874995",
+      "error": null
+    },
+    "39": {
+      "question_id": 39,
+      "question_number": "39",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Ignacio Ingeniero trabajaba como químico para la corporación privada Farmacéutica, Inc. Durante el periodo probatorio, y como parte del proceso de retención en el empleo, se le requirió contestar un cuestionario sobre su vida privada. El cuestionario solo contenía preguntas sobre conductas y prácticas sexuales. Ingeniero se negó a contestar el cuestionario por entender que dichas preguntas indagaban sobre su vida privada y que no se relacionaban con sus funciones de trabajo. Ante la negativa de Ingeniero a contestar el cuestionario, Farmacéutica, Inc. lo despidió sumariamente. Ingeniero presentó una demanda contra Farmacéutica, Inc. en la cual solicitó que le restituyera en su trabajo. Farmacéutica, Inc. adujo que tenía derecho como patrono a conocer la información solicitada y podía despedir al que no la suministrara. Indique si Farmacéutica, Inc. actuó conforme a derecho al requerir a Ingeniero contestar las preguntas como requisito para retener el empleo y por qué.",
+      "options": {
+        "A": "Sí, porque el patrono tenía la prerrogativa de establecer las normas de retención de empleo que estimara convenientes.",
+        "B": "Sí, porque Ingeniero no podía interponer un reclamo sobre su vida privada ante su patrono por no ser este una entidad pública.",
+        "C": "No, porque requerir dicha información constituía una violación al debido proceso de ley que protege a todo empleado.",
+        "D": "No, porque requerir que contestara el cuestionario violaba el derecho a la intimidad de Ingeniero."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "D",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"La Constitución del Estado Libre Asociado de Puerto Rico, en su Artículo II, Sección 8, garantiza el derecho a la intimidad. La jurisprudencia puertorriqueña ha reconocido que este derecho protege a las personas de injerencias injustificadas en su vida privada. En este caso, Farmacéutica, Inc. violó el derecho a la intimidad de Ingeniero al requerirle información sobre su vida sexual, la cual no guarda relación con sus funciones laborales. Por lo tanto, el despido de Ingeniero basado en su negativa a contestar el cuestionario es injustificado.\",\n  \"descarte_opciones\": {\n    \"A\": \"La prerrogativa del patrono de establecer normas de retención de empleo no es absoluta y debe respetar los derechos constitucionales de los empleados, como el derecho a la intimidad.\",\n    \"B\": \"El derecho a la intimidad protege a las personas frente a acciones de entidades privadas, no solo públicas. La Constitución de Puerto Rico y la jurisprudencia han extendido esta protección a las relaciones entre particulares en ciertos contextos.\",\n    \"C\": \"Aunque el debido proceso es un derecho fundamental, en este caso, la cuestión se centra más directamente en la violación del derecho a la intimidad. El debido proceso está más relacionado con procedimientos justos y equitativos en la aplicación de las leyes y reglamentos.\"\n  }\n}\n```",
+      "justificacion": "La Constitución del Estado Libre Asociado de Puerto Rico, en su Artículo II, Sección 8, garantiza el derecho a la intimidad. La jurisprudencia puertorriqueña ha reconocido que este derecho protege a las personas de injerencias injustificadas en su vida privada. En este caso, Farmacéutica, Inc. violó el derecho a la intimidad de Ingeniero al requerirle información sobre su vida sexual, la cual no guarda relación con sus funciones laborales. Por lo tanto, el despido de Ingeniero basado en su negativa a contestar el cuestionario es injustificado.",
+      "descarte_opciones": {
+        "A": "La prerrogativa del patrono de establecer normas de retención de empleo no es absoluta y debe respetar los derechos constitucionales de los empleados, como el derecho a la intimidad.",
+        "B": "El derecho a la intimidad protege a las personas frente a acciones de entidades privadas, no solo públicas. La Constitución de Puerto Rico y la jurisprudencia han extendido esta protección a las relaciones entre particulares en ciertos contextos.",
+        "C": "Aunque el debido proceso es un derecho fundamental, en este caso, la cuestión se centra más directamente en la violación del derecho a la intimidad. El debido proceso está más relacionado con procedimientos justos y equitativos en la aplicación de las leyes y reglamentos."
+      },
+      "parse_error": null,
+      "coins_used": 3.93,
+      "tokens_used": 837,
+      "timestamp": "2026-04-04T14:53:21.922692",
+      "error": null
+    },
+    "40": {
+      "question_id": 40,
+      "question_number": "40",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Novio y Novia otorgaron una escritura de capitulaciones matrimoniales dos meses antes de casarse. Una semana antes de la celebración del matrimonio, decidieron modificar uno de los términos acordados en las capitulaciones relacionado con una propiedad inmueble libre de cargas y gravámenes. Esta modificación fue recogida en un afidávit ante Noel Notario el cual fue unido a la escritura de capitulaciones matrimoniales. Indique si el acuerdo de modificación de las capitulaciones matrimoniales era válido y por qué.",
+      "options": {
+        "A": "Sí, porque fue realizado antes de que se celebrara el matrimonio.",
+        "B": "Sí, porque constaba en un documento jurado ante notario.",
+        "C": "No, porque los acuerdos prenupciales no pueden ser modificados.",
+        "D": "No, porque no constaba en una escritura pública."
+      },
+      "expected_answer": "D",
+      "parsed_answer": "D",
+      "is_correct": true,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"D\",\n  \"justificacion\": \"Según el Código Civil de Puerto Rico, las capitulaciones matrimoniales y sus modificaciones deben constar en escritura pública para ser válidas (31 LPRA § 282, 283 y 284). La modificación realizada mediante afidávit ante notario no cumple con este requisito, por lo que no es válida.\",\n  \"descarte_opciones\": {\n    \"A\": \"La fecha en que se realizó la modificación (antes de la celebración del matrimonio) no es relevante para su validez, ya que el requisito es la forma en que se documenta.\",\n    \"B\": \"Aunque el acuerdo conste en un documento jurado ante notario, no cumple con el requisito de constar en escritura pública establecido por la ley para las capitulaciones matrimoniales y sus modificaciones.\",\n    \"C\": \"La ley no establece que los acuerdos prenupciales no puedan ser modificados, sino que establece el procedimiento para hacerlo válidamente, que es mediante escritura pública.\"\n  }\n}\n```",
+      "justificacion": "Según el Código Civil de Puerto Rico, las capitulaciones matrimoniales y sus modificaciones deben constar en escritura pública para ser válidas (31 LPRA § 282, 283 y 284). La modificación realizada mediante afidávit ante notario no cumple con este requisito, por lo que no es válida.",
+      "descarte_opciones": {
+        "A": "La fecha en que se realizó la modificación (antes de la celebración del matrimonio) no es relevante para su validez, ya que el requisito es la forma en que se documenta.",
+        "B": "Aunque el acuerdo conste en un documento jurado ante notario, no cumple con el requisito de constar en escritura pública establecido por la ley para las capitulaciones matrimoniales y sus modificaciones.",
+        "C": "La ley no establece que los acuerdos prenupciales no puedan ser modificados, sino que establece el procedimiento para hacerlo válidamente, que es mediante escritura pública."
+      },
+      "parse_error": null,
+      "coins_used": 2.73,
+      "tokens_used": 606,
+      "timestamp": "2026-04-04T14:53:28.659969",
+      "error": null
+    },
+    "41": {
+      "question_id": 41,
+      "question_number": "41",
+      "country": "puertorico",
+      "model": "meta-llama/llama-4-maverick",
+      "statement": "Propiedades, Inc. acordó venderle un inmueble a Carlos Comprador por conducto de uno de sus oficiales, Pablo Presidente, quien, además, era accionista minoritario de Propiedades, Inc. Para ello, Propiedades, Inc. suscribió ante un notario una resolución corporativa en la que autorizaba a Presidente a representarla en dicho negocio jurídico. Presidente y Comprador acudieron a Noelia Notaria, hermana de la madre de Presidente, para que autorizara la escritura de compraventa. Presidente entregó a Notaria la resolución corporativa. Luego de revisar la resolución, Notaria procedió a la autorización. Indique si Notaría podía autorizar la escritura y Por qué.",
+      "options": {
+        "A": "Sí, porque, aunque Notaria es pariente de Presidente, este compareció al otorgamiento en calidad representativa.",
+        "B": "Sí, porque, aunque Notaría es pariente de Presidente, el parentesco está en el grado permitido por el ordenamiento.",
+        "C": "No, porque Notaria es pariente de Presidente en el tercer grado de consanguinidad.",
+        "D": "No, porque Notaria es pariente de Presidente y la escritura contenía disposiciones a favor de él."
+      },
+      "expected_answer": "A",
+      "parsed_answer": "C",
+      "is_correct": false,
+      "raw_response": "```json\n{\n  \"respuesta_correcta\": \"C\",\n  \"justificacion\": \"Según el artículo 11 de la Ley del Notariado de Puerto Rico (Ley Núm. 75 de 2 de junio de 1987, según enmendada), un notario no puede autorizar documentos en los que intervengan parientes dentro del tercer grado de consanguinidad o afinidad o segundo de afinidad. En este caso, Notaria es tía de Presidente, lo que la coloca dentro del tercer grado de consanguinidad, estando así inhabilitada para autorizar la escritura de compraventa.\",\n  \"descarte_opciones\": {\n    \"A\": \"La calidad representativa de Presidente no elimina el impedimento por parentesco con Notaria.\",\n    \"B\": \"El parentesco entre Notaria y Presidente está dentro del tercer grado de consanguinidad, lo que está prohibido.\",\n    \"D\": \"Aunque el parentesco entre Notaria y Presidente es relevante, la razón principal para la inhabilidad de Notaria no es que la escritura contuviera disposiciones a favor de él, sino el parentesco en sí mismo.\"\n  }\n}\n```",
+      "justificacion": "Según el artículo 11 de la Ley del Notariado de Puerto Rico (Ley Núm. 75 de 2 de junio de 1987, según enmendada), un notario no puede autorizar documentos en los que intervengan parientes dentro del tercer grado de consanguinidad o afinidad o segundo de afinidad. En este caso, Notaria es tía de Presidente, lo que la coloca dentro del tercer grado de consanguinidad, estando así inhabilitada para autorizar la escritura de compraventa.",
+      "descarte_opciones": {
+        "A": "La calidad representativa de Presidente no elimina el impedimento por parentesco con Notaria.",
+        "B": "El parentesco entre Notaria y Presidente está dentro del tercer grado de consanguinidad, lo que está prohibido.",
+        "D": "Aunque el parentesco entre Notaria y Presidente es relevante, la razón principal para la inhabilidad de Notaria no es que la escritura contuviera disposiciones a favor de él, sino el parentesco en sí mismo."
+      },
+      "parse_error": null,
+      "coins_used": 3.07,
+      "tokens_used": 693,
+      "timestamp": "2026-04-04T14:53:35.355606",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "paper_id": "NeurIPS-2023-legalbench-a-collaboratively-built-benchmark-for-measuring-legal-reasoning-in-large-language-models-Paper-Datasets_and_Benchmarks",
+  "title": "LEGALBENCH: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
+  "year": 2023,
+  "venue": "NeurIPS 2023 Track on Datasets and Benchmarks",
+  "authors": [
+    "Neel Guha",
+    "Julian Nyarko",
+    "Daniel E. Ho",
+    "Christopher Ré",
+    "Adam Chilton",
+    "Aditya Narayana",
+    "Alex Chohlas-Wood",
+    "Austin Peters",
+    "Brandon Waldon",
+    "Daniel N. Rockmore",
+    "Diego Zambrano",
+    "Dmitry Talisman",
+    "Enam Hoque",
+    "Faiz Surani",
+    "Frank Fagan",
+    "Galit Sarfaty",
+    "Gregory M. Dickinson",
+    "Haggai Porat",
+    "Jason Hegland",
+    "Jessica Wu",
+    "Joe Nudell",
+    "Joel Niklaus",
+    "John Nay",
+    "Jonathan H. Choi",
+    "Kevin Tobia",
+    "Margaret Hagan",
+    "Megan Ma",
+    "Michael Livermore",
+    "Nikon Rasumov-Rahe",
+    "Nils Holzenberger",
+    "Noam Kolt",
+    "Peter Henderson",
+    "Sean Rehaag",
+    "Sharad Goel",
+    "Shang Gao",
+    "Spencer Williams",
+    "Sunny Gandhi",
+    "Tom Zur",
+    "Varun Iyer",
+    "Zehua Li"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "LEGALBENCH",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "A mixed legal reasoning benchmark of 162 tasks including binary classification, multiple-choice, open-generation, and question-answer formats; tasks cover issue-spotting, rule-recall, rule-application, rule-conclusion, interpretation, and rhetorical-understanding.",
+    "size": {
+      "total_instances": null,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "mixed",
+    "language": [
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States"
+    ],
+    "legal_tradition": "common law",
+    "geographic_region": "North America",
+    "specific_legislation": "Mixed U.S. legal sources including federal and state law, contracts, merger agreements, statutory text, civil procedure rules, and judicial opinions"
+  },
+  "fields_of_law": [
+    "Contract Law",
+    "Corporate Law",
+    "Procedural Law",
+    "Administrative Law",
+    "Other (specify)",
+    "Civil/Tort Law"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Issue-spotting, rule-recall, rule-application, rule-conclusion, interpretation of legal text, and rhetorical-understanding of legal argumentation"
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": true,
+    "dominant_type": "Mixed",
+    "notes": "Benchmark contains 35 multiple-choice tasks, 7 open-generation tasks, 112 binary classification tasks, and 8 multi-class/multi-label tasks. Rule-application evaluation explicitly asks models to explain reasoning and is graded for correctness and analysis."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "lawyers",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "GPT-3.5 (text-davinci-003)",
+    "GPT-4",
+    "Claude-1 (v1.3)",
+    "Incite-Instruct-7B",
+    "Incite-Base-7B",
+    "Incite-Instruct-3B",
+    "OPT-2.7B",
+    "OPT-6.7B",
+    "OPT-13B",
+    "Falcon-7B-Instruct",
+    "MPT-7B-8k-Instruct",
+    "Vicuna-7B-16k",
+    "Vicuna-13B-16k",
+    "Flan-T5-XL",
+    "Flan-T5-XXL",
+    "LLaMA-2-7B",
+    "LLaMA-2-13B",
+    "WizardLM-13B",
+    "BLOOM-3B",
+    "BLOOM-7B"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "GPT-4 achieved average scores of 82.9 (issue-spotting), 59.2 (rule-recall), 89.9 (rule-conclusion), 75.2 (interpretation), and 79.4 (rhetorical-understanding); on rule-application, GPT-4 scored 82.2 correctness and 79.7 analysis."
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces LEGALBENCH, an open-source collaboratively built benchmark of 162 legal reasoning tasks drawn from 36 data sources and organized into six reasoning categories: issue-spotting, rule-recall, rule-application, rule-conclusion, interpretation, and rhetorical-understanding. It also proposes a legal reasoning typology grounded in legal practice frameworks such as IRAC to make LLM evaluation interpretable to legal professionals. Finally, it evaluates 20 commercial and open-source LLMs on the benchmark and shows how LEGALBENCH supports deeper analyses of model behavior and prompt engineering in legal settings.",
+  "limitations_and_gaps": "The benchmark is limited to English-language tasks and is skewed toward American law, especially contracts and civil matters, reducing generalizability to other jurisdictions and legal traditions. The current tasks largely avoid long-document settings due to context-window constraints and focus on problems with objectively correct answers, so they do not capture ambiguous legal reasoning where reasonable minds may differ. In addition, IRAC-related capabilities are evaluated independently rather than in multi-hop end-to-end legal analysis over the same fact pattern."
+}

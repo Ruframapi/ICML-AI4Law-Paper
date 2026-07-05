@@ -1,0 +1,106 @@
+{
+  "paper_id": "MAUD An Expert-Annotated Legal NLP Dataset for Merger Agreement Understanding",
+  "title": "MAUD: An Expert-Annotated Legal NLP Dataset for Merger Agreement Understanding",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+    "Steven H. Wang",
+    "Antoine Scardigli",
+    "Leonard Tang",
+    "Wei Chen",
+    "Dimitry Levkin",
+    "Anya Chen",
+    "Spencer Ball",
+    "Thomas Woodside",
+    "Oliver Zhang",
+    "Dan Hendrycks"
+  ],
+  "paper_classification": {
+    "paper_type": "dataset",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "MAUD",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Expert-annotated multiple-choice reading comprehension over merger agreement deal point texts; some questions are multi-label but cast as binary multiple-choice question-answer pairs, increasing 92 questions to 144 effective binary tasks.",
+    "size": {
+      "total_instances": 39231,
+      "train": 25827,
+      "dev": 6753,
+      "test": 6651
+    },
+    "source_material": "contracts",
+    "language": [
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States"
+    ],
+    "legal_tradition": "common law",
+    "geographic_region": "North America",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Contract Law",
+    "Corporate Law"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Legal reading comprehension for merger agreement understanding; appendix also includes a deal point extraction benchmark."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": true,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": true,
+    "dominant_type": "Type A – Closed MCQ",
+    "notes": "Primary task uses predefined answer options per question. Several originally multilabel questions are converted into binary multiple-choice question-answer pairs for modeling uniformity."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "lawyers",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "BERT-base",
+    "RoBERTa-base",
+    "LegalBERT-base",
+    "DeBERTa-v3-base",
+    "BigBird-base"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "BERT-base, RoBERTa-base, LegalBERT-base, DeBERTa-v3-base, BigBird-base",
+    "proposed_system_name": null,
+    "best_reported_metric": "AUPR=57.8% overall on MAUD test set with single-task BigBird-base"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces MAUD, a large expert-annotated legal reading comprehension dataset for merger agreement understanding based on the American Bar Association’s 2021 Public Target Deal Points Study. MAUD contains 39,231 question-answer examples and 47,457 total annotations derived from 151 public merger agreements, covering 92 deal point questions across seven categories. The authors also provide benchmark results using fine-tuned Transformer models and show that while performance is promising, major challenges remain on harder categories such as Material Adverse Effect, Conditions to Closing, and Deal Protection provisions.",
+  "limitations_and_gaps": "The dataset is limited to English-language public merger agreements involving mostly U.S. public target acquisitions over $200 million, so models may generalize poorly to private-company deals, smaller transactions, or other jurisdictions. MAUD does not fully address the upstream extraction task in the main paper, although an appendix releases extraction data and a preliminary baseline. The predefined deal point questions and answers do not cover all issues relevant to merger agreement review, and the authors did not retain records needed to compute inter-annotator agreement metrics."
+}

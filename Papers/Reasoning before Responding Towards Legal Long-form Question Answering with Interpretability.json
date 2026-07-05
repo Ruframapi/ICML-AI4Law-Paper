@@ -1,0 +1,111 @@
+{
+  "paper_id": "Reasoning before Responding Towards Legal Long-form Question Answering with Interpretability",
+  "title": "\"Reasoning before Responding\": Towards Legal Long-form Question Answering with Interpretability",
+  "year": 2024,
+  "venue": "CIKM '24: The 33rd ACM International Conference on Information and Knowledge Management",
+  "authors": [
+    "Utkarsh Ujwal",
+    "Sai Sri Harsha Surampudi",
+    "Sayantan Mitra",
+    "Tulika Saha"
+  ],
+  "paper_classification": {
+    "paper_type": "dataset",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "Legal-LFQA (L2FQA)",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Case-based long-form legal QA with four attributes: Context, Question, Reasoning, and Answer; reasoning follows an IRAC-style legal reasoning framework. Answers are open-ended free text, with many questions exhibiting binary yes/no style openings but requiring elaborated responses.",
+    "size": {
+      "total_instances": 18000,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "case law",
+    "language": [
+      "en"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [],
+    "legal_tradition": "common law",
+    "geographic_region": "North America",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Civil/Tort Law",
+    "Procedural Law",
+    "Contract Law",
+    "Tax Law",
+    "Immigration Law",
+    "Privacy Law",
+    "Other (Insurance Law)",
+    "Other (Land Use Regulation)",
+    "Other (Employment Discrimination)",
+    "Other (Bankruptcy)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Long-form question answering with interpretability via intermediate legal reasoning generation"
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": true,
+    "dominant_type": "Mixed",
+    "notes": "The task is primarily long-form open-ended QA with explicit legal reasoning chains; many answers begin with 'Yes' or 'No', indicating a substantial binary-question component."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "annotators with legal training",
+    "validation_method": "expert review",
+    "iaa_score": "Kappa=0.78 for dataset quality evaluation; Kappa=0.72 for model human evaluation"
+  },
+  "models_evaluated": [
+    "GPT-J",
+    "LexGPT-0.1",
+    "GPT-Neo",
+    "Dolly-v2-7b",
+    "TinyLlama",
+    "MobiLlama",
+    "GPT-3.5-turbo",
+    "all-MiniLM-L6-v2",
+    "Vectara Hallucination Evaluation Model"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "GPT-J; LexGPT-0.1; GPT-Neo; Dolly-v2-7b; TinyLlama; MobiLlama",
+    "proposed_system_name": null,
+    "best_reported_metric": "Dolly-v2-7b fine-tuned with reasoning: ROUGE-1 F1=0.5600, ROUGE-2 F1=0.4420, ROUGE-L F1=0.5349, BERTScore F1=0.8379"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces Legal-LFQA (L2FQA), a semi-synthetic English legal long-form question answering dataset of 18,000 instances built from CaseHold case-law prompts and augmented with intermediate legal reasoning using an IRAC-style structure. It benchmarks multiple general-purpose and legal-domain LLMs under fine-tuning and in-context learning settings, showing that incorporating legal reasoning before answer generation improves automated metrics, human judgments, and reduces hallucination. The work also provides qualitative and quantitative validation of the dataset through expert evaluation and NLI-based coherence analysis.",
+  "limitations_and_gaps": "The dataset is semi-synthetic and generated using a single LLM, so it may not fully capture the complexity of real-world legal cases and questions. The authors note that broader studies with more LLMs and sources are needed, and that generated responses still have room for improvement in legal accuracy, answer clarity, and depth of reasoning. Jurisdictional coverage is not explicitly diversified across countries, and experiments were constrained by model context limits, preventing larger few-shot settings."
+}

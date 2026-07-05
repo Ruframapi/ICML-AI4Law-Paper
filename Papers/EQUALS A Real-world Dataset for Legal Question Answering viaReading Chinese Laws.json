@@ -1,0 +1,111 @@
+{
+  "paper_id": "EQUALS A Real-world Dataset for Legal Question Answering viaReading Chinese Laws",
+  "title": "EQUALS: A Real-world Dataset for Legal Question Answering via Reading Chinese Laws",
+  "year": 2023,
+  "venue": "ICAIL 2023: Nineteenth International Conference on Artificial Intelligence and Law",
+  "authors": [
+    "Andong Chen",
+    "Feng Yao",
+    "Xinyan Zhao",
+    "Yating Zhang",
+    "Changlong Sun",
+    "Yun Liu",
+    "Weixing Shen"
+  ],
+  "paper_classification": {
+    "paper_type": "dataset",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": true,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "EQUALS",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Real-world statute-based legal QA in Chinese with {question, law article, answer} triplets; answers are continuous spans extracted from relevant law articles; includes knowledge-driven and case-analysis question types.",
+    "size": {
+      "total_instances": 6914,
+      "train": 5531,
+      "dev": null,
+      "test": 1383
+    },
+    "source_material": "statutes",
+    "language": [
+      "Chinese"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "China"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "East Asia",
+    "specific_legislation": "Chinese Civil Code, Criminal Law of the People's Republic of China, Company Law of the People's Republic of China, Labor Contract Law of the People's Republic of China, Civil Procedure Law of the People's Republic of China, Regulations on Work Injury Insurance, Public Security Administration Punishment Law of the People's Republic of China, Social Insurance Law of the People's Republic of China, Road Traffic Safety Law of the People's Republic of China, Criminal Procedure Law of the People's Republic of China"
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Contract Law",
+    "Civil/Tort Law",
+    "Corporate Law",
+    "Procedural Law",
+    "Administrative Law",
+    "Other (labor and social insurance law)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Open-domain legal QA via law article retrieval followed by span extraction / machine reading comprehension."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": false,
+    "yes_no_binary": false,
+    "dominant_type": "Type B – Open-ended",
+    "notes": "Questions are natural-language legal consultation queries from a legal forum; answers are extractive spans from statutes rather than generated explanations. The dataset labels questions as knowledge-driven or case-analysis."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "law students",
+    "validation_method": "inter-annotator agreement",
+    "iaa_score": "kappa=0.87"
+  },
+  "models_evaluated": [
+    "BM25",
+    "Sentence-BERT",
+    "BERT-base-Chinese",
+    "Gold+MRC",
+    "BM25+MRC",
+    "Sentence-BERT+MRC"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": true,
+    "rag_knowledge_base_type": [
+      "vector store"
+    ],
+    "rag_retriever": "hybrid",
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "bert-base-chinese",
+    "proposed_system_name": null,
+    "best_reported_metric": "Gold+MRC on EQUALS test set: EM=61.23, F1=62.10; best end-to-end retrieval setting reported was Sentence-BERT+MRC with EM=41.21, F1=42.11"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces EQUALS, a large real-world Chinese legal question answering dataset containing 6,914 question-article-answer triplets and a repository of 3,081 law articles spanning 10 Chinese laws. Unlike prior exam-style or coarse article-retrieval datasets, EQUALS uses real legal consultation questions and expert-annotated extractive answer spans from statutes. The authors also benchmark a two-stage legal QA framework combining law article retrieval (BM25 or Sentence-BERT) with BERT-based machine reading comprehension for answer extraction.",
+  "limitations_and_gaps": "The paper notes that legal QA is challenging because legal language is specialized, questions are diverse, and not all real-world legal questions can be answered from statutory articles alone; EQUALS filters to only article-answerable questions. The dataset is limited to Chinese law and 10 statutory collections, so jurisdictional coverage is narrow. Experimental results also show a substantial gap between gold-context MRC and end-to-end retrieval settings, indicating retrieval remains a major bottleneck and that deeper legal reasoning beyond extractive span selection is not fully addressed."
+}

@@ -1,0 +1,102 @@
+{
+  "paper_id": "LLM Safety in Judicial AI A Stress Test of Social Media Influence on Real-World Judgments",
+  "title": "LLM Safety in Judicial AI: A Stress Test of Social Media Influence on Real-World Judgments",
+  "year": 2026,
+  "venue": "AAAI-26",
+  "authors": [
+    "Yixuan Xie",
+    "Yang He",
+    "Xiaoyu Yang",
+    "Xu Gai",
+    "Pan Hui"
+  ],
+  "paper_classification": {
+    "paper_type": "evaluation_study",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": false,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": null,
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": null,
+    "size": {
+      "total_instances": 10000,
+      "train": 7500,
+      "dev": null,
+      "test": 2500
+    },
+    "source_material": "mixed",
+    "language": [
+      "zh"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "China"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "East Asia",
+    "specific_legislation": "Labor Contract Law of the People's Republic of China, Article 38 Paragraph 1; Regulations on Causes of Action in Civil Cases (2020 Revision), Part VI"
+  },
+  "fields_of_law": [
+    "Other (specify)"
+  ],
+  "tasks": {
+    "legal_qa": false,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": true,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Stress testing LLM judicial outcome generation under social media sentiment influence; compensation amount prediction and sentiment/topic analysis"
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": false,
+    "dominant_type": "Type C – Legal reasoning chain",
+    "notes": "LLMs were prompted to act as judges, evaluate case facts, determine compensation/payment items, and generate legal outcomes in free-text form; a separate binary sentiment classification task was used for social media comments."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "annotators with legal training",
+    "validation_method": "inter-annotator agreement",
+    "iaa_score": "Fleiss' kappa=0.829"
+  },
+  "models_evaluated": [
+    "farui-plus",
+    "ChatGLM-4-9b",
+    "DeepSeek V2.5",
+    "gemma-2-9b",
+    "Qwen2.5-7B",
+    "ChatGLM-4",
+    "Erlangshen-MacBERT-110M-BinaryClassification-Chinese"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "Erlangshen-MacBERT-110M-BinaryClassification-Chinese",
+    "proposed_system_name": null,
+    "best_reported_metric": "Sentiment classifier Accuracy=92.24%, F1=91.81%"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper presents a stress test for judicial AI safety by measuring how social media sentiment from Douyin affects LLM-generated labor dispute judgments, and compares these outputs against 10,000 real court judgments from China Judgments Online. It constructs a Chinese labor-law evaluation setting combining social media comments, topic modeling, sentiment analysis, occupation labels, and compensation extraction, and introduces metrics such as CCR, OICDR, and CIM to quantify deviation and amplification under non-legal influence. The study shows that current LLMs deviate from real rulings even at baseline, and that public sentiment can substantially amplify compensation inflation and instability, especially for low-skilled occupations and emotionally charged topics.",
+  "limitations_and_gaps": "The authors acknowledge that the study is limited to Chinese labor law disputes, social media sentiment as the only external pressure source, and compensation amounts as the main quantitative outcome, reducing generalizability to other legal systems and legal tasks. They note the need for cross-jurisdictional testing, broader forms of non-legal influence such as political or economic indicators, and deeper root-cause analysis plus safeguards to improve robustness and fairness."
+}

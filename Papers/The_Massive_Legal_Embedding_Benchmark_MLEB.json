@@ -1,0 +1,127 @@
+{
+  "paper_id": "The_Massive_Legal_Embedding_Benchmark_MLEB",
+  "title": "The Massive Legal Embedding Benchmark (MLEB)",
+  "year": 2025,
+  "venue": null,
+  "authors": [
+    "Umar Butler",
+    "Abdur-Rahman Butler",
+    "Adrian Lucas Malec"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "The Massive Legal Embedding Benchmark (MLEB)",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": "MLEB is a benchmark composed of 10 legal information retrieval evaluation sets spanning retrieval, zero-shot classification, and question answering. Some constituent datasets contain questions paired with relevant legal texts, but the benchmark as a whole is primarily for legal embedding evaluation rather than standalone QA.",
+    "size": {
+      "total_instances": 2280,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "mixed",
+    "language": [
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States",
+      "United Kingdom",
+      "European Union",
+      "Australia",
+      "Ireland",
+      "Singapore"
+    ],
+    "legal_tradition": "mixed",
+    "geographic_region": "Multilingual",
+    "specific_legislation": "EU GDPR"
+  },
+  "fields_of_law": [
+    "Contract Law",
+    "Administrative Law",
+    "Tax Law",
+    "Privacy Law",
+    "Corporate Law",
+    "Procedural Law",
+    "Other (judicial decisions and general legal information retrieval)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Zero-shot classification and embedding benchmarking across judicial, contractual, and regulatory retrieval tasks"
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": false,
+    "dominant_type": "Mixed",
+    "notes": "Queries include bar exam questions, Supreme Court questions, judicial catchwords, fact patterns, legislative long titles, and clause descriptions paired with relevant documents; emphasis is on retrieval relevance rather than answer generation."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "annotators with legal training",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "Kanon 2 Embedder",
+    "Voyage 3 Large",
+    "Voyage 3.5",
+    "Qwen3 Embedding 8B",
+    "Voyage 3.5 Lite",
+    "Qwen3 Embedding 4B",
+    "Gemini Embedding",
+    "Voyage Law 2",
+    "Text Embedding 3 Large",
+    "Jina Embeddings v4",
+    "Qwen3 Embedding 0.6B",
+    "EmbeddingGemma",
+    "Snowflake Arctic Embed L v2.0",
+    "Snowflake Arctic Embed M v2.0",
+    "Text Embedding 3 Small",
+    "Text Embedding Ada 002",
+    "Granite Embedding English R2",
+    "BGE M3",
+    "Mxbai Embed Large v1",
+    "E5 Large Instruct",
+    "Granite Embedding Small English R2"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": true,
+    "rag_knowledge_base_type": [
+      "vector store"
+    ],
+    "rag_retriever": "dense retrieval",
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "NDCG@10=86.03 on MLEB by Kanon 2 Embedder"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces MLEB, the largest open-source benchmark for legal embedding evaluation, consisting of ten datasets spanning six jurisdictions, multiple legal domains, and three task types: retrieval, zero-shot classification, and question answering. Seven of the ten datasets are newly constructed using expert annotations or expert-labeled source materials, including judicial, regulatory, legislative, and contractual resources. The authors also provide a reproducible evaluation framework and benchmark 21 embedding models, showing that legal domain-adapted embedding models outperform strong general-purpose models on legal retrieval.",
+  "limitations_and_gaps": "The authors note that they could not evaluate Cohere embedding models because the provider's terms prohibit benchmarking. They also acknowledge potential data leakage risks for some commercial API providers whose terms allow training on user data, potentially including benchmark queries. More broadly, the benchmark is English-language and excludes many non-English jurisdictions; while diverse relative to prior work, coverage is still limited to selected jurisdictions and retrieval-centered tasks rather than full downstream legal reasoning systems."
+}

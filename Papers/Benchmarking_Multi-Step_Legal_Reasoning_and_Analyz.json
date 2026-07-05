@@ -1,0 +1,117 @@
+{
+  "paper_id": "Benchmarking_Multi-Step_Legal_Reasoning_and_Analyz",
+  "title": "Benchmarking Multi-Step Legal Reasoning and Analyzing Chain-of-Thought Effects in Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+    "Wenhan Yu",
+    "Xinbo Lin",
+    "Lanxin Ni",
+    "Jinhua Cheng",
+    "Lei Sha"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": true,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "MSLR",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": "Benchmark centered on multi-step legal decision-making with expert IRAC reasoning traces extracted from official legal decisions rather than QA pairs.",
+    "size": {
+      "total_instances": 1389,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "court decisions",
+    "language": [
+      "Chinese"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "China"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "East Asia",
+    "specific_legislation": "Chinese securities law, criminal law, judicial interpretations, and regulatory provisions governing insider trading"
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Corporate Law",
+    "Administrative Law",
+    "Other (specify)"
+  ],
+  "tasks": {
+    "legal_qa": false,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Automatic structured annotation of legal reasoning traces; evaluation of chain-of-thought prompting strategies; LLM-as-a-judge assessment of reasoning quality"
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": false,
+    "dominant_type": "Type C – Legal reasoning chain",
+    "notes": "Models generate comprehensive legal analyses and conclusions with step-by-step IRAC-style reasoning; annotation task outputs structured JSON fields."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "legal scholars",
+    "validation_method": "inter-annotator agreement and expert review",
+    "iaa_score": "Krippendorff’s alpha=0.832"
+  },
+  "models_evaluated": [
+    "Llama3-8B-Chinese",
+    "Llama3.3-70B-Instruct",
+    "GLM4-9B",
+    "Qwen2.5-7B",
+    "Qwen2.5-72B",
+    "DeepSeek-V3",
+    "GPT-4",
+    "GPT-4o",
+    "AIE-51-8-Law",
+    "CleverLaw",
+    "Law-Justice",
+    "Lawyer-LLM",
+    "DeepSeek-R1-Distill-Qwen-1.5B",
+    "DeepSeek-R1-Distill-Qwen-7B",
+    "DeepSeek-R1-Distill-Llama-70B",
+    "QwQ-32B",
+    "DeepSeek-R1",
+    "o1-mini",
+    "o3-mini"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": "PPP annotation pipeline",
+    "best_reported_metric": "IRACRecall=72.49% by o1-mini under Standard Input; LLMScore=94.82 by DeepSeek-R1 under Standard Input; automatic annotation OverallAcc=77.43% by DeepSeek-V3"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces MSLR, described as the first Chinese benchmark for multi-step legal reasoning in legal decision-making, built from 1,389 official insider-trading decisions with nearly 60K step-level IRAC annotations. It also proposes a scalable Human-LLM collaborative PPP annotation pipeline and two reasoning-quality-oriented evaluation metrics, IRACRecall and LLMScore. Empirically, the paper shows that current LLMs remain far from saturated on this benchmark and that self-initiated chain-of-thought prompting tends to outperform human-designed CoT prompts in legal reasoning quality.",
+  "limitations_and_gaps": "The benchmark is limited to a single jurisdiction (China), one language (Chinese), and a narrow legal domain focused on insider trading, which constrains generalizability across legal systems and fields. The authors also show that even strong models achieve only modest alignment with expert reasoning traces, indicating substantial remaining difficulty in complex legal reasoning. They note practical constraints such as single-pass inference and limited few-shot experimentation due to long legal documents and API/computation cost."
+}

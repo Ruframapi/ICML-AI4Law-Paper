@@ -1,0 +1,139 @@
+{
+  "paper_id": "ILIA_2024_Ingles_020125_compressed",
+  "title": "ILIA 2024",
+  "year": 2024,
+  "venue": null,
+  "authors": [
+    "Álvaro Soto",
+    "Rodrigo Durán",
+    "Loreto Aravena",
+    "Cristina Flores",
+    "Soledad Cofré"
+  ],
+  "paper_classification": {
+    "paper_type": "guideline_or_report",
+    "has_technical_contribution": false,
+    "contribution_types": {
+      "introduces_dataset": false,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": true
+    }
+  },
+  "dataset_benchmark": {
+    "name": "Latin American Index of Artificial Intelligence (ILIA)",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": null,
+    "size": {
+      "total_instances": 19,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "mixed",
+    "language": [
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "Argentina",
+      "Bolivia",
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "Costa Rica",
+      "Cuba",
+      "Dominican Republic",
+      "Ecuador",
+      "El Salvador",
+      "Guatemala",
+      "Honduras",
+      "Jamaica",
+      "Mexico",
+      "Panama",
+      "Paraguay",
+      "Peru",
+      "Uruguay",
+      "Venezuela"
+    ],
+    "legal_tradition": "mixed",
+    "geographic_region": "Latin America",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Administrative Law",
+    "Privacy Law",
+    "Human Rights Law",
+    "Other (AI governance and regulation)"
+  ],
+  "tasks": {
+    "legal_qa": false,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Regional AI ecosystem benchmarking and policy/governance assessment across enabling factors, research-development-adoption, and governance."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": false,
+    "dominant_type": "Not specified",
+    "notes": "This is an index/report, not a QA dataset."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "legal scholars",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": null
+  },
+  "latin_america": {
+    "covers_latam": true,
+    "latam_countries": [
+      "Argentina",
+      "Bolivia",
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "Costa Rica",
+      "Cuba",
+      "Dominican Republic",
+      "Ecuador",
+      "El Salvador",
+      "Guatemala",
+      "Honduras",
+      "Jamaica",
+      "Mexico",
+      "Panama",
+      "Paraguay",
+      "Peru",
+      "Uruguay",
+      "Venezuela"
+    ],
+    "latam_languages": [
+      "Spanish",
+      "Portuguese",
+      "other"
+    ],
+    "latam_notes": "The report benchmarks AI readiness and governance across 19 Latin American and Caribbean countries using dimensions for Enabling Factors, Research/Development/Adoption, and Governance, and classifies countries as Pioneers, Adopters, or Explorers."
+  },
+  "key_contributions": "The report presents the 2024 edition of the Latin American Index of Artificial Intelligence (ILIA), a regional benchmark covering 19 countries and organizing 76 subindicators into three dimensions: Enabling Factors, Research/Development/Adoption, and Governance. It provides comparative scoring, methodological guidance, country profiles, and policy-oriented analysis of AI capacity, adoption, regulation, talent, infrastructure, and institutional readiness across Latin America and the Caribbean. It also highlights legislative and governance developments relevant to AI, including regulation and ethics initiatives in the region.",
+  "limitations_and_gaps": "The report notes methodological challenges including normalization choices, weighting, and handling missing values, with further details deferred to a methodological appendix. As a regional benchmark, it offers high-level comparative scores but requires granular subindicator analysis to fully understand country-specific strengths and weaknesses. It is not a legal NLP dataset or model evaluation study, and legal/regulatory coverage is broad rather than deeply focused on specific statutes or doctrinal legal tasks."
+}

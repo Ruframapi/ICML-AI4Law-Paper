@@ -1,0 +1,119 @@
+{
+  "paper_id": "DISC-LawLLM Fine-tuning Large Language Models for Intelligent Legal Services",
+  "title": "DISC-LawLLM: Fine-tuning Large Language Models for Intelligent Legal Services",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+    "Shengbin Yue",
+    "Wei Chen",
+    "Siyuan Wang",
+    "Bingxuan Li",
+    "Chenchen Shen",
+    "Shujun Liu",
+    "Yuxuan Zhou",
+    "Yao Xiao",
+    "Song Yun",
+    "Xuanjing Huang",
+    "Zhongyu Wei"
+  ],
+  "paper_classification": {
+    "paper_type": "system",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": true,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "DISC-Law-SFT; DISC-Law-Eval",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Mixed format: supervised fine-tuning data with pair and triplet instructions for legal QA and other legal tasks; benchmark includes single-answer and multi-answer multiple-choice questions from legal examinations plus open-ended short-answer legal Q&A cases.",
+    "size": {
+      "total_instances": 403000,
+      "train": null,
+      "dev": null,
+      "test": 2563
+    },
+    "source_material": "mixed",
+    "language": [
+      "Chinese"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "China"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "East Asia",
+    "specific_legislation": "Chinese Civil Code; Bidding Law of the People's Republic of China; Criminal Law; Labor Law; Special Provisions on Labor Protection of Female Employees"
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Contract Law",
+    "Constitutional Law",
+    "Administrative Law",
+    "Civil/Tort Law",
+    "Corporate Law",
+    "Procedural Law",
+    "Other (Patent Law, Copyright Law, Labor Law)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": true,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": true,
+    "legal_summarization": true,
+    "other": "case matching, document reading comprehension, legal examination assistance, legal event detection, legal element extraction, public opinion summarization"
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": true,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": false,
+    "dominant_type": "Mixed",
+    "notes": "Objective benchmark uses exam-style MCQs with single and multiple correct answers across difficulty levels; subjective benchmark uses short-answer legal questions evaluated for accuracy, completeness, and clarity; system training promotes legal syllogism and chain-of-thought style reasoning."
+  },
+  "expert_validation": {
+    "validated_by_experts": "not mentioned",
+    "expert_type": null,
+    "validation_method": null,
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "DISC-LawLLM",
+    "ChatGLM-6B",
+    "Baichuan-13B-Chat",
+    "Chinese-Alpaca2-13B",
+    "GPT-3.5-turbo",
+    "LexiLaw-6B",
+    "LaWGPT-7B",
+    "Lawyer-LLaMA-13B",
+    "ChatLaw-13B"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": true,
+    "rag_knowledge_base_type": [
+      "vector store"
+    ],
+    "rag_retriever": "dense retrieval",
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "Baichuan-13B-Base",
+    "proposed_system_name": "DISC-LawLLM",
+    "best_reported_metric": "Objective evaluation average accuracy 37.10; subjective evaluation average score 3.39"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper proposes DISC-LawLLM, a Chinese legal large language model for intelligent legal services, trained with legal-syllogism-based supervised fine-tuning and augmented with retrieval over an external legal knowledge base. It introduces DISC-Law-SFT, a 403K-instance instruction dataset spanning more than 10 legal tasks, and DISC-Law-Eval, a benchmark combining legal exam MCQs and subjective legal QA. Experiments show the system outperforms several general and legal-domain LLMs, including stronger performance than GPT-3.5-turbo on most objective legal evaluation subjects.",
+  "limitations_and_gaps": "The work is focused exclusively on the Chinese judicial and legal domain, limiting cross-jurisdictional generalization. The subjective evaluation relies on GPT-3.5 as an automatic judge rather than reported human expert validation, which may introduce evaluation bias despite use of ground truth references. The paper also notes the need for up-to-date external legal knowledge, implying that non-retrieval or outdated-model settings remain vulnerable to hallucination and legal knowledge drift."
+}

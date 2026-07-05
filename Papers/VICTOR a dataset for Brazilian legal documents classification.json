@@ -1,0 +1,105 @@
+{
+  "paper_id": "VICTOR a dataset for Brazilian legal documents classification",
+  "title": "VICTOR: a dataset for Brazilian legal documents classification",
+  "year": 2020,
+  "venue": "Proceedings of the 12th Conference on Language Resources and Evaluation (LREC 2020)",
+  "authors": [
+    "Pedro H. Luz de Araujo",
+    "Teofilo E. de Campos",
+    "Fabricio A. Braz",
+    "Nilton C. da Silva"
+  ],
+  "paper_classification": {
+    "paper_type": "dataset",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "VICTOR",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": null,
+    "size": {
+      "total_instances": 45532,
+      "train": 31872,
+      "dev": 6830,
+      "test": 6830
+    },
+    "source_material": "court decisions",
+    "language": [
+      "Portuguese"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "Brazil"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "Latin America",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Constitutional Law",
+    "Procedural Law"
+  ],
+  "tasks": {
+    "legal_qa": false,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Document type classification for legal documents and multi-label lawsuit theme assignment (General Repercussion themes)."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": false,
+    "dominant_type": "Not specified",
+    "notes": "This is not a QA dataset; it is a legal document classification corpus with single-label document type classification and multi-label theme assignment."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "annotators with legal training",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "Naïve Bayes",
+    "SVM with linear kernel",
+    "CNN",
+    "Bidirectional LSTM",
+    "Linear-chain CRF",
+    "XGBoost"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "Theme classification: XGBoost achieved weighted F1=90.72 and average F1=88.82 on MVic test set; document type classification: CNN+CRF achieved weighted F1=95.37 and average F1=75.05 on MVic test set."
+  },
+  "latin_america": {
+    "covers_latam": true,
+    "latam_countries": [
+      "Brazil"
+    ],
+    "latam_languages": [
+      "Portuguese"
+    ],
+    "latam_notes": "The dataset is built from Brazil's Supreme Court (STF) legal documents and targets Brazilian legal document classification tasks."
+  },
+  "key_contributions": "The paper introduces VICTOR, a large public dataset of Brazilian Supreme Court legal documents containing more than 45 thousand appeals, roughly 692 thousand documents, and about 4.6 million pages. It supports two tasks: document type classification and multi-label lawsuit theme assignment, and the authors provide benchmark results using bag-of-words models, CNNs, BiLSTMs, CRF post-processing, and XGBoost. They also analyze the sequential structure of lawsuits for document classification and test a domain-knowledge filtering hypothesis for theme classification.",
+  "limitations_and_gaps": "The dataset is restricted to a single jurisdiction and court level, namely Brazil's Supreme Court, which limits broader legal coverage. The authors note major challenges from noisy OCR/scanned PDFs, severe class imbalance, and the huge size of lawsuits, which makes some deep models difficult to apply. They also acknowledge that their CRF approach is simple, uses only low-dimensional page embeddings, and could be improved with end-to-end sequence modeling and richer representations."
+}

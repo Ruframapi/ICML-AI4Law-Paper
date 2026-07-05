@@ -1,0 +1,107 @@
+{
+  "paper_id": "Rabula A benchmark for evaluating LLMs in Brazilian Legal Tasks",
+  "title": "Rabula: A Benchmark for Evaluating LLMs in Brazilian Legal Tasks",
+  "year": 2025,
+  "venue": "Proceedings of the First Argument Mining and Empirical Legal Research Workshop (AMELR 2025)",
+  "authors": [
+    "Eduardo Caruso Barbosa Pacheco",
+    "Fernanda Mattar Suriani",
+    "Ricardo Ribeiro"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "Rabula",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Brazilian Bar Exam (OAB) based benchmark with 240 single-answer multiple-choice questions, 21 legal document selection tasks, 21 legal document drafting tasks, and 84 essay-style legal problem questions; open-ended tasks are graded against official binary rubric criteria.",
+    "size": {
+      "total_instances": 366,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "bar exams",
+    "language": [
+      "Portuguese"
+    ],
+    "availability": "not mentioned"
+  },
+  "jurisdiction": {
+    "countries": [
+      "Brazil"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "Latin America",
+    "specific_legislation": "Brazilian Federal Constitution of 1988 (example in grading criteria); benchmark is based on the Brazilian Bar Exam (OAB)"
+  },
+  "fields_of_law": [
+    "Constitutional Law",
+    "Administrative Law",
+    "Procedural Law",
+    "Other (multiple OAB legal specializations across seven subfields not individually enumerated)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "legal document selection; legal document drafting; LLM-as-judge evaluation of rubric compliance for bar-exam responses"
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": false,
+    "yes_no_binary": true,
+    "dominant_type": "Mixed",
+    "notes": "First-phase OAB uses single-answer MCQ; second-phase includes free-text essay and legal drafting tasks. Evaluation decomposes official grading rubrics into binary yes/no compliance checks per criterion."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "annotators with legal training",
+    "validation_method": "expert review; inter-annotator agreement",
+    "iaa_score": "Fleiss' kappa=0.789 for human agreement overall; essay task best evaluator Cohen's kappa=0.794 vs golden label; document writing best evaluator Cohen's kappa=0.643; humans on drafting Fleiss' kappa=0.762"
+  },
+  "models_evaluated": [
+    "gpt4o",
+    "gpt4o-mini",
+    "gpt4.1",
+    "gpt4.1-mini",
+    "Sabiá-3",
+    "Sabiazinho-3",
+    "gpto3-mini"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": "Rabula",
+    "best_reported_metric": "Best evaluator model (gpt4o) achieved Cohen's kappa=79.4 and accuracy=90.9 on essay-style rubric evaluation; benchmark comparison showed Sabiazinho-3 scoring 80.95 on discursive, 63.0 on document choice, 62.2 on document writing, and 62.72 on multiple choice."
+  },
+  "latin_america": {
+    "covers_latam": true,
+    "latam_countries": [
+      "Brazil"
+    ],
+    "latam_languages": [
+      "Portuguese"
+    ],
+    "latam_notes": "Focuses on Brazilian legal tasks and addresses the lack of Portuguese-language legal benchmarks in Latin America."
+  },
+  "key_contributions": "The paper introduces Rabula, a Brazilian legal benchmark built from the 2024 OAB bar exams and covering four tasks: multiple-choice answering, legal document selection, legal document drafting, and essay-style legal problem solving. It also proposes an LLM-as-a-judge evaluation protocol grounded in the official OAB binary grading rubrics and validates this protocol against three legal experts, finding substantial human–LLM agreement. As a case study, the benchmark compares gpt4o-mini and Sabiazinho-3, showing that model performance varies by both task and legal area.",
+  "limitations_and_gaps": "The benchmark is limited to the Brazilian legal system and Portuguese, so its conclusions may not generalize beyond this jurisdiction. The second-phase dataset is relatively small, with only 21 practical drafting cases and 84 discursive questions, and the authors note that document drafting is harder to evaluate reliably, with lower agreement between LLM judges and humans than for essay-style questions."
+}

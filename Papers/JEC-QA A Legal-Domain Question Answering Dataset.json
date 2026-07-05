@@ -1,0 +1,113 @@
+{
+  "paper_id": "JEC-QA A Legal-Domain Question Answering Dataset",
+  "title": "JEC-QA: A Legal-Domain Question Answering Dataset",
+  "year": 2020,
+  "venue": "AAAI Conference on Artificial Intelligence (AAAI-20)",
+  "authors": [
+    "Haoxi Zhong",
+    "Chaojun Xiao",
+    "Cunchao Tu",
+    "Tianyang Zhang",
+    "Zhiyuan Liu",
+    "Maosong Sun"
+  ],
+  "paper_classification": {
+    "paper_type": "dataset",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "JEC-QA",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Legal-domain multiple-choice QA from the National Judicial Examination of China; each question has 4 options; includes both single-answer and multi-answer questions; questions are labeled as knowledge-driven or case-analysis.",
+    "size": {
+      "total_instances": 26365,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "bar exams",
+    "language": [
+      "Chinese"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "China"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "East Asia",
+    "specific_legislation": "Chinese legal provisions; National Unified Legal Professional Qualification Examination Counseling Book; Criminal Law and Civil Law are explicitly mentioned"
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Civil/Tort Law",
+    "Constitutional Law",
+    "Administrative Law",
+    "Corporate Law",
+    "Procedural Law",
+    "Other (specify)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Open-domain legal question answering with retrieval plus answer selection over legal texts"
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": true,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": true,
+    "yes_no_binary": false,
+    "dominant_type": "Mixed",
+    "notes": "All questions are 4-option MCQs; includes both single-answer and multiple-answer settings, with knowledge-driven and case-analysis questions requiring multi-hop, multi-paragraph, concept, and numerical reasoning."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "annotators with legal training",
+    "validation_method": "Skilled humans labeled extra metadata such as question type and reasoning abilities; manual annotation was also used to assess retrieval quality on a sampled annotation set.",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "Co-matching",
+    "BERT (base Chinese pretrained)",
+    "SeaReader",
+    "Multi-Matching",
+    "CSA",
+    "CBM",
+    "DSQA",
+    "TextCNN",
+    "DPCNN"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": true,
+    "rag_knowledge_base_type": [
+      "relational DB"
+    ],
+    "rag_retriever": "BM25",
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "BERT",
+    "proposed_system_name": null,
+    "best_reported_metric": "Accuracy=28.63% on all questions (Multi-Matching); about 25% on KD-questions and 29% on CA-questions for the best models"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces JEC-QA, the largest legal-domain question answering dataset at the time, built from the National Judicial Examination of China and related preparation resources. It also provides a legal knowledge database and additional annotations for question type and required reasoning abilities. The authors benchmark several representative OpenQA and reading-comprehension models under a unified retrieval-plus-answering framework and show a large gap between machine performance and human performance.",
+  "limitations_and_gaps": "The authors show that existing models perform poorly because JEC-QA requires sophisticated legal concept understanding, numerical reasoning, multi-paragraph reading, and multi-hop reasoning. Retrieval quality is imperfect, especially for case-analysis questions, and current methods remain far below both skilled and unskilled human performance. Jurisdictional coverage is limited to Chinese law and the Chinese legal professional examination setting."
+}

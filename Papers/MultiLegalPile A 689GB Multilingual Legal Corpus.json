@@ -1,0 +1,177 @@
+{
+  "paper_id": "MultiLegalPile A 689GB Multilingual Legal Corpus",
+  "title": "MultiLegalPile: A 689GB Multilingual Legal Corpus",
+  "year": 2024,
+  "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL 2024)",
+  "authors": [
+    "Joel Niklaus",
+    "Veton Matoshi",
+    "Matthias Stürmer",
+    "Ilias Chalkidis",
+    "Daniel E. Ho"
+  ],
+  "paper_classification": {
+    "paper_type": "dataset",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": false,
+      "proposes_system": true,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "MULTILEGALPILE",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": null,
+    "size": {
+      "total_instances": null,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "mixed",
+    "language": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "et",
+      "fi",
+      "fr",
+      "ga",
+      "hr",
+      "hu",
+      "it",
+      "lt",
+      "lv",
+      "mt",
+      "nl",
+      "pl",
+      "pt",
+      "ro",
+      "sk",
+      "sl",
+      "sv"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States",
+      "Brazil",
+      "Germany",
+      "Greece",
+      "Switzerland",
+      "Romania",
+      "France",
+      "Italy",
+      "Spain",
+      "Portugal",
+      "Netherlands",
+      "Belgium",
+      "Austria",
+      "Ireland",
+      "Croatia",
+      "Hungary",
+      "Estonia",
+      "Latvia",
+      "Lithuania",
+      "Malta",
+      "Poland",
+      "Slovakia",
+      "Slovenia",
+      "Denmark",
+      "Finland",
+      "Sweden",
+      "Bulgaria",
+      "Czech Republic",
+      "European Union"
+    ],
+    "legal_tradition": "mixed",
+    "geographic_region": "Multilingual",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Contract Law",
+    "Human Rights Law",
+    "Administrative Law",
+    "Corporate Law",
+    "Procedural Law",
+    "Other (specify)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": true,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Domain-adaptive pretraining and evaluation on multilingual legal text classification, multi-label classification, and named entity recognition benchmarks."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": false,
+    "dominant_type": "Not specified",
+    "notes": "The introduced corpus is not a QA dataset. Evaluation includes CaseHOLD, a multiple-choice legal QA task with one correct answer out of five choices."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "annotators with legal training",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "MiniLM",
+    "DistilBERT",
+    "mDeBERTa-v3",
+    "XLM-R-base",
+    "XLM-R-large",
+    "Legal-XLM-R-base",
+    "Legal-XLM-R-large",
+    "Legal-XLM-LF-base",
+    "Legal-mono-R-base",
+    "Legal-en-R-base",
+    "Legal-en-R-large",
+    "TFIDF+SVM",
+    "BERT",
+    "DeBERTa",
+    "RoBERTa-base",
+    "RoBERTa-large",
+    "Longformer",
+    "BigBird",
+    "Legal-BERT",
+    "CaseLaw-BERT",
+    "NativeLegalBERT",
+    "NativeBERT"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "XLM-R",
+    "proposed_system_name": "LEGALXLMS",
+    "best_reported_metric": "LEXTREME final score: Legal-XLM-R-large = 59.5"
+  },
+  "latin_america": {
+    "covers_latam": true,
+    "latam_countries": [
+      "Brazil"
+    ],
+    "latam_languages": [
+      "Portuguese"
+    ],
+    "latam_notes": "The corpus and evaluation include Brazilian legal data; LEXTREME contains the Brazilian Court Decisions dataset and LeNER-Br."
+  },
+  "key_contributions": "The paper introduces MULTILEGALPILE, a 689GB multilingual legal corpus spanning 24 languages and 17 jurisdictions, assembled from native legal sources, Eurlex resources, filtered legal mC4, and Pile of Law. It also releases LEGALXLMS, including multilingual RoBERTa-style models, a legal Longformer, and 24 monolingual legal models pretrained on the corpus. The models are benchmarked on LEXTREME and LexGLUE, where the multilingual and English variants achieve new state-of-the-art results on multiple tasks.",
+  "limitations_and_gaps": "The authors acknowledge that the corpus is not complete across all possible legal sources, languages, and jurisdictions, and they focused mainly on 24 EU languages with English heavily represented due to Pile of Law. They did not perform deduplication, so some overlap may exist, especially with legal mC4. Due to limited compute, they could not pretrain a large generative model, and the work does not address generative legal reasoning tasks in depth."
+}

@@ -1,0 +1,110 @@
+{
+  "paper_id": "Swiss-Judgment-Prediction A Multilingual Legal Judgment Prediction Benchmark",
+  "title": "Swiss-Judgment-Prediction: A Multilingual Legal Judgment Prediction Benchmark",
+  "year": 2021,
+  "venue": "Natural Legal Language Processing Workshop 2021",
+  "authors": [
+    "Joel Niklaus",
+    "Ilias Chalkidis",
+    "Matthias Stürmer"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "Swiss-Judgment-Prediction",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": null,
+    "size": {
+      "total_instances": 85268,
+      "train": 596703,
+      "dev": 8208,
+      "test": 17357
+    },
+    "source_material": "court decisions",
+    "language": [
+      "German",
+      "French",
+      "Italian"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "Switzerland"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "Europe",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Administrative Law",
+    "Civil/Tort Law",
+    "Procedural Law",
+    "Other (social law)",
+    "Other (insurance law)",
+    "Other (public law)"
+  ],
+  "tasks": {
+    "legal_qa": false,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": true,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Benchmarking multilingual legal judgment prediction from the facts section of Swiss Federal Supreme Court decisions; analysis of robustness/fairness across year, legal area, text length, and canton of origin."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": true,
+    "dominant_type": "Not specified",
+    "notes": "The task is binary document classification of court decisions into approval vs dismissal, not question answering."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "judges",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "Majority baseline",
+    "Stratified baseline",
+    "Linear classifier with TF-IDF bag-of-words",
+    "Native BERT (German BERT)",
+    "Native BERT (CamemBERT for French)",
+    "Native BERT (UmBERTo for Italian)",
+    "Multilingual BERT",
+    "Long BERT",
+    "Hierarchical BERT with BiLSTM aggregation"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "BERT",
+    "proposed_system_name": null,
+    "best_reported_metric": "Macro-F1=70.2% on French test set with hierarchical NativeBERT; Macro-F1=68.5% on German test set with hierarchical NativeBERT"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": "Latin American jurisdictions are only mentioned as examples of court backlog, not as part of the dataset."
+  },
+  "key_contributions": "The paper introduces Swiss-Judgment-Prediction, a publicly released multilingual and diachronic benchmark of 85K Swiss Federal Supreme Court cases in German, French, and Italian, annotated for binary legal judgment prediction. It evaluates strong BERT-based baselines, including long-document variants that handle up to 2048 tokens, and shows that hierarchical BERT performs best in German and French. The paper also analyzes performance variation across publication year, legal area, text length, and canton of origin to support robustness and fairness studies in legal NLP.",
+  "limitations_and_gaps": "The benchmark simplifies the original ruling structure by converting multi-outcome and partial decisions into a binary approval/dismissal task and excluding inadmissible, write-off, and mixed-outcome cases, substantially reducing dataset size and legal complexity. Performance is much weaker for Italian because of limited training data, and the models only use the facts section rather than the considerations, making the task more realistic but also limiting available information. The authors also note challenges with long documents, potential room for better segmentation strategies, lack of legal-domain-pretrained models, and the need for future cross-lingual transfer and robustness methods."
+}

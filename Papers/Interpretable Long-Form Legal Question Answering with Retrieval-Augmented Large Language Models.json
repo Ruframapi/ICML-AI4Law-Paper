@@ -1,0 +1,109 @@
+{
+  "paper_id": "Interpretable Long-Form Legal Question Answering with Retrieval-Augmented Large Language Models",
+  "title": "Interpretable Long-Form Legal Question Answering with Retrieval-Augmented Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "authors": [
+    "Antoine Louis",
+    "Gijs van Dijck",
+    "Gerasimos Spanakis"
+  ],
+  "paper_classification": {
+    "paper_type": "system",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": true,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "LLeQA",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Long-form statutory legal question answering in French with expert-written free-text answers, references to relevant statutory articles, and paragraph-level rationales.",
+    "size": {
+      "total_instances": 1868,
+      "train": 1472,
+      "dev": 201,
+      "test": 195
+    },
+    "source_material": "statutes",
+    "language": [
+      "fr"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "Belgium"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "Europe",
+    "specific_legislation": "Belgian codes of law and additional Belgian laws, decrees, and ordinances"
+  },
+  "fields_of_law": [
+    "Administrative Law",
+    "Civil/Tort Law",
+    "Immigration Law",
+    "Privacy Law",
+    "Procedural Law",
+    "Other (housing, healthcare, family, work, money, justice)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Rationale extraction / interpretable justification generation for long-form legal QA"
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": false,
+    "dominant_type": "Type B – Open-ended",
+    "notes": "Questions are short, layperson-style legal inquiries; answers are comprehensive long-form free-text responses grounded in statutory provisions. Some questions concern permissions or obligations and may begin with yes/no-like formulations, but outputs are not binary."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "annotators with legal training",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "BM25",
+    "multilingual E5 BASE",
+    "multilingual E5 LARGE",
+    "CamemBERT BASE",
+    "Vicuna-7B",
+    "WizardLM-7B",
+    "TÜLU-7B",
+    "Guanaco-7B",
+    "gpt-3.5-turbo-0613"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": true,
+    "rag_knowledge_base_type": [
+      "vector store"
+    ],
+    "rag_retriever": "dense retrieval",
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "Vicuna-7B, WizardLM-7B, TÜLU-7B, Guanaco-7B",
+    "proposed_system_name": null,
+    "best_reported_metric": "Retriever: Recall@10=60.6±2.0 and MRR@10=60.0±1.4 on dev set with CamemBERT BASE; Generator: finetuned WizardLM achieved METEOR=20.4 on test set"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces LLeQA, a public expert-annotated French dataset for long-form legal question answering with 1,868 questions, detailed answers, references to relevant Belgian statutory provisions, and paragraph-level rationales over a corpus of 27,942 legal articles. It also presents and evaluates an interpretable retrieve-then-read pipeline that combines a dense retriever with instruction-tuned LLM readers using in-context learning and parameter-efficient finetuning. The work positions LLeQA as both a research dataset and a benchmark for legal LFQA, retrieval, and rationale extraction.",
+  "limitations_and_gaps": "The authors acknowledge that the retrieval component remains a major bottleneck, with fewer than half of relevant articles appearing in the top five results on average. They also note that the LLM readers frequently hallucinate facts and rationale markers despite producing fluent and topic-relevant answers, making the system unsafe for real-world deployment. Finally, they emphasize that automatic metrics such as METEOR and lexical overlap-based measures do not reliably reflect factual answer quality, and they leave human evaluation and improved grounding for future work."
+}

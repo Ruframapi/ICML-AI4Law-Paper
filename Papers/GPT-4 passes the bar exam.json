@@ -1,0 +1,113 @@
+{
+  "paper_id": "GPT-4 passes the bar exam",
+  "title": "GPT-4 passes the bar exam",
+  "year": 2024,
+  "venue": "Philosophical Transactions of the Royal Society A",
+  "authors": [
+    "Daniel Martin Katz",
+    "Michael James Bommarito",
+    "Shang Gao",
+    "Pablo Arredondo"
+  ],
+  "paper_classification": {
+    "paper_type": "evaluation_study",
+    "has_technical_contribution": false,
+    "contribution_types": {
+      "introduces_dataset": false,
+      "introduces_benchmark": false,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "Uniform Bar Examination (UBE)",
+    "dataset_role": "uses_existing",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Mixed-format bar exam benchmark: Multistate Bar Examination (200 single-answer multiple-choice questions), Multistate Essay Examination (6 open-ended essay questions), and Multistate Performance Test (2 task-based open-ended memo questions).",
+    "size": {
+      "total_instances": 208,
+      "train": null,
+      "dev": null,
+      "test": 208
+    },
+    "source_material": "bar exams",
+    "language": [
+      "English"
+    ],
+    "availability": "restricted"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States"
+    ],
+    "legal_tradition": "common law",
+    "geographic_region": "North America",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Contract Law",
+    "Constitutional Law",
+    "Corporate Law",
+    "Procedural Law",
+    "Civil/Tort Law",
+    "Other (Evidence)",
+    "Other (Real Property)",
+    "Other (Trusts and Estates)",
+    "Other (Family Law)",
+    "Other (Legal Ethics)",
+    "Other (Conflict of Laws)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Bar-exam performance evaluation across MCQ, essay writing, and performance-test memo drafting."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": false,
+    "dominant_type": "Mixed",
+    "notes": "The study evaluates both four-option single-answer MBE questions and open-ended MEE/MPT responses requiring issue spotting, rule application, and memo-style legal analysis."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "lawyers",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "GPT-4",
+    "CHAT-DAVINCI-003-ALPHA",
+    "TEXT-DAVINCI-003",
+    "TEXT-DAVINCI-001",
+    "TEXT-BABBAGE-001",
+    "TEXT-CURIE-001",
+    "TEXT-ADA-001",
+    "GPT-2"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "GPT-4 achieved 75.7% accuracy on the MBE and an estimated overall UBE score of 297 points."
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper experimentally evaluates GPT-4 in zero-shot settings on the full Uniform Bar Examination, including multiple-choice (MBE), essay (MEE), and performance-test (MPT) components, extending prior work that focused mainly on MBE. It shows that GPT-4 substantially outperforms prior GPT-family models and, under the authors' scoring methodology, achieves an estimated 297/400 overall score, above the passing threshold in all UBE jurisdictions. The study also provides subject-level analysis and qualitative comparisons of model outputs on open-ended legal writing tasks.",
+  "limitations_and_gaps": "The study is limited to the US Uniform Bar Examination and therefore has narrow jurisdictional coverage. MEE and MPT grading could not replicate NCBE's official scoring process and relied on expert review by the authors and peers, introducing subjectivity. The paper evaluates zero-shot performance only, uses a restricted existing exam set rather than a newly released benchmark, and notes that future work should examine topic-specific weaknesses, stronger prompting, retrieval-augmented methods, and comparisons with other foundation or domain-specific models."
+}

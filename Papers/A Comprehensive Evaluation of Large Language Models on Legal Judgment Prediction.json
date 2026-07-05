@@ -1,0 +1,104 @@
+{
+  "paper_id": "A Comprehensive Evaluation of Large Language Models on Legal Judgment Prediction",
+  "title": "A Comprehensive Evaluation of Large Language Models on Legal Judgment Prediction",
+  "year": 2023,
+  "venue": null,
+  "authors": [
+    "Ruihao Shui",
+    "Yixin Cao",
+    "Wang Xiang",
+    "Tat-Seng Chua"
+  ],
+  "paper_classification": {
+    "paper_type": "evaluation_study",
+    "has_technical_contribution": false,
+    "contribution_types": {
+      "introduces_dataset": false,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "CAIL",
+    "dataset_role": "uses_existing",
+    "is_qa_dataset": false,
+    "qa_format_notes": "The underlying dataset is a legal judgment prediction classification corpus of criminal case facts and charge labels. The paper evaluates LLMs under prompt settings that simulate open-ended and multiple-choice question formats, but the source dataset itself is not QA.",
+    "size": {
+      "total_instances": 1820,
+      "train": 1120,
+      "dev": 560,
+      "test": 560
+    },
+    "source_material": "court decisions",
+    "language": [
+      "Chinese"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "China"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "East Asia",
+    "specific_legislation": "Chinese criminal law"
+  },
+  "fields_of_law": [
+    "Criminal Law"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": true,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Charge classification from case facts; evaluation of LLM prompting with retrieved similar cases and label candidates"
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": false,
+    "yes_no_binary": true,
+    "dominant_type": "Mixed",
+    "notes": "The paper evaluates zero-shot/few-shot open-ended charge prediction and simplified multiple-choice settings using retrieved label candidates. A supplementary experiment also uses yes/no judgments over candidate charges derived from law articles."
+  },
+  "expert_validation": {
+    "validated_by_experts": false,
+    "expert_type": null,
+    "validation_method": null,
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "GPT-4-0314",
+    "gpt-3.5-turbo-0301 (ChatGPT)",
+    "Vicuna-13B",
+    "ChatGLM-6B",
+    "BLOOMZ-7B1-mt",
+    "BERT",
+    "XLM-RoBERTa",
+    "DeBERTa-v3-base"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": true,
+    "rag_knowledge_base_type": [
+      "vector store"
+    ],
+    "rag_retriever": "BM25",
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "BERT, XLM-RoBERTa, DeBERTa-v3-base",
+    "proposed_system_name": null,
+    "best_reported_metric": "Accuracy=74.46% on test set with GPT-4 under few-shot multi-choice prompting (4-shot); supervised BERT reaches 89.64% when fine-tuned on the full original CAIL training set"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper systematically evaluates large language models on legal judgment prediction using a practical benchmark built around four prompting settings: zero-shot/few-shot and open-ended/multi-choice, with or without retrieved similar cases and label candidates. It shows that similar cases and candidate labels substantially help LLMs recall domain knowledge for legal reasoning, and that stronger models like GPT-4 and ChatGPT benefit more from these signals than smaller open-source models. It also identifies a paradox where a strong IR system can outperform an LLM+IR pipeline because weaker LLMs fail to fully exploit retrieved legal evidence.",
+  "limitations_and_gaps": "The study relies on closed-source GPT-4 and ChatGPT versions whose availability is controlled by OpenAI and may change over time. It evaluates only a limited set of LLMs due to rapid model release cycles, and focuses on one Chinese criminal-law dataset rather than multiple jurisdictions or broader legal tasks. The authors also note that retrieval-based prompting does not fully solve legal reasoning limitations, and that supervised models can outperform LLMs when abundant in-domain training data is available."
+}

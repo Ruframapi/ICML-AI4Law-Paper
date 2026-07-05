@@ -1,0 +1,103 @@
+{
+  "paper_id": "When does pretraining help assessing self-supervised learning for law and the CaseHOLD dataset of 53,000+ legal holdings",
+  "title": "When Does Pretraining Help? Assessing Self-Supervised Learning for Law and the CaseHOLD Dataset of 53,000+ Legal Holdings",
+  "year": 2021,
+  "venue": "ICAIL '21: Eighteenth International Conference on Artificial Intelligence and Law",
+  "authors": [
+    "Lucia Zheng",
+    "Neel Guha",
+    "Brandon R. Anderson",
+    "Peter Henderson",
+    "Daniel E. Ho"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "CaseHOLD",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Case-based multiple-choice QA: given citing context and legal citation, select the correct holding statement from 5 options (1 correct + 4 semantically similar distractors).",
+    "size": {
+      "total_instances": 53137,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "case law",
+    "language": [
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States"
+    ],
+    "legal_tradition": "common law",
+    "geographic_region": "North America",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Contract Law",
+    "Civil/Tort Law",
+    "Procedural Law",
+    "Other (general U.S. case law holdings and precedent)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Holding identification from cited cases; evaluation of domain-specific pretraining for legal NLP across CaseHOLD, Overruling, and Terms of Service."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": false,
+    "dominant_type": "Type A – Closed MCQ",
+    "notes": "CaseHOLD is single-answer MCQ; auxiliary datasets used in evaluation are binary classification tasks."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "law students",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "BiLSTM",
+    "BERT base uncased",
+    "BERT(double)",
+    "Legal-BERT",
+    "CustomLegal-BERT"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "BERT base uncased",
+    "proposed_system_name": null,
+    "best_reported_metric": "CaseHOLD macro-F1=69.5% with CustomLegal-BERT"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces CaseHOLD, a new public benchmark of 53,137 multiple-choice legal QA instances built from U.S. case citations and holding statements, targeting the core legal task of identifying the relevant cited holding. It also evaluates when legal-domain pretraining helps by comparing BERT, extended general-domain pretraining, and two legal-domain pretrained variants, showing the largest gains on the most domain-specific and difficult task, especially for CustomLegal-BERT on CaseHOLD. Finally, it proposes a domain specificity score heuristic and analyzes factors such as train volume, prompt difficulty, and domain match in determining the value of domain-specific pretraining.",
+  "limitations_and_gaps": "The paper acknowledges that some gains on CaseHOLD may come from memorization of similar holdings or case-related cues seen during pretraining rather than deeper reasoning, and that BERT may also have seen some famous cases in Wikipedia. The prompt-difficulty and domain-match analyses were limited by the structure of the dataset and narrow variation within CaseHOLD, and the work is restricted to U.S. case law, leaving broader jurisdictional coverage and stronger tests of legal reasoning for future work."
+}

@@ -1,0 +1,113 @@
+{
+  "paper_id": "FairLex A Multilingual Benchmark for Evaluating Fairness in Legal Text Processing",
+  "title": "FairLex: A Multilingual Benchmark for Evaluating Fairness in Legal Text Processing",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+    "Ilias Chalkidis",
+    "Tommaso Pasini",
+    "Sheng Zhang",
+    "Letizia Tomada",
+    "Sebastian Felix Schwemer",
+    "Anders Søgaard"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": false,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "FairLex",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": null,
+    "size": {
+      "total_instances": 206262,
+      "train": 156100,
+      "dev": 22114,
+      "test": 28048
+    },
+    "source_material": "court decisions",
+    "language": [
+      "English",
+      "German",
+      "French",
+      "Italian",
+      "Chinese"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "Council of Europe",
+      "United States",
+      "Switzerland",
+      "China"
+    ],
+    "legal_tradition": "mixed",
+    "geographic_region": "Multilingual",
+    "specific_legislation": "European Convention on Human Rights (ECHR)"
+  },
+  "fields_of_law": [
+    "Human Rights Law",
+    "Criminal Law",
+    "Other (multidomain legal topic classification and Swiss federal case law areas including public, civil, social, and penal law)",
+    "Civil/Tort Law",
+    "Administrative Law",
+    "Procedural Law"
+  ],
+  "tasks": {
+    "legal_qa": false,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": true,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Fairness evaluation of pretrained language models and group-robust fine-tuning methods across legal text classification tasks, including issue area classification and crime severity prediction."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": false,
+    "dominant_type": "Not specified",
+    "notes": "The benchmark consists of legal document classification tasks rather than question-answer items."
+  },
+  "expert_validation": {
+    "validated_by_experts": "not mentioned",
+    "expert_type": null,
+    "validation_method": null,
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "hierarchical BERT-based model",
+    "MiniLMv2",
+    "RoBERTa",
+    "XLM-R",
+    "TF-IDF Bag-of-Words linear classifier"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "MiniLMv2 warm-started from distilled RoBERTa for English datasets and distilled XLM-R for multilingual/Chinese datasets",
+    "proposed_system_name": "FairLex",
+    "best_reported_metric": "mF1=80.8 for SCOTUS conservative direction group under ERM; mF1=83.4 for FSCS penal law group under ERM"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces FairLex, a multilingual legal fairness benchmark covering four datasets from the Council of Europe, the United States, Switzerland, and China, with five languages and multiple sensitive attributes such as gender, age, region, language, and legal area. It also releases four domain-specific pretrained transformer models and evaluates several group-robust fine-tuning methods, showing that substantial group disparities persist across many legal NLP settings. The paper further provides quantitative and qualitative analyses of disparity sources and highlights open challenges in building fair and robust legal NLP systems.",
+  "limitations_and_gaps": "The benchmark covers only a small fraction of legal applications, jurisdictions, and protected attributes, and is explicitly described as open-ended rather than comprehensive. Some protected attributes are automatically extracted or manually clustered, with simplifications such as binary gender that would be inappropriate in real-world deployment. The labels reflect judicial interpretations within specific jurisdictions and legal frameworks rather than universal ground truth, and the tested fairness-mitigation algorithms do not consistently improve fairness in realistic imbalanced and temporally shifting settings."
+}

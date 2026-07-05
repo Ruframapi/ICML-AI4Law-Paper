@@ -1,0 +1,104 @@
+{
+  "paper_id": "CAIL2018 A Large-Scale Legal Dataset for Judgment Prediction",
+  "title": "CAIL2018: A Large-Scale Legal Dataset for Judgment Prediction",
+  "year": 2018,
+  "venue": null,
+  "authors": [
+    "Chaojun Xiao",
+    "Haoxi Zhong",
+    "Zhipeng Guo",
+    "Cunchao Tu",
+    "Zhiyuan Liu",
+    "Maosong Sun",
+    "Yansong Feng",
+    "Xianpei Han",
+    "Zhen Hu",
+    "Heng Wang",
+    "Jianfeng Xu"
+  ],
+  "paper_classification": {
+    "paper_type": "dataset",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "CAIL2018",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": null,
+    "size": {
+      "total_instances": 2676075,
+      "train": 1710856,
+      "dev": null,
+      "test": 965219
+    },
+    "source_material": "court decisions",
+    "language": [
+      "Chinese"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "China"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "East Asia",
+    "specific_legislation": "Chinese Criminal Law"
+  },
+  "fields_of_law": [
+    "Criminal Law"
+  ],
+  "tasks": {
+    "legal_qa": false,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": true,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Multi-task prediction of applicable law articles, charges, and prison terms from fact descriptions."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": false,
+    "dominant_type": "Not specified",
+    "notes": "This is not a QA dataset; it is a legal judgment prediction/classification corpus."
+  },
+  "expert_validation": {
+    "validated_by_experts": "not mentioned",
+    "expert_type": null,
+    "validation_method": null,
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "TFIDF+SVM",
+    "FastText",
+    "CNN"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "Charges prediction: CNN achieved Accuracy=97.6% on the test set; Terms of penalty prediction: CNN achieved Accuracy=78.2%."
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces CAIL2018, the first large-scale publicly available Chinese dataset for legal judgment prediction, built from 2,676,075 criminal cases published by the Supreme People's Court of China. Each case includes fact descriptions paired with structured judgment outcomes: applicable law articles, charges, and prison terms. The authors also establish baseline results with TFIDF+SVM, FastText, and CNN, showing that despite high accuracy on frequent labels, legal judgment prediction remains challenging, especially under severe class imbalance and for prison-term prediction.",
+  "limitations_and_gaps": "The dataset is limited to Chinese criminal cases and excludes multi-defendant cases, which reduces realism for some scenarios. The label distribution is highly imbalanced, making low-frequency charges and law articles difficult to predict. Baseline results indicate that current methods still struggle, particularly on macro-precision/macro-recall and on prison term prediction."
+}

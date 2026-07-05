@@ -1,0 +1,105 @@
+{
+  "paper_id": "CUAD An Expert-Annotated NLP Dataset for",
+  "title": "CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review",
+  "year": 2021,
+  "venue": "NeurIPS 2021 Track on Datasets and Benchmarks",
+  "authors": [
+    "Dan Hendrycks",
+    "Collin Burns",
+    "Anya Chen",
+    "Spencer Ball"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "Contract Understanding Atticus Dataset (CUAD)",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": "The task is framed similarly to extractive question answering during modeling, where each label category is posed as a question and the model predicts start/end spans, but the dataset itself is a contract clause extraction dataset rather than a native QA corpus.",
+    "size": {
+      "total_instances": 510,
+      "train": 408,
+      "dev": null,
+      "test": 102
+    },
+    "source_material": "contracts",
+    "language": [
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States"
+    ],
+    "legal_tradition": "common law",
+    "geographic_region": "North America",
+    "specific_legislation": "SEC EDGAR-filed public contracts"
+  },
+  "fields_of_law": [
+    "Contract Law",
+    "Corporate Law"
+  ],
+  "tasks": {
+    "legal_qa": false,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Contract review and clause/span extraction across 41 legal label categories from long contracts."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": true,
+    "dominant_type": "Not specified",
+    "notes": "Primary task is extractive span prediction. Supplementary annotations include yes/no answers for some label categories, but these are not the paper's main evaluation target."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "annotators with legal training",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "BERT-base",
+    "BERT-large",
+    "ALBERT-base",
+    "ALBERT-large",
+    "ALBERT-xlarge",
+    "ALBERT-xxlarge",
+    "RoBERTa-base",
+    "RoBERTa-base+ContractsPretraining",
+    "RoBERTa-large",
+    "DeBERTa-xlarge"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "BERT, ALBERT, RoBERTa, and DeBERTa question-answering models",
+    "proposed_system_name": null,
+    "best_reported_metric": "DeBERTa-xlarge: Precision@80% Recall=44.0%, Precision@90% Recall=17.8%, AUPR=47.8%"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces CUAD, a publicly released expert-annotated benchmark for legal contract review containing 510 contracts, 13,101 labeled clauses, and 41 clause categories. It formulates contract review as a span extraction task over long contracts and evaluates multiple pretrained Transformer models, showing that performance depends strongly on both model design and training data scale. The work also highlights the value and cost of expert legal annotation and positions CUAD as a benchmark for specialized-domain NLP.",
+  "limitations_and_gaps": "The authors note that performance remains nascent, with substantial room for improvement overall and large variation across clause categories. The dataset is derived from U.S. SEC EDGAR contracts, which are more complex and heavily negotiated than general contracts, limiting broader representativeness and jurisdictional coverage. They also find that unlabeled contract pretraining provides only modest gains and that training data size is a major bottleneck."
+}

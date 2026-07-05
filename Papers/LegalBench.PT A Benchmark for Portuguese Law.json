@@ -1,0 +1,131 @@
+{
+  "paper_id": "LegalBench.PT A Benchmark for Portuguese Law",
+  "title": "LegalBench.PT: A Benchmark for Portuguese Law",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+    "Beatriz Canaverde",
+    "Telmo Pessoa Pires",
+    "Leonor Melo Ribeiro",
+    "André F. T. Martins"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "LegalBench.PT",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Synthetic legal QA benchmark for Portuguese law created from real law school exams; includes multiple-choice single-answer, cloze, case analysis MCQ, true/false, multiple-selection, and matching questions.",
+    "size": {
+      "total_instances": 4723,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "bar exams",
+    "language": [
+      "Portuguese"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "Portugal"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "Europe",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Contract Law",
+    "Constitutional Law",
+    "Administrative Law",
+    "Tax Law",
+    "Corporate Law",
+    "Procedural Law",
+    "Other (Environmental Law)",
+    "Other (Energy Law)",
+    "Other (Public Finance Law)",
+    "Other (Financial Law)",
+    "Other (Urban Planning Law)",
+    "Other (Family Law)",
+    "Other (Law of Obligations)",
+    "Other (Property Law)",
+    "Other (Succession Law)",
+    "Other (Commercial Law)",
+    "Other (Banking Law)",
+    "Other (Maritime Law)",
+    "Other (Securities Law)",
+    "Other (Transportation Law)",
+    "Other (Aviation Law)",
+    "Other (Insolvency Law)",
+    "Other (Private International Law)",
+    "Other (Labor Law)",
+    "Other (Competition Law)",
+    "Other (Public International Law)",
+    "Other (EU and Community Law)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Benchmarking LLM legal knowledge and practical application across Portuguese law subfields; bias analysis of model-generated benchmark data."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": true,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": true,
+    "dominant_type": "Mixed",
+    "notes": "Original source exams were long-form open-ended, but the released benchmark converts them into automatically gradable formats. Includes matching questions as well."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "lawyers",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "GPT-4o-2024-05-13",
+    "gpt-4o-mini-2024-07-18",
+    "claude-3-opus-20240229",
+    "claude-3-5-sonnet-20240620",
+    "Llama-3.1-8B-Instruct",
+    "Llama-3.1-70B-Instruct",
+    "Llama-3.1-405B-Instruct",
+    "Mixtral-8x7B"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "Overall weighted performance: GPT-4o 85.4% on LegalBench.PT"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [
+      "Portuguese"
+    ],
+    "latam_notes": "The benchmark is for European Portuguese and Portuguese law, not Latin American jurisdictions."
+  },
+  "key_contributions": "The paper introduces LegalBench.PT, the first comprehensive benchmark for evaluating LLMs on Portuguese law, built from 341 real law school exams and expanded into 4,723 automatically gradable questions across 31 legal areas. The authors develop a generation, filtering, and option-shuffling pipeline using GPT-4o, validate a subset with a practicing lawyer, and publicly release the dataset. They also benchmark major proprietary and open-source LLMs, analyze possible GPT-4o generation bias, and compare model performance against Portuguese lawyers on a sampled subset.",
+  "limitations_and_gaps": "The benchmark is synthetically generated and does not fully preserve the depth of the original long-form exam questions, especially reasoning and argumentation skills. The authors acknowledge noise in the dataset, including incorrect gold answers, ambiguous questions, suboptimal legal terminology, and uneven coverage across some legal subfields with very small sample sizes. They also note that some questions may be too easy and that broader expert review would be needed to improve reliability."
+}

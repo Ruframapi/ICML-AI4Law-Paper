@@ -1,0 +1,94 @@
+{
+  "paper_id": "PEARL A Rubric-Driven Multi-Metric Framework for LLM Evaluation",
+  "title": "PEARL: A Rubric-Driven Multi-Metric Framework for LLM Evaluation",
+  "year": 2025,
+  "venue": "Information",
+  "authors": [
+    "Catalin Anghel",
+    "Andreea Alexandra Anghel",
+    "Emilia Pecheanu",
+    "Marian Viorel Craciun",
+    "Adina Cocu",
+    "Cristian Niculita"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": false,
+      "introduces_benchmark": true,
+      "proposes_system": true,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "PEARL",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Evaluation uses curated education-aligned prompt sets including standard prompts, explanation prompts, dialectical prompts, paraphrase clusters, and repeat runs; outputs are open-ended free-text responses scored with technical, argumentative, and explanation rubrics.",
+    "size": {
+      "total_instances": 51,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "mixed",
+    "language": [
+      "English"
+    ],
+    "availability": "not mentioned"
+  },
+  "jurisdiction": {
+    "countries": [],
+    "legal_tradition": "not specified",
+    "geographic_region": "Multilingual",
+    "specific_legislation": null
+  },
+  "fields_of_law": [],
+  "tasks": {
+    "legal_qa": false,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "General LLM evaluation, explanation assessment, argumentative quality assessment, robustness to paraphrase, and dialectical reasoning evaluation in pedagogical/educational contexts."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": false,
+    "dominant_type": "Mixed",
+    "notes": "Prompts include open-ended response generation, explanation tasks, dialectical opinion-counterargument-synthesis sequences, and paraphrase robustness tests."
+  },
+  "expert_validation": {
+    "validated_by_experts": "not mentioned",
+    "expert_type": null,
+    "validation_method": null,
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "GPT-4",
+    "LLaMA3:instruct"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": "PEARL",
+    "best_reported_metric": null
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces PEARL, a rubric-driven multi-metric framework for evaluating LLMs using three specialized rubrics—Technical, Argumentative, and Explanation—and seven interpretable metrics: RWC, GWR, RMA, CS, WCS, EQI, and DPR. It operationalizes evaluation across 51 prompts and eight instruction-tuned open-weight LLMs, with outputs scored independently by GPT-4 and LLaMA3:instruct. The framework emphasizes explanation-aware, robustness-aware, and pedagogically meaningful assessment beyond token overlap or opaque pairwise preference methods.",
+  "limitations_and_gaps": "The paper notes mixed alignment with the GPT-4 proxy across metrics, indicating that not all PEARL dimensions track equally with model-based evaluator judgments. Reported group separations are interpreted as exploratory due to small sample sizes, and some analyses rely on model-based scorers rather than human expert validation. The framework is general-purpose rather than jurisdiction-specific and does not focus on legal domain coverage."
+}

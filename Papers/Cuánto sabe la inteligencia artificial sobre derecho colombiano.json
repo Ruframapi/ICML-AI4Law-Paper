@@ -1,0 +1,104 @@
+{
+  "paper_id": "Cuánto sabe la inteligencia artificial sobre derecho colombiano",
+  "title": "¿Cuánto sabe la inteligencia artificial sobre derecho colombiano?",
+  "year": 2024,
+  "venue": "Revista Científica General José María Córdova",
+  "authors": [
+    "Gabriel Andrés Arévalo-Robles",
+    "Omaira Castellanos-Cortés"
+  ],
+  "paper_classification": {
+    "paper_type": "evaluation_study",
+    "has_technical_contribution": false,
+    "contribution_types": {
+      "introduces_dataset": false,
+      "introduces_benchmark": false,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "Examen preparatorio único escrito de la Universidad Libre de Colombia",
+    "dataset_role": "uses_existing",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Preguntas de examen de derecho colombiano de opción múltiple con una sola respuesta correcta; se pidió además una breve explicación de la elección.",
+    "size": {
+      "total_instances": 237,
+      "train": null,
+      "dev": null,
+      "test": 237
+    },
+    "source_material": "bar exams",
+    "language": [
+      "Spanish"
+    ],
+    "availability": "not mentioned"
+  },
+  "jurisdiction": {
+    "countries": [
+      "Colombia"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "Latin America",
+    "specific_legislation": "Ley 1905 de 2018; Sentencia 323 de 2024 de la Corte Constitucional de Colombia"
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Procedural Law",
+    "Administrative Law",
+    "Constitutional Law",
+    "Other (Labor Law)",
+    "Other (Private Law)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Evaluación comparativa de modelos LLM sobre examen jurídico colombiano usando zero-shot learning."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": false,
+    "dominant_type": "Type A – Closed MCQ",
+    "notes": "Las preguntas podían ser conceptuales o casuísticas; aunque se solicitó una breve explicación, la tarea principal fue seleccionar una única opción correcta."
+  },
+  "expert_validation": {
+    "validated_by_experts": "not mentioned",
+    "expert_type": null,
+    "validation_method": null,
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "ChatGPT 3.5",
+    "ChatGPT 4.0",
+    "Gemini Pro"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "ChatGPT 4.0 promedio de respuestas correctas = 59.05%"
+  },
+  "latin_america": {
+    "covers_latam": true,
+    "latam_countries": [
+      "Colombia"
+    ],
+    "latam_languages": [
+      "Spanish"
+    ],
+    "latam_notes": "El estudio evalúa conocimiento jurídico en el contexto colombiano y discute implicaciones para práctica jurídica y educación legal en Colombia."
+  },
+  "key_contributions": "El artículo evalúa comparativamente ChatGPT 3.5, ChatGPT 4.0 y Gemini Pro en 237 preguntas del examen preparatorio único escrito de la Universidad Libre de Colombia, cubriendo cinco áreas del derecho. Encuentra que ChatGPT 4.0 logra el mejor rendimiento global, pero ningún modelo supera de forma aceptable el umbral práctico de precisión del 60 % en el promedio total. Además, aporta un análisis estadístico descriptivo, de correlación, varianza y consistencia para discutir el uso responsable de LLM en el ámbito jurídico colombiano.",
+  "limitations_and_gaps": "Los autores reconocen que ninguno de los modelos alcanza un nivel suficientemente confiable para aplicación práctica autónoma en derecho colombiano y que su entrenamiento parece limitado para esta jurisdicción. También señalan posibles problemas de consistencia y formulación del examen usado como instrumento de evaluación, además de variabilidad por áreas del derecho y restricciones de seguridad del modelo en preguntas penales. El estudio se limita a tres modelos y a un único examen universitario, sin ajuste fino, sin benchmark público estandarizado y sin validación experta adicional de las respuestas."
+}

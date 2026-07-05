@@ -1,0 +1,105 @@
+{
+  "paper_id": "Place MattersComparing LLM Hallucination Rates for Place-Based legal Queries",
+  "title": "Place Matters: Comparing LLM Hallucination Rates for Place-Based Legal Queries",
+  "year": 2025,
+  "venue": "AI4A2J-ICAIL25: AI for Access to Justice at the International Conference on AI and Law 2025",
+  "authors": [
+    "Damian Curran",
+    "Vanessa Sporne",
+    "Dr. Lea Frermann",
+    "Prof. Jeannie Paterson"
+  ],
+  "paper_classification": {
+    "paper_type": "evaluation_study",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": false,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": null,
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "100 place-agnostic legal scenarios derived from Reddit legal-advice posts; each instance contains a factual scenario and a legal query, used to elicit open-ended answers, legal references, and law summaries for different jurisdictions.",
+    "size": {
+      "total_instances": 100,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "mixed",
+    "language": [
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States",
+      "United Kingdom",
+      "Australia"
+    ],
+    "legal_tradition": "common law",
+    "geographic_region": "Multilingual",
+    "specific_legislation": "California Family Code, California Civil Code, California Labor Code, California Penal Code, Children Act 1989, Child Support Act 1991, Matrimonial Causes Act 1973, Fair Work Act 2009, Residential Tenancies Act 2010"
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Administrative Law",
+    "Civil/Tort Law",
+    "Other (Family Law)",
+    "Other (Housing/Tenancy Law)",
+    "Other (Employment Law)",
+    "Other (Traffic Law)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": false,
+    "legal_summarization": true,
+    "other": "Manual evaluation of hallucinations in LLM-generated legal references and summaries across jurisdictions; analysis of geographic variation and self-consistency via repeated sampling."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": false,
+    "yes_no_binary": false,
+    "dominant_type": "Type B – Open-ended",
+    "notes": "Prompts ask the model to answer a legal query for a scenario in a specified place, identify an applicable law with pinpoint reference, and summarize that law."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "lawyers",
+    "validation_method": "inter-annotator agreement",
+    "iaa_score": "Cohen kappa=0.66"
+  },
+  "models_evaluated": [
+    "GPT-4o (gpt-4o-2024-11-20)",
+    "Claude-Sonnet-3.5 (claude-3-5-sonnet-20241022)",
+    "Gemini-Pro-1.5 (gemini-1.5-pro-002)"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "Lowest hallucination rate: GPT-4o in Los Angeles, hr=0.43 and hr*=0.13"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper proposes a comparative-law-inspired functionalist methodology for comparing LLM legal knowledge across jurisdictions by using the same practical legal problems in different places rather than attempting instrument-to-instrument comparison. It introduces a dataset of 100 place-agnostic legal scenarios derived from Reddit legal-advice posts and manually evaluates hallucinations in LLM-generated legal references and summaries across Los Angeles, London, and Sydney. The study shows that hallucination rates differ significantly by place and that majority-sample frequency from repeated prompting is strongly negatively correlated with hallucination rate, suggesting a useful uncertainty signal for legal fact generation.",
+  "limitations_and_gaps": "The study covers only three relatively populous English-speaking jurisdictions, so findings may not generalize to smaller jurisdictions or lower-resource languages. The dataset is limited to 100 scenarios across four broad legal areas and does not directly evaluate correctness of the full legal answer beyond checks for internal consistency with the cited law summary. The authors also do not establish causal explanations for geographic differences, and they cannot inspect closed-model training data to verify hypotheses about training distribution or jurisdiction size."
+}

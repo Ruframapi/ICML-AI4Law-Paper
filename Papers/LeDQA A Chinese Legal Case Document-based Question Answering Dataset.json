@@ -1,0 +1,108 @@
+{
+  "paper_id": "LeDQA A Chinese Legal Case Document-based Question Answering Dataset",
+  "title": "LeDQA: A Chinese Legal Case Document-based Question Answering Dataset",
+  "year": 2024,
+  "venue": "CIKM '24: The 33rd ACM International Conference on Information and Knowledge Management",
+  "authors": [
+    "Bulou Liu",
+    "Zhenhao Zhu",
+    "Qingyao Ai",
+    "Yiqun Liu",
+    "Yueyue Wu"
+  ],
+  "paper_classification": {
+    "paper_type": "dataset",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "LeDQA",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Chinese legal case document-based QA over private lending civil cases; each case is paired with 48 legal-element questions and answers are selected from yes/no/unknown, with sentence-level relevance annotations.",
+    "size": {
+      "total_instances": 4800,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "case law",
+    "language": [
+      "Chinese"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "China"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "East Asia",
+    "specific_legislation": "Chinese civil law related to private lending"
+  },
+  "fields_of_law": [
+    "Civil/Tort Law",
+    "Contract Law",
+    "Procedural Law"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "sentence-level relevant sentence retrieval for case-based legal QA"
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": true,
+    "yes_no_binary": true,
+    "dominant_type": "Mixed",
+    "notes": "Dataset answers are in yes/no/unknown format; experiments evaluate both binary (yes vs. no+unknown) and three-class settings. Questions target legal elements and often require inference across multiple retrieved sentences."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "judges",
+    "validation_method": "inter-annotator agreement",
+    "iaa_score": "Fleiss kappa=0.853 for answer annotations; Fleiss kappa=0.827 for relevant sentence annotations"
+  },
+  "models_evaluated": [
+    "BM25",
+    "LMIR",
+    "TF-IDF",
+    "Chinese-BERT-WWM",
+    "Chinese-RoBERTa-WWM",
+    "Baichuan2-13B-Chat",
+    "ChatGLM3-6B",
+    "Qwen-7B-Chat",
+    "ChatLaw",
+    "GPT-3.5-turbo",
+    "GPT-4"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": true,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": "BM25",
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "For three-class QA, Baichuan2-13B-Chat with Oracle relevant sentences achieved Accuracy=0.4792 and Macro-F1=0.4777; for binary QA, Qwen-7B-Chat with Retrieve achieved Accuracy=0.7623 and Macro-F1=0.5605"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces LeDQA, claimed as the first Chinese legal case document-based question answering dataset, built from 100 representative private lending case documents and a legal-expert-designed schema of 48 legal-element questions across 10 categories. It provides 4,800 document-question-answer pairs and 132,048 sentence-level relevance annotations, with GPT-4 used for scalable relevance labeling and human checks showing high agreement. The authors also benchmark relevant-sentence retrieval and multiple Chinese and general LLMs, showing that supplying relevant sentences improves QA performance over using full documents alone.",
+  "limitations_and_gaps": "The dataset is limited to Chinese private lending civil cases, so jurisdictional and domain coverage are narrow. Retrieval remains a major bottleneck, with even the best retriever covering only about 40% of relevant sentences in the top 5, and models still struggle with unknown cases and multi-sentence inference. The dataset is also relatively small at 100 case documents, and part of the annotation pipeline relies on GPT-4 rather than fully manual legal annotation."
+}

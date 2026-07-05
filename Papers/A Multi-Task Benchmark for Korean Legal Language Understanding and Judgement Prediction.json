@@ -1,0 +1,114 @@
+{
+  "paper_id": "A Multi-Task Benchmark for Korean Legal Language Understanding and Judgement Prediction",
+  "title": "A Multi-Task Benchmark for Korean Legal Language Understanding and Judgement Prediction",
+  "year": 2022,
+  "venue": "NeurIPS 2022 Track on Datasets and Benchmarks",
+  "authors": [
+    "Wonseok Hwang",
+    "Dongjun Lee",
+    "Kyoungyeon Cho",
+    "Hanuhl Lee",
+    "Minjoon Seo"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": true,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "LBOX OPEN",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": false,
+    "qa_format_notes": null,
+    "size": {
+      "total_instances": 227659,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "mixed",
+    "language": [
+      "Korean"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "South Korea"
+    ],
+    "legal_tradition": "civil law",
+    "geographic_region": "East Asia",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Criminal Law",
+    "Civil/Tort Law",
+    "Administrative Law",
+    "Procedural Law",
+    "Other (specify)"
+  ],
+  "tasks": {
+    "legal_qa": false,
+    "legal_reasoning": false,
+    "legal_judgment_prediction": true,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": true,
+    "other": "Legal text classification including case name prediction and statute prediction; release of a Korean legal language model (LCUBE); precedent corpus construction and parsing pipeline."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": false,
+    "yes_no_binary": false,
+    "dominant_type": "Mixed",
+    "notes": "Tasks are framed as text generation, but the benchmark mainly covers classification, judgment prediction, and summarization rather than QA."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "lawyers",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "KoGPT-2-base",
+    "LCUBE-base-zero",
+    "mt5-small",
+    "mt5-large",
+    "KoGPT-2-base+d.a.",
+    "LCUBE-base-zero+d.a.",
+    "LCUBE-base",
+    "LCUBE-base+d.a.",
+    "LCUBE-medium",
+    "LCUBE-medium+d.a.",
+    "mt5-small+d.a.",
+    "LCUBE-base-facts",
+    "LCUBE-base-facts+casename",
+    "LCUBE-base+reason",
+    "LCUBE-medium+reason"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "KoGPT-2, GPT-2-based LCUBE, mT5-small, mT5-large",
+    "proposed_system_name": "LCUBE",
+    "best_reported_metric": "STATUTE exact match=89.4% on test2 with KoGPT-2-base+d.a.; CASE NAME exact match=82.9% with mt5-large; SUMMARIZATION Rouge-L=57.6 with mt5-large"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces LBOX OPEN, the first large-scale Korean legal AI benchmark, consisting of a 147k-precedent corpus and six datasets spanning case-name classification, statute prediction, criminal and civil legal judgment prediction, and precedent summarization, including realistic extended variants. It also releases LCUBE, the first Korean legal language model trained on this legal corpus, and benchmarks multiple pretrained models to show the importance of domain-specific pretraining in Korean legal NLP. The work additionally describes a custom document structuring pipeline for converting raw Korean court documents from PDFs and images into machine-readable JSON.",
+  "limitations_and_gaps": "The benchmark currently focuses mainly on first-level court precedents for some tasks and does not yet incorporate second-level trials with more complex appeal reasoning. The authors also exclude plaintiff/defendant claims as model inputs because these sections are difficult to parse reliably, and they note that important applications such as legal information retrieval are not yet included. They further acknowledge risks of dataset bias in judgment prediction, including observed gender-related effects in criminal cases, and note that automatic legal decision-making based on these data can inherit social biases."
+}

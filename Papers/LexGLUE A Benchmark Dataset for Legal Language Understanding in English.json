@@ -1,0 +1,117 @@
+{
+  "paper_id": "LexGLUE A Benchmark Dataset for Legal Language Understanding in English",
+  "title": "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+  "year": 2022,
+  "venue": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (ACL 2022)",
+  "authors": [
+    "Ilias Chalkidis",
+    "Abhik Jana",
+    "Dirk Hartung",
+    "Michael Bommarito",
+    "Ion Androutsopoulos",
+    "Daniel Martin Katz",
+    "Nikolaos Aletras"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "LexGLUE",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "LexGLUE is a multi-task legal benchmark composed mostly of classification datasets plus one multiple-choice QA dataset (CaseHOLD) with 5 answer options.",
+    "size": {
+      "total_instances": 216014,
+      "train": 188532,
+      "dev": 23575,
+      "test": 23907
+    },
+    "source_material": "mixed",
+    "language": [
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States",
+      "United Kingdom",
+      "European Union",
+      "Council of Europe member states"
+    ],
+    "legal_tradition": "mixed",
+    "geographic_region": "Multilingual",
+    "specific_legislation": "European Convention on Human Rights (ECHR); EU legislation from EUR-Lex"
+  },
+  "fields_of_law": [
+    "Human Rights Law",
+    "Contract Law",
+    "Corporate Law",
+    "Procedural Law",
+    "Other (specify)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": true,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Multi-label and multi-class legal text classification, including ECtHR article prediction, SCOTUS issue-area classification, EuroVoc concept tagging, contract provision classification, and unfair terms detection."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": false,
+    "reasoning_chain_required": false,
+    "yes_no_binary": false,
+    "dominant_type": "Mixed",
+    "notes": "Only CaseHOLD is closed single-answer MCQ; most other tasks are classification rather than QA. The benchmark targets legal understanding and reasoning but does not require explicit chain-of-thought outputs."
+  },
+  "expert_validation": {
+    "validated_by_experts": "not mentioned",
+    "expert_type": "legal scholars",
+    "validation_method": null,
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "TFIDF + linear SVM",
+    "BERT-base",
+    "RoBERTa-base",
+    "DeBERTa-base",
+    "Longformer-base",
+    "BigBird-base",
+    "Legal-BERT",
+    "CaseLaw-BERT",
+    "hierarchical BERT",
+    "hierarchical RoBERTa",
+    "hierarchical DeBERTa",
+    "hierarchical Legal-BERT",
+    "hierarchical CaseLaw-BERT"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": true,
+    "base_model_for_finetuning": "BERT, RoBERTa, DeBERTa, Longformer, BigBird, Legal-BERT, CaseLaw-BERT",
+    "proposed_system_name": null,
+    "best_reported_metric": "Legal-BERT achieved the best aggregated results with arithmetic mean micro-F1=79.8 and macro-F1=72.0 across LexGLUE tasks."
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces LexGLUE, the first unified benchmark for legal natural language understanding in English, built from seven publicly available legal NLP datasets spanning human-rights cases, US Supreme Court opinions, EU legislation, contracts, unfair terms, and case-law QA. It standardizes task access and evaluation via Hugging Face integrations and provides strong baseline experiments comparing generic and legal-domain pre-trained transformers. The results show that legal-specific pre-training generally improves performance, while leaving substantial room for future advances.",
+  "limitations_and_gaps": "The benchmark is limited to English and does not yet cover many jurisdictions or languages, which restricts generalizability. Several tasks involve very long legal documents that still exceed current model limits, and the benchmark lacks human re-annotation or direct human-performance estimates. The benchmark also simplifies label spaces and includes only one QA task, so deeper legal reasoning, multilingual transfer, anonymization, fairness, and privacy-preserving evaluation remain open challenges."
+}

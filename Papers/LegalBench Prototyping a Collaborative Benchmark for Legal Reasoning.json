@@ -1,0 +1,102 @@
+{
+  "paper_id": "LegalBench Prototyping a Collaborative Benchmark for Legal Reasoning",
+  "title": "LegalBench: Prototyping a Collaborative Benchmark for Legal Reasoning",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+    "Neel Guha",
+    "Daniel E. Ho",
+    "Julian Nyarko",
+    "Christopher Ré"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "LegalBench",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Mixed-format benchmark combining IRAC-style question-answer tasks and legal classification tasks; includes open-ended rule generation, binary yes/no conclusion tasks, and multiclass classification.",
+    "size": {
+      "total_instances": 3925,
+      "train": 205,
+      "dev": null,
+      "test": 3720
+    },
+    "source_material": "mixed",
+    "language": [
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States"
+    ],
+    "legal_tradition": "common law",
+    "geographic_region": "North America",
+    "specific_legislation": "US Constitution, federal and state statutes, regulations, and case law; examples include diversity jurisdiction, personal jurisdiction, hearsay, trademark distinctiveness, and state codes for private right of action"
+  },
+  "fields_of_law": [
+    "Contract Law",
+    "Corporate Law",
+    "Procedural Law",
+    "Other (specify)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": false,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "IRAC-based issue spotting, rule recall, application, conclusion prediction, clause classification, private right of action detection, and intra-rule distinguishing."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": true,
+    "dominant_type": "Mixed",
+    "notes": "Tasks include binary classification, 3-way and 5-way classification, and open-ended rule generation. Chain-of-thought prompting is explicitly used for application reasoning."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "legal scholars",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "AI21 J1-Jumbo",
+    "AI21 J1-Grande",
+    "AI21 J1-Large",
+    "OpenAI text-davinci-002",
+    "OpenAI text-curie-002"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": false,
+    "rag_knowledge_base_type": [],
+    "rag_retriever": null,
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": "LegalBench",
+    "best_reported_metric": "F1=0.92 on PROA conclusion task with GPT-3 (davinci) using chain-of-thought prompting"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces LegalBench, a collaborative benchmark for evaluating foundation models on legal reasoning, structured around the IRAC framework and augmented with legally relevant classification tasks. It presents a seed set of 44 tasks across multiple legal domains and evaluates five large language models under zero-shot, few-shot, and chain-of-thought prompting regimes. The work also proposes an open, community-driven process for expanding the benchmark with small expert-created legal tasks.",
+  "limitations_and_gaps": "The benchmark is explicitly a prototype with a small initial seed set and lightweight task construction, often using only 5 training examples per task and modest test sizes. Coverage is limited largely to American law and common-law reasoning, and the authors note that task categorization under IRAC can be difficult and subjective. They also find that application-level legal reasoning remains much weaker than classification or issue spotting, highlighting shallow reasoning depth in current models."
+}

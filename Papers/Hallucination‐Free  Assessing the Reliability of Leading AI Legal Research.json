@@ -1,0 +1,106 @@
+{
+  "paper_id": "Hallucination‐Free  Assessing the Reliability of Leading AI Legal Research",
+  "title": "Hallucination- Free? Assessing the Reliability of Leading AI Legal Research Tools",
+  "year": 2025,
+  "venue": "Journal of Empirical Legal Studies",
+  "authors": [
+    "Varun Magesh",
+    "Faiz Surani",
+    "Matthew Dahl",
+    "Mirac Suzgun",
+    "Christopher D. Manning",
+    "Daniel E. Ho"
+  ],
+  "paper_classification": {
+    "paper_type": "evaluation_study",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": null,
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Preregistered benchmark of over 200 legal research queries, primarily open-ended free-text legal questions across general legal research, jurisdiction/time-specific, false-premise, and factual recall categories; includes 20 LegalBench Rule QA queries and 20 BARBRI bar exam questions.",
+    "size": {
+      "total_instances": 202,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "mixed",
+    "language": [
+      "English"
+    ],
+    "availability": "not mentioned"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States"
+    ],
+    "legal_tradition": "common law",
+    "geographic_region": "North America",
+    "specific_legislation": "U.S. Constitution, U.S. federal statutes and rules, U.S. case law"
+  },
+  "fields_of_law": [
+    "Constitutional Law",
+    "Procedural Law",
+    "Administrative Law",
+    "Other (general U.S. legal research across multiple practice areas)"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": false,
+    "legal_summarization": false,
+    "other": "Evaluation of hallucination, correctness, groundedness, accuracy, incompleteness, citation fidelity, and responsiveness of AI legal research tools."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": true,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": true,
+    "dominant_type": "Mixed",
+    "notes": "Although some inputs include bar exam and Rule QA questions, the evaluation focuses on fully generated free-text responses with citations rather than only selected multiple-choice answers."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "annotators with legal training",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "Lexis+ AI",
+    "Westlaw AI-Assisted Research",
+    "Ask Practical Law AI",
+    "GPT-4"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": true,
+    "rag_knowledge_base_type": [
+      "vector store",
+      "relational DB"
+    ],
+    "rag_retriever": "hybrid",
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "Lexis+ AI accuracy=65%; Westlaw AI-Assisted Research accuracy=42%; legal AI tools hallucinate between 17% and 33% of the time"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper presents the first preregistered empirical evaluation of leading proprietary AI legal research tools, focusing on hallucinations, correctness, groundedness, and responsiveness. It introduces a manually constructed benchmark of over 200 realistic U.S. legal research queries and proposes a typology distinguishing incorrect, misgrounded, grounded, and incomplete outputs. The study shows that retrieval-augmented legal AI reduces hallucinations relative to GPT-4 but does not eliminate them, with Lexis+ AI, Westlaw AI-Assisted Research, and Ask Practical Law AI still exhibiting substantial failure rates.",
+  "limitations_and_gaps": "The authors note challenges in evaluating closed proprietary systems, including restrictive terms of use, limited visibility into system architecture, and changing product behavior over time. The benchmark is labor-intensive, manually constructed, and centered on U.S. legal research, limiting jurisdictional breadth and likely not exhausting all real-world legal tasks. Open-ended generative evaluation also requires careful expert assessment, making replication and large-scale automated benchmarking difficult."
+}

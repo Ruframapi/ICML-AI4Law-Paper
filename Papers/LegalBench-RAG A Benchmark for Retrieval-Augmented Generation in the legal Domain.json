@@ -1,0 +1,98 @@
+{
+  "paper_id": "LegalBench-RAG A Benchmark for Retrieval-Augmented Generation in the legal Domain",
+  "title": "LegalBench-RAG: A Benchmark for Retrieval-Augmented Generation in the Legal Domain",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+    "Nicholas Pipitone",
+    "Ghita Houir Alami"
+  ],
+  "paper_classification": {
+    "paper_type": "benchmark",
+    "has_technical_contribution": true,
+    "contribution_types": {
+      "introduces_dataset": true,
+      "introduces_benchmark": true,
+      "proposes_system": false,
+      "is_survey_or_review": false,
+      "is_guideline_or_report": false
+    }
+  },
+  "dataset_benchmark": {
+    "name": "LegalBench-RAG",
+    "dataset_role": "introduces_and_evaluates",
+    "is_qa_dataset": true,
+    "qa_format_notes": "Open-ended legal retrieval benchmark consisting of query–answer pairs where answers are one or more precise text snippets identified by file path and character spans within legal documents; queries are constructed from document descriptions plus interrogatives and often correspond to yes/no legal questions.",
+    "size": {
+      "total_instances": 6889,
+      "train": null,
+      "dev": null,
+      "test": null
+    },
+    "source_material": "contracts",
+    "language": [
+      "English"
+    ],
+    "availability": "public"
+  },
+  "jurisdiction": {
+    "countries": [
+      "United States"
+    ],
+    "legal_tradition": "common law",
+    "geographic_region": "North America",
+    "specific_legislation": null
+  },
+  "fields_of_law": [
+    "Contract Law",
+    "Privacy Law",
+    "Corporate Law"
+  ],
+  "tasks": {
+    "legal_qa": true,
+    "legal_reasoning": true,
+    "legal_judgment_prediction": false,
+    "legal_information_retrieval": true,
+    "legal_information_extraction": true,
+    "legal_summarization": false,
+    "other": "Benchmarking the retrieval step of RAG systems by locating minimal relevant snippets in legal documents."
+  },
+  "question_types": {
+    "closed_mcq_single_answer": false,
+    "closed_mcq_multi_answer": false,
+    "open_ended_free_text": true,
+    "reasoning_chain_required": true,
+    "yes_no_binary": true,
+    "dominant_type": "Mixed",
+    "notes": "Queries are natural-language legal questions, many phrased as yes/no, but benchmark labels are not binary answers; the target output is retrieval of exact supporting snippets/spans from source documents."
+  },
+  "expert_validation": {
+    "validated_by_experts": true,
+    "expert_type": "lawyers",
+    "validation_method": "expert review",
+    "iaa_score": null
+  },
+  "models_evaluated": [
+    "OpenAI text-embedding-3-large",
+    "Cohere rerank-english-v3.0"
+  ],
+  "frameworks_and_systems": {
+    "uses_rag": true,
+    "rag_knowledge_base_type": [
+      "vector store"
+    ],
+    "rag_retriever": "dense retrieval",
+    "fine_tuned_model": false,
+    "base_model_for_finetuning": null,
+    "proposed_system_name": null,
+    "best_reported_metric": "PrivacyQA with RecursiveCharacterTextSplitter and no reranker: Precision@1=14.38%, Recall@64=84.19%"
+  },
+  "latin_america": {
+    "covers_latam": false,
+    "latam_countries": [],
+    "latam_languages": [],
+    "latam_notes": null
+  },
+  "key_contributions": "The paper introduces LegalBench-RAG, the first benchmark specifically designed to evaluate the retrieval component of legal RAG systems, built by tracing LegalBench contexts back to their original locations in source corpora. It provides 6,889 human-annotated query–snippet pairs over 714 documents and nearly 80 million characters, plus a smaller LegalBench-RAG-mini for rapid experimentation. The authors also benchmark retrieval design choices, showing that RecursiveCharacterTextSplitter without reranking performs best among tested configurations.",
+  "limitations_and_gaps": "The benchmark covers only four source datasets and is not exhaustive of legal document types; it excludes areas such as structured numerical data parsing and medical records. Queries are always answerable from exactly one document, so the benchmark does not evaluate multi-document retrieval or broader multi-hop cross-document reasoning. The authors also note room for creating more complex queries with a higher number of reasoning hops."
+}
